@@ -1,0 +1,267 @@
+/* TechPulse Africa — Editorial Quality Upgrade (Phase 1–3)
+   Scope: editorial hierarchy, colour, cards, spacing, responsive image rendering.
+   Preserves the supplied logo, category artwork, story content, links and existing interactions. */
+@font-face{
+  font-family:"TechPulse Inter Display";
+  src:url("/assets/InterDisplay-Regular.otf") format("opentype");
+  font-weight:400;font-style:normal;font-display:swap;
+}
+@font-face{
+  font-family:"TechPulse Inter Display";
+  src:url("/assets/InterDisplay-Medium.otf") format("opentype");
+  font-weight:500;font-style:normal;font-display:swap;
+}
+@font-face{
+  font-family:"TechPulse Inter Display";
+  src:url("/assets/InterDisplay-SemiBold.otf") format("opentype");
+  font-weight:600;font-style:normal;font-display:swap;
+}
+@font-face{
+  font-family:"TechPulse Inter Display";
+  src:url("/assets/InterDisplay-Bold.otf") format("opentype");
+  font-weight:700;font-style:normal;font-display:swap;
+}
+:root{
+  --tp-paper:#f7f7f5;
+  --tp-card:#fff;
+  --tp-ink:#17191b;
+  --tp-copy:#343a40;
+  --tp-muted:#626a72;
+  --tp-rule:#e2e4e3;
+  --tp-green:#16834a;
+  --tp-green-dark:#11683b;
+  --tp-soft-shadow:0 8px 28px rgba(18,24,20,.055);
+  --tp-editorial-shadow:0 16px 42px rgba(18,24,20,.09);
+}
+html{scroll-behavior:smooth;text-size-adjust:100%}
+body:not(.soft-dark):not(.dark-mode):not([data-theme="dark"]){
+  background:var(--tp-paper)!important;
+  color:var(--tp-ink)!important;
+  font-family:"TechPulse Inter Display","Inter",system-ui,sans-serif!important;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body:not(.soft-dark):not(.dark-mode):not([data-theme="dark"]) p,
+body:not(.soft-dark):not(.dark-mode):not([data-theme="dark"]) li{
+  color:var(--tp-copy);
+}
+body:not(.soft-dark):not(.dark-mode):not([data-theme="dark"]) .site-header{
+  background:#fff!important;
+  background-image:none!important;
+  color:#17191c!important;
+  border-bottom:1px solid rgba(23,25,28,.12)!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
+}
+body:not(.soft-dark):not(.dark-mode):not([data-theme="dark"]) .site-header .brand-name,
+body:not(.soft-dark):not(.dark-mode):not([data-theme="dark"]) .site-header .navlinks a,
+body:not(.soft-dark):not(.dark-mode):not([data-theme="dark"]) .site-header .iconbtn,
+body:not(.soft-dark):not(.dark-mode):not([data-theme="dark"]) .site-header .hamb{
+  color:#17191c!important;
+}
+body:not(.soft-dark):not(.dark-mode):not([data-theme="dark"]) .site-header .iconbtn,
+body:not(.soft-dark):not(.dark-mode):not([data-theme="dark"]) .site-header .hamb{
+  background:transparent!important;border:0!important;box-shadow:none!important;
+}
+body:not(.soft-dark):not(.dark-mode):not([data-theme="dark"]) .site-header .header-icon{
+  filter:none!important;opacity:1!important;
+}
+.site-header .container.nav{min-height:68px!important}
+.brand-name,.site-header .brand-name{font-family:"TechPulse Inter Display","Inter",sans-serif!important;font-weight:800!important;letter-spacing:-.035em!important}
+.navlinks{gap:clamp(10px,1.4vw,19px)!important}
+.navlinks a{font-size:13px!important;font-weight:650!important;letter-spacing:-.01em}
+.iconbtn,.hamb{min-width:42px;min-height:42px}
+body:not(.soft-dark):not(.dark-mode):not([data-theme="dark"]) .iconbtn,
+body:not(.soft-dark):not(.dark-mode):not([data-theme="dark"]) .hamb{
+  border-color:rgba(255,255,255,.18)!important;background:rgba(255,255,255,.055)!important;
+}
+.launch-action-rail{
+  background:#efefec!important;border-bottom:1px solid #dedfdb!important;
+}
+.launch-action-inner{min-height:48px!important;gap:10px!important}
+.launch-action-inner strong{font-size:13px!important;color:#202321!important}
+.launch-action-inner span{font-size:12px!important;color:#5e655f!important}
+.launch-action{min-height:38px!important;padding:9px 15px!important;border-radius:8px!important;font-weight:750!important}
+.job-action{background:var(--tp-green)!important;border-color:var(--tp-green)!important;color:#fff!important}
+.partner-action{background:#fff!important;color:var(--tp-green-dark)!important;border:1px solid #b7cfc0!important}
+.launch-action:focus-visible,.iconbtn:focus-visible,.hamb:focus-visible{outline:3px solid #7cc99b!important;outline-offset:3px}
+
+/* Cover story: retain the original photo and content; improve overlay, crop, and sizing. */
+.hero{padding:22px 0 10px!important}
+.hero-card{
+  min-height:clamp(430px,43vw,610px)!important;
+  border-radius:20px!important;
+  box-shadow:var(--tp-editorial-shadow)!important;
+  background:#151817!important;
+}
+.hero-card>img{
+  object-fit:cover!important;
+  object-position:center 42%!important;
+  filter:saturate(1.04) contrast(1.035) brightness(.99)!important;
+}
+.hero-card:after{
+  background:linear-gradient(90deg,rgba(10,13,12,.88) 0%,rgba(10,13,12,.69) 39%,rgba(10,13,12,.24) 72%,rgba(10,13,12,.05) 100%)!important;
+}
+.hero-topline{padding:clamp(20px,3vw,32px) clamp(20px,3.2vw,36px) 0!important}
+.hero-copy{max-width:780px!important;padding:clamp(46px,7vw,88px) clamp(20px,3.2vw,36px) 30px!important}
+.hero-copy h1{
+  font-family:"TechPulse Inter Display","Inter",sans-serif!important;
+  font-size:clamp(34px,4.5vw,66px)!important;
+  line-height:1.02!important;letter-spacing:-.045em!important;
+  font-weight:800!important;text-wrap:balance;
+}
+.hero-copy p{font-size:clamp(15px,1.25vw,18px)!important;line-height:1.58!important;max-width:620px!important}
+.hero-kicker{color:#b5e7c8!important}
+.hero .btn.primary{background:var(--tp-green)!important;box-shadow:0 8px 20px rgba(16,104,59,.2)!important}
+.hero .btn.primary:hover{background:var(--tp-green-dark)!important}
+
+/* Section rhythm: less blank canvas, consistent editorial pacing. */
+.section{padding:clamp(34px,4.2vw,52px) 0!important}
+.section-head{align-items:flex-end!important;gap:18px!important;min-width:0}
+.section-head h2,.simple h2,.newsletter h3{
+  font-family:"TechPulse Inter Display","Inter",sans-serif!important;
+  font-size:clamp(26px,3vw,40px)!important;
+  line-height:1.08!important;letter-spacing:-.045em!important;
+  font-weight:800!important;text-wrap:balance;
+}
+.section-head h2{max-width:100%;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+.eyebrow{color:var(--tp-green-dark)!important;letter-spacing:.11em!important;font-size:11px!important;font-weight:800!important}
+.rule{margin:14px 0 22px!important;background:var(--tp-rule)!important}
+.editorial-intro{font-size:clamp(14px,1.1vw,16px)!important;line-height:1.65!important;color:var(--tp-muted)!important;max-width:720px!important}
+
+/* Trending: never split a word; compact intro and stronger visual rhythm. */
+.trending-section{padding-top:22px!important}
+.trending-section .section-head{display:flex!important;flex-wrap:wrap!important;align-items:baseline!important;justify-content:space-between!important}
+.trending-section .section-head h2{flex:0 1 auto!important;white-space:normal!important;word-break:keep-all!important;min-width:0!important}
+.trending-section .section-head .editorial-intro{flex:1 1 280px!important;margin:0!important}
+.trending-flip-grid{gap:14px!important}
+.trending-flip-grid>*{
+  border:1px solid #e4e6e3!important;border-radius:14px!important;
+  background:#fff!important;box-shadow:var(--tp-soft-shadow)!important;
+}
+.trending-flip-grid img{display:block;max-width:100%;height:auto;object-fit:cover}
+
+/* Story hierarchy: one clear lead, supporting cards, readable copy and restrained edges. */
+#latest .stories{gap:18px!important}
+#latest .story{
+  border:1px solid #e1e4e1!important;border-radius:16px!important;
+  background:#fff!important;box-shadow:var(--tp-soft-shadow)!important;
+}
+#latest .story:hover{box-shadow:var(--tp-editorial-shadow)!important}
+#latest .story img{
+  display:block!important;width:100%!important;height:auto!important;
+  object-fit:cover!important;image-rendering:auto!important;
+}
+#latest .story.featured img{min-height:0!important;aspect-ratio:16/9!important}
+#latest .story:not(.featured) img{min-height:0!important;aspect-ratio:16/9!important}
+#latest .story-body{padding:clamp(16px,2vw,24px)!important}
+#latest .story h3{
+  font-family:"TechPulse Inter Display","Inter",sans-serif!important;
+  font-size:clamp(20px,2vw,29px)!important;line-height:1.14!important;
+  letter-spacing:-.03em!important;font-weight:800!important;text-wrap:balance;
+}
+#latest .story.featured h3{font-size:clamp(26px,3vw,40px)!important}
+#latest .story p{font-size:15px!important;line-height:1.65!important;color:#535b60!important}
+
+/* Keep the established category artwork/cards visually locked. Improve text only. */
+#tech .category-grid .cat span{font-family:"TechPulse Inter Display","Inter",sans-serif!important;font-weight:750!important}
+#tech .category-grid .cat em{color:var(--tp-green-dark)!important}
+
+/* Supporting editorial cards: subtle separators instead of heavy outlines/shadows. */
+.startup-card,.topic-card,.event-card-inline,.job,.about-grid>*,
+.simple-card,.gadgets-grid>article{
+  border-color:#e2e5e2!important;box-shadow:var(--tp-soft-shadow)!important;
+}
+.startup-card,.topic-card,.event-card-inline,.simple-card,.gadgets-grid>article{
+  border-radius:15px!important;background:#fff!important;
+}
+.startup-card h3,.topic-card h3,.event-card-inline h3,.job h3{
+  font-family:"TechPulse Inter Display","Inter",sans-serif!important;font-weight:800!important;letter-spacing:-.025em!important;
+}
+.event-filter-row span{border-color:#dfe4df!important;color:#303631!important}
+
+/* Image rendering: do not substitute or duplicate story images. Preserve source URLs and aspect ratios. */
+img{max-width:100%;height:auto}
+.hero-card>img,.story img,.trending-flip-grid img,.gadgets-grid img,.event-media img,.career-image>img{
+}
+
+/* Newsletter and footer: editorial contrast with no blue glow. */
+.newsletter{padding:42px 0 52px!important}
+.newsletter-card{
+  background:linear-gradient(112deg,#171b19,#252a27)!important;
+  box-shadow:0 14px 36px rgba(12,16,14,.14)!important;border-radius:18px!important;
+}
+.newsletter-card h3{color:#fff!important}
+.newsletter-card p{color:#d7ddd8!important}
+.footer{
+  background:linear-gradient(115deg,#080a09,#171b18)!important;
+  color:#f0f2ef!important;border-top:1px solid rgba(255,255,255,.08)!important;
+}
+.footer .footer-tagline{font-family:"TechPulse Inter Display","Inter",sans-serif!important;font-weight:800!important}
+.footer .footer-column h4{font-weight:800!important}
+.footer .footer-column a,.footer .footer-link{color:#cbd1cc!important}
+.footer .footer-column a:hover,.footer .footer-link:hover{color:#fff!important}
+
+/* Dark mode remains a separate theme and must not inherit the warm-light overrides. */
+body.soft-dark,body.dark-mode,body[data-theme="dark"],html[data-theme="dark"] body{
+  background:#111412!important;color:#eff2ef!important;
+}
+body.soft-dark .site-header,body.dark-mode .site-header,body[data-theme="dark"] .site-header{
+  background:#171b19!important;
+}
+body.soft-dark .launch-action-rail,body.dark-mode .launch-action-rail,body[data-theme="dark"] .launch-action-rail{
+  background:#1c211e!important;border-color:#303731!important;
+}
+body.soft-dark .launch-action-inner strong,body.dark-mode .launch-action-inner strong,body[data-theme="dark"] .launch-action-inner strong{color:#f0f3f0!important}
+body.soft-dark .launch-action-inner span,body.dark-mode .launch-action-inner span,body[data-theme="dark"] .launch-action-inner span{color:#b8c1ba!important}
+body.soft-dark .story,body.dark-mode .story,body[data-theme="dark"] .story,
+body.soft-dark .trending-flip-grid>*,body.dark-mode .trending-flip-grid>*,body[data-theme="dark"] .trending-flip-grid>*{
+  background:#1a1e1b!important;border-color:#343a35!important;
+}
+body.soft-dark .story h3,body.dark-mode .story h3,body[data-theme="dark"] .story h3{color:#f2f4f1!important}
+body.soft-dark .story p,body.dark-mode .story p,body[data-theme="dark"] .story p{color:#c7cec8!important}
+body.soft-dark .rule,body.dark-mode .rule,body[data-theme="dark"] .rule{background:#343a35!important}
+
+/* Tablet and mobile: responsive hero, compact sections, no split words or clipped controls. */
+@media(max-width:900px){
+  .section{padding:34px 0!important}
+  .hero{padding:16px 0 8px!important}
+  .hero-card{min-height:clamp(400px,62vw,540px)!important;border-radius:16px!important}
+  .hero-copy{padding:48px 24px 26px!important}
+  #latest .stories{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important}
+  #latest .story.featured{grid-row:auto!important}
+  #latest .story.featured img{aspect-ratio:16/9!important}
+  #tech .category-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media(max-width:600px){
+  .site-header .container.nav{min-height:58px!important}
+  .hero{padding:12px 0 4px!important}
+  .hero-card{min-height:440px!important;height:auto!important;border-radius:12px!important}
+  .hero-card>img{object-position:58% center!important}
+  .hero-card:after{background:linear-gradient(0deg,rgba(8,11,9,.88) 0%,rgba(8,11,9,.58) 52%,rgba(8,11,9,.12) 100%)!important}
+  .hero-topline{padding:18px 18px 0!important}
+  .hero-copy{padding:clamp(90px,26vw,150px) 18px 22px!important}
+  .hero-copy h1{font-size:clamp(29px,8.5vw,42px)!important;line-height:1.04!important;margin:8px 0 12px!important}
+  .hero-copy p{font-size:15px!important;line-height:1.55!important}
+  .launch-action-inner{min-height:44px!important;gap:7px!important}
+  .launch-action{min-height:36px!important;padding:8px 10px!important;font-size:12px!important}
+  .section{padding:28px 0!important}
+  .section-head{display:block!important}
+  .section-head h2,.simple h2{font-size:clamp(25px,7.2vw,32px)!important;line-height:1.1!important;max-width:100%!important}
+  .trending-section{padding-top:18px!important}
+  .trending-section .section-head h2{display:block!important;width:100%!important;white-space:normal!important}
+  .trending-section .section-head .editorial-intro{margin-top:8px!important}
+  .trending-flip-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+  #latest .story-body{padding:16px!important}
+  #latest .story h3{font-size:21px!important;line-height:1.18!important}
+  #latest .story.featured h3{font-size:26px!important}
+  #latest .story p{font-size:14.5px!important;line-height:1.6!important}
+  #tech .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .newsletter{padding:32px 0 38px!important}
+  .footer-grid{gap:24px!important}
+  .tp-ai-chat-launcher{z-index:40}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}

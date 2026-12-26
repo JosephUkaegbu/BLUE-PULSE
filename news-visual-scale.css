@@ -1,0 +1,38 @@
+/* TechPulse Africa — newsroom visual scale pass */
+.tp-news-visual-scale .section-head h2,
+#full-category-newsroom .expanded-desk-head h2{font-size:clamp(25px,2.8vw,34px)!important;line-height:1.14!important}
+.tp-news-visual-scale .eyebrow,
+#full-category-newsroom .expanded-card-meta{font-size:13px!important;line-height:1.35!important;letter-spacing:.045em!important}
+.tp-news-visual-scale .editorial-copy{padding:20px!important}
+.tp-news-visual-scale .editorial-copy h3{font-size:clamp(20px,1.8vw,24px)!important;line-height:1.24!important}
+.tp-news-visual-scale .editorial-copy p{font-size:16px!important;line-height:1.62!important}
+.tp-news-visual-scale .editorial-card-byline{font-size:13px!important}
+.tp-news-visual-scale .editorial-read-link{font-size:15px!important;font-weight:800!important}
+#full-category-newsroom .expanded-card-copy{padding:20px!important}
+#full-category-newsroom .expanded-card h3{font-size:21px!important;line-height:1.25!important;margin-bottom:13px!important}
+#full-category-newsroom .expanded-card p{font-size:16px!important;line-height:1.62!important;margin-bottom:16px!important}
+#full-category-newsroom .expanded-read{font-size:15px!important;line-height:1.35!important}
+#full-category-newsroom .expanded-desk-nav a{font-size:14px!important;padding:11px 16px!important}
+#articleModal .article-content{padding:26px!important}
+#articleModal #articleKicker{font-size:14px!important;line-height:1.4!important}
+#articleModal #articleTitle{font-size:clamp(30px,4.2vw,48px)!important;line-height:1.12!important}
+#articleModal #articleMeta{font-size:14px!important;line-height:1.5!important}
+#articleModal .article-body{font-size:18px!important;line-height:1.82!important}
+#articleModal .article-body p{font-size:18px!important;line-height:1.82!important;margin-bottom:1.25em!important}
+#articleModal .article-sources h3{font-size:22px!important}
+#articleModal .article-sources p,#articleModal .article-sources li{font-size:15px!important;line-height:1.6!important}
+@media(max-width:700px){
+  .tp-news-visual-scale .editorial-copy{padding:16px!important}
+  .tp-news-visual-scale .editorial-copy h3{font-size:20px!important}
+  .tp-news-visual-scale .editorial-copy p{font-size:15.5px!important;line-height:1.58!important}
+  #full-category-newsroom .expanded-card-copy{padding:16px!important}
+  #full-category-newsroom .expanded-card h3{font-size:19px!important}
+  #full-category-newsroom .expanded-card p{font-size:15px!important}
+  #articleModal .article-content{padding:20px!important}
+  #articleModal .article-body,#articleModal .article-body p{font-size:17px!important;line-height:1.72!important}
+}
+
+#articleModal .article-middle-figure{margin:28px 26px 0;padding:0;border-top:1px solid #e1e4e8}
+#articleModal .article-middle-figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin-top:22px;border-radius:4px;background:#f3f3f1}
+#articleModal .article-middle-figure figcaption{font-size:12px;line-height:1.45;color:#6b7178;padding:8px 0 0;font-weight:700}
+@media(max-width:700px){#articleModal .article-middle-figure{margin:22px 20px 0}#articleModal .article-middle-figure img{margin-top:16px}}

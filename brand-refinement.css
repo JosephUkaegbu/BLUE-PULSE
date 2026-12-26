@@ -1,0 +1,314 @@
+/* TechPulse Africa — restrained editorial colour refinement
+   Visual-only overrides. Preserve existing content, layout, navigation and interactions. */
+:root{
+  --blue:#B83B3B;
+  --blue2:#D2B477;
+  --blue-soft:#F7F0E8;
+  --tp-blue:#B83B3B;
+  --tp-cyan:#D2B477;
+  --tp-navy:#191D21;
+  --tp-navy-2:#25282B;
+  --tp-ink:#191D21;
+  --tp-muted:#626970;
+  --tp-line:#E2E0DB;
+  --tp-bg:#FBFBFB;
+  --tp-card:#FFFFFF;
+}
+html body:not(.soft-dark){
+  background:#FBFBFB!important;
+  color:#191D21!important;
+}
+.launch-action-rail{
+  background:#F4F1EB!important;
+  border-bottom:1px solid #E2DED5!important;
+}
+.job-action,.launch-action.job-action{
+  background:#191D21!important;
+  border-color:#191D21!important;
+  color:#fff!important;
+}
+.partner-action{
+  background:#fff!important;
+  color:#8F302D!important;
+  border:1px solid #B83B3B!important;
+}
+.hero-kicker,.hero-tag{
+  color:#D2B477!important;
+  background:none!important;
+  -webkit-text-fill-color:#D2B477!important;
+  filter:none!important;
+}
+.hero .btn.primary{
+  background:#191D21!important;
+  border-color:#D2B477!important;
+  color:#fff!important;
+  box-shadow:0 5px 14px rgba(0,0,0,.16)!important;
+}
+.hero .btn.primary:hover{
+  background:#2B2F33!important;
+  border-color:#E0C58F!important;
+}
+.eyebrow,.tech-flash-meta,.tech-flash-live strong{
+  color:#9A7137!important;
+}
+.tech-flash-bar{
+  border-color:#E2DED5!important;
+  box-shadow:0 5px 18px rgba(25,29,33,.055)!important;
+}
+.tech-flash-live{background:#191D21!important}
+.flash-arrow{color:#B83B3B!important}
+.tech-flash-headline:hover{color:#9A302D!important}
+.rule{background:#E2DED5!important}
+#trending .section-head h2,
+.brand-name strong,
+.jobs-premium-label,
+.jobs-category-headline{
+  background:none!important;
+  color:#191D21!important;
+  -webkit-text-fill-color:#191D21!important;
+}
+.jobs-premium-label{color:#9A7137!important;-webkit-text-fill-color:#9A7137!important}
+.jobs-search-shell:focus-within{
+  border-color:#B83B3B!important;
+  box-shadow:0 0 0 3px rgba(184,59,59,.09),0 5px 16px rgba(25,29,33,.07)!important;
+}
+.jobs-toolbar>#jobSearchButton,
+.jobs-toolbar>#jobSearchButton:hover{
+  background:#191D21!important;
+  border-color:#191D21!important;
+  color:#fff!important;
+}
+.jobs-search-suggestions button:hover,
+.jobs-search-suggestions button:focus-visible{
+  border-color:#B83B3B!important;
+  background:#F8F0ED!important;
+  color:#7D2927!important;
+}
+.job-search-match{
+  border-color:#B83B3B!important;
+  box-shadow:0 0 0 3px rgba(184,59,59,.10),0 12px 28px rgba(25,29,33,.10)!important;
+}
+.category-grid .cat.search-target-highlight{
+  border-color:#B83B3B!important;
+  box-shadow:0 0 0 3px rgba(184,59,59,.10),0 12px 26px rgba(25,29,33,.09)!important;
+}
+.category-grid .cat.search-target-highlight::after{
+  background:#B83B3B!important;
+}
+.search-result.search-keyboard-selected{
+  outline-color:rgba(184,59,59,.25)!important;
+  background:rgba(184,59,59,.055)!important;
+}
+.search-result.search-keyboard-selected::after{background:#191D21!important}
+.event-meta strong,.event-source,.event-status,.gadgets-grid article span{
+  color:#9A7137!important;
+}
+.event-card.is-featured .event-calendar,
+.event-card-inline.featured .event-date,
+.event-submit .btn{
+  background:#191D21!important;
+}
+.event-filter.active,.event-filter:hover,
+.soft-dark .event-filter.active,.soft-dark .event-filter:hover{
+  background:#191D21!important;
+  border-color:#191D21!important;
+  color:#fff!important;
+}
+.event-link{
+  color:#8F302D!important;
+  background:#F8F0ED!important;
+  border-color:#E8D1CB!important;
+}
+.gadgets-revenue{
+  color:#8F302D!important;
+  border-color:#E8D1CB!important;
+  background:#F8F0ED!important;
+}
+#academy-project .production-name{
+  color:#D2B477!important;
+  text-shadow:none!important;
+}
+#academy-project .status{
+  color:#191D21!important;
+  background:#E9D8B4!important;
+  border:1px solid #D2B477!important;
+  box-shadow:none!important;
+}
+#academy-project .status::after{
+  color:#191D21!important;
+  text-shadow:none!important;
+}
+/* Feed Check: replace electric-blue accents and smoky lighting with clean editorial contrast. */
+.feed-check-card:before{background:#B83B3B!important}
+.feed-check-card:focus-visible{outline-color:#B83B3B!important}
+.feed-check-kicker:before{
+  background:#B83B3B!important;
+  box-shadow:none!important;
+}
+.feed-check-copy h2 em{color:#9A7137!important}
+.feed-check-cta{background:#191D21!important;border-color:#191D21!important}
+.feed-check-cta span{color:#D2B477!important}
+.feed-check-card:hover .feed-check-cta{
+  background:#8F302D!important;
+  border-color:#8F302D!important;
+}
+.feed-check-art:before{
+  background:linear-gradient(135deg,transparent 0 48%,rgba(255,255,255,.025) 48% 49%,transparent 49% 100%)!important;
+}
+.feed-check-art b,
+.feed-check-art b i{
+  color:#F7F7F4!important;
+  text-shadow:none!important;
+}
+.feed-check-art b i{color:#D2B477!important}
+.feed-check-art-mark{box-shadow:none!important}
+.feed-check-art-bottom,
+.feed-check-art-bottom strong{text-shadow:none!important}
+/* Pulse AI: no neon green or blue glow; keep the launcher legible on dark surfaces. */
+.tp-ai-chat-launcher,
+.tp-ai-chat-launcher[data-contrast-mode="dark"],
+.tp-ai-chat-launcher[data-contrast-mode="dark"]:hover{
+  background:#191D21!important;
+  border-color:#D2B477!important;
+  color:#fff!important;
+  box-shadow:0 4px 16px rgba(0,0,0,.2)!important;
+}
+.tp-ai-chat-launcher .tp-ai-chat-mark,
+.tp-ai-chat-launcher[data-contrast-mode="dark"] .tp-ai-chat-mark{
+  background:#D2B477!important;
+}
+.tp-ai-chat-launcher[data-contrast-mode="dark"]:focus-visible{
+  outline:2px solid #D2B477!important;
+  outline-offset:4px;
+}
+.tp-ai-chat-header{background:#191D21!important;border-color:#34383C!important}
+.tp-ai-chat-avatar{background:#34383C!important;border-color:#5B6065!important}
+.tp-ai-chat-close:focus-visible{outline-color:#D2B477!important}
+.tp-ai-whatsapp-handoff a{background:#168C50!important;color:#fff!important}
+@media(prefers-reduced-motion:reduce){
+  .tp-ai-chat-launcher,.feed-check-card,.feed-check-cta{transition:none!important}
+}
+
+
+/* Homepage structure correction: keep the cover hero first, then newsroom ticker and action rail.
+   All other homepage sections retain their existing document order. */
+main#main-content > *:not(#top):not(.tp-breaking-ticker):not(.launch-action-rail){
+  order:4!important;
+}
+main#main-content > #top{order:1!important}
+main#main-content > .tp-breaking-ticker{order:2!important}
+main#main-content > .launch-action-rail{order:3!important}
+#top.hero{
+  display:block!important;
+  width:100%!important;
+  padding:18px 0 16px!important;
+  visibility:visible!important;
+}
+#top .hero-card{
+  display:block!important;
+  min-height:clamp(500px,68vw,640px)!important;
+  border-radius:18px!important;
+  overflow:hidden!important;
+}
+#top .hero-copy{
+  position:relative!important;
+  z-index:2!important;
+  width:min(780px,100%)!important;
+  max-width:780px!important;
+  padding:clamp(92px,18vw,138px) clamp(20px,4vw,44px) 28px!important;
+}
+#top .hero-copy h1{
+  color:#fff!important;
+  font-size:clamp(34px,8.2vw,66px)!important;
+  line-height:1.02!important;
+  text-wrap:balance!important;
+}
+#top .hero-copy p{
+  color:rgba(255,255,255,.92)!important;
+  font-size:clamp(15px,3.8vw,18px)!important;
+  line-height:1.58!important;
+}
+#top .hero-kicker{color:#D2B477!important}
+#top .hero-topline{padding:22px 20px 0!important}
+@media(min-width:761px){
+  #top .hero-copy{padding:clamp(100px,12vw,145px) 44px 34px!important}
+}
+
+
+/* Built in Africa homepage feature: restore clear, readable editorial hierarchy. */
+main#main-content #built-in-africa{
+  display:block!important;
+  visibility:visible!important;
+  opacity:1!important;
+  position:relative!important;
+  clear:both!important;
+  padding:34px 0!important;
+}
+main#main-content #built-in-africa .bia-home-feature{
+  display:grid!important;
+  grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)!important;
+  min-height:390px!important;
+  padding:clamp(26px,4vw,48px)!important;
+  background-color:#101214!important;
+  color:#fff!important;
+}
+main#main-content #built-in-africa .bia-kicker{
+  display:inline-block!important;
+  color:#D2B477!important;
+  font-size:clamp(11px,2.4vw,14px)!important;
+  font-weight:800!important;
+  letter-spacing:.18em!important;
+  line-height:1.5!important;
+}
+main#main-content #built-in-africa h2#biaHomeTitle{
+  display:block!important;
+  visibility:visible!important;
+  opacity:1!important;
+  color:#E5C88F!important;
+  font-size:clamp(42px,9vw,76px)!important;
+  line-height:.98!important;
+  font-weight:900!important;
+  letter-spacing:-.035em!important;
+  margin:20px 0 22px!important;
+  text-shadow:0 2px 0 #503b1e,0 8px 18px rgba(0,0,0,.55)!important;
+}
+main#main-content #built-in-africa .bia-home-feature p{
+  color:#E8E6E1!important;
+  font-size:clamp(15px,2.2vw,17px)!important;
+  line-height:1.7!important;
+  max-width:570px!important;
+}
+main#main-content #built-in-africa .bia-btn{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  margin-top:16px!important;
+  min-height:50px!important;
+  padding:13px 20px!important;
+  background:#A94330!important;
+  color:#fff!important;
+  font-weight:800!important;
+  text-decoration:none!important;
+}
+main#main-content #built-in-africa .bia-home-art strong{
+  color:#E5C88F!important;
+}
+@media(max-width:600px){
+  main#main-content #built-in-africa{padding:26px 0!important}
+  main#main-content #built-in-africa .bia-home-feature{
+    grid-template-columns:1fr!important;
+    min-height:0!important;
+    gap:22px!important;
+    padding:26px 20px!important;
+  }
+  main#main-content #built-in-africa h2#biaHomeTitle{
+    font-size:clamp(40px,11vw,58px)!important;
+    line-height:1!important;
+    margin:18px 0!important;
+  }
+  main#main-content #built-in-africa .bia-home-art{
+    border-left:0!important;
+    border-top:1px solid rgba(218,190,131,.48)!important;
+    padding:20px 0 0!important;
+  }
+}

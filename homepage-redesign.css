@@ -1,0 +1,1873 @@
+/* TechPulse Africa — homepage editorial redesign layer
+   Layout-only: preserves existing DOM, content, controls, links, modals and feature surfaces. */
+:root{
+  --tp-navy:#06182b;
+  --tp-navy-2:#0a2745;
+  --tp-blue:#1769e8;
+  --tp-cyan:#35b9ff;
+  --tp-ink:#071a2d;
+  --tp-muted:#667386;
+  --tp-line:#dfe7f0;
+  --tp-bg:#fbfbfb;
+  --tp-card:#ffffff;
+  --tp-shadow:0 12px 34px rgba(7,26,46,.08);
+  --tp-shadow-lg:0 22px 55px rgba(7,26,46,.12);
+}
+html{scroll-behavior:smooth}
+body:not(.soft-dark){
+  background:var(--tp-bg)!important;
+  color:var(--tp-ink);
+}
+.site-header{
+  background:linear-gradient(100deg,var(--tp-navy),#071f38 58%,#0a3154)!important;
+  border-bottom:1px solid rgba(255,255,255,.1)!important;
+  box-shadow:0 8px 28px rgba(3,16,30,.14)!important;
+}
+.site-header .container.nav{min-height:76px!important}
+.brand-name{font-weight:800!important;letter-spacing:-.02em}
+.navlinks{gap:18px!important}
+.navlinks a{
+  color:#f5f9ff!important;
+  font-weight:650!important;
+  font-size:13px!important;
+  opacity:.9;
+}
+.navlinks a:hover,.navlinks a:focus-visible{color:#fff!important;opacity:1}
+.actions{gap:9px!important}
+.iconbtn,.hamb{
+  border-color:rgba(255,255,255,.16)!important;
+  background:rgba(255,255,255,.06)!important;
+}
+.launch-action-rail{
+  background:linear-gradient(90deg,#eef6ff,#f8fbff)!important;
+  border-bottom:1px solid var(--tp-line)!important;
+}
+.launch-action-inner{min-height:58px!important}
+.launch-action-inner strong{font-size:14px!important;color:var(--tp-ink)!important}
+.launch-action-inner span{font-size:12px!important;color:var(--tp-muted)!important}
+.launch-action{
+  border-radius:10px!important;
+  font-weight:800!important;
+}
+.job-action{background:#1769e8!important;color:#fff!important}
+.partner-action{background:#fff!important;color:#1769e8!important;border:1px solid #1769e8!important}
+
+/* HERO — make the existing cover story the visual anchor. */
+.hero{padding:30px 0 18px!important}
+.hero-card{
+  min-height:560px!important;
+  position:relative!important;
+  overflow:hidden!important;
+  border-radius:26px!important;
+  background:#071a2d!important;
+  box-shadow:var(--tp-shadow-lg)!important;
+  isolation:isolate;
+}
+.hero-card>img{
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  object-fit:cover!important;
+  object-position:center!important;
+  z-index:-2!important;
+  filter:saturate(1.03) contrast(1.02);
+}
+.hero-card:after{
+  content:""!important;
+  position:absolute!important;
+  inset:0!important;
+  background:linear-gradient(90deg,rgba(3,15,28,.92) 0%,rgba(3,15,28,.74) 42%,rgba(3,15,28,.18) 76%,rgba(3,15,28,.04) 100%)!important;
+  z-index:-1!important;
+}
+.hero-topline{padding:30px 34px 0!important}
+.hero-tag{font-weight:850!important;letter-spacing:.12em!important}
+.hero-copy{
+  max-width:720px!important;
+  padding:88px 34px 34px!important;
+}
+.hero-kicker{color:#8ed8ff!important;font-weight:800!important}
+.hero-copy h1{
+  max-width:760px!important;
+  color:#fff!important;
+  font-size:clamp(42px,5vw,72px)!important;
+  line-height:.98!important;
+  letter-spacing:-.045em!important;
+  margin:10px 0 20px!important;
+}
+.hero-copy p{
+  max-width:650px!important;
+  color:rgba(255,255,255,.9)!important;
+  font-size:18px!important;
+  line-height:1.62!important;
+}
+.hero-meta{color:rgba(255,255,255,.8)!important}
+.hero .btn.primary{
+  box-shadow:0 12px 28px rgba(23,105,232,.35)!important;
+}
+
+/* EXISTING live-news control becomes the compact editorial pulse under hero. */
+.tech-flash{padding:12px 0 20px!important}
+.tech-flash-bar{
+  border:1px solid #dce7f3!important;
+  background:#fff!important;
+  box-shadow:var(--tp-shadow)!important;
+  border-radius:16px!important;
+}
+.tech-flash-live strong{color:#1769e8!important}
+
+/* Shared section rhythm. */
+.section{padding:58px 0!important}
+.section-head{gap:24px!important}
+.section-head h2{
+  font-size:clamp(28px,3vw,42px)!important;
+  line-height:1.05!important;
+  letter-spacing:-.035em!important;
+}
+.eyebrow{
+  color:#1769e8!important;
+  font-weight:850!important;
+  letter-spacing:.08em!important;
+}
+.rule{margin:18px 0 24px!important;background:#dce5ef!important}
+
+/* Trending — stronger editorial rail without adding content/features. */
+.trending-section{padding-top:34px!important}
+.trending-flip-grid{
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:16px!important;
+}
+.trending-flip-grid>*{
+  min-width:0!important;
+  border:1px solid #e0e8f1!important;
+  border-radius:16px!important;
+  background:#fff!important;
+  box-shadow:0 7px 22px rgba(7,26,46,.055)!important;
+}
+.editorial-intro{
+  max-width:850px!important;
+  color:#59697d!important;
+  font-size:16px!important;
+}
+
+/* Featured stories — dominant lead + compact supporting stories. */
+#latest .stories{
+  display:grid!important;
+  grid-template-columns:minmax(0,1.65fr) minmax(260px,.9fr)!important;
+  grid-template-rows:auto auto!important;
+  gap:20px!important;
+}
+#latest .story{
+  border:1px solid #dfe7ef!important;
+  border-radius:20px!important;
+  background:#fff!important;
+  overflow:hidden!important;
+  box-shadow:var(--tp-shadow)!important;
+}
+#latest .story.featured{
+  grid-row:1 / span 2!important;
+}
+#latest .story img{
+  width:100%!important;
+  height:auto!important;
+  display:block!important;
+}
+#latest .story.featured img{min-height:330px!important}
+#latest .story:not(.featured) img{min-height:170px!important}
+#latest .story-body{padding:22px!important}
+#latest .story h3{
+  font-size:clamp(21px,2.2vw,30px)!important;
+  line-height:1.08!important;
+  letter-spacing:-.025em!important;
+}
+#latest .story.featured h3{font-size:clamp(28px,3.2vw,44px)!important}
+
+/* Keep the existing 3D category art as a signature, but let stories lead. */
+#tech{padding-top:42px!important}
+#tech .category-grid{
+  grid-template-columns:repeat(6,minmax(0,1fr))!important;
+  gap:16px!important;
+}
+#tech .category-grid .cat{
+  min-height:190px!important;
+  padding:16px!important;
+  border-radius:20px!important;
+  background:#fff!important;
+  border:1px solid #e0e7ef!important;
+  box-shadow:0 7px 24px rgba(7,26,46,.07)!important;
+}
+#tech .category-grid .cat-visual{
+  height:112px!important;
+  min-height:112px!important;
+}
+#tech .category-grid .cat-visual img{
+  max-width:100%!important;
+  max-height:108px!important;
+}
+#tech .category-grid .cat span{
+  font-weight:800!important;
+  font-size:15px!important;
+}
+#tech .category-grid .cat em{
+  color:#1769e8!important;
+  font-size:11px!important;
+  font-style:normal!important;
+  font-weight:750!important;
+}
+
+/* Existing startup, simple, topic, gadget, event, career and information surfaces. */
+.startup-hub .startup-grid,
+.topic-grid,
+.gadgets-grid,
+.events-grid-inline,
+.career-grid,
+.about-grid{
+  gap:20px!important;
+}
+.startup-card,.topic-card,.event-card-inline,.job,.about-grid>*{
+  border-color:#dfe7ef!important;
+  box-shadow:0 8px 25px rgba(7,26,46,.055)!important;
+}
+.startup-card,.topic-card,.event-card-inline{
+  border-radius:18px!important;
+  background:#fff!important;
+}
+.brand-banner{border-radius:20px!important;overflow:hidden;box-shadow:var(--tp-shadow)!important}
+.simple{border-radius:22px!important;box-shadow:var(--tp-shadow)!important}
+.simple-card{
+  border:1px solid #dfe7ef!important;
+  background:#fff!important;
+  border-radius:16px!important;
+}
+.gadgets-grid>article{
+  border:1px solid #dfe7ef!important;
+  border-radius:18px!important;
+  overflow:hidden!important;
+  background:#fff!important;
+  box-shadow:var(--tp-shadow)!important;
+}
+.gadgets-grid img,.event-media img,.career-image>img{
+  width:100%!important;
+  height:auto!important;
+  display:block!important;
+}
+.event-filter-row{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  gap:8px!important;
+}
+.event-filter-row span{
+  border:1px solid #dbe5ef!important;
+  background:#fff!important;
+  border-radius:999px!important;
+  padding:8px 12px!important;
+  font-weight:750!important;
+  font-size:12px!important;
+}
+
+/* Awards and scholarships stay exactly as existing features, but receive the same hierarchy. */
+.awards-desk .award-feature,.scholarships-desk,.production-section .container>*{
+  border-color:#dfe7ef!important;
+}
+.award-feature{
+  border-radius:22px!important;
+  overflow:hidden!important;
+  box-shadow:var(--tp-shadow)!important;
+}
+.scholarship-grid{gap:14px!important}
+
+/* Newsletter — existing signup, stronger product-like treatment. */
+.newsletter{padding:54px 0 64px!important}
+.newsletter-card{
+  border-radius:22px!important;
+  overflow:hidden!important;
+  background:linear-gradient(105deg,#071a2d,#0a2c51)!important;
+  box-shadow:0 20px 48px rgba(7,26,46,.18)!important;
+}
+.newsletter-card h3{color:#fff!important;font-size:clamp(27px,3vw,40px)!important;letter-spacing:-.03em!important}
+.newsletter-card p{color:rgba(255,255,255,.82)!important}
+
+/* Footer — mature information architecture, no content removed. */
+.footer{
+  background:linear-gradient(115deg,#020b15,#071d34)!important;
+  color:#eef6ff!important;
+  border-top:1px solid rgba(255,255,255,.08)!important;
+}
+.footer-grid{
+  grid-template-columns:minmax(0,1.35fr) repeat(4,minmax(0,1fr))!important;
+  gap:42px!important;
+}
+.footer-brand{max-width:390px!important}
+.footer .footer-tagline{
+  font-size:24px!important;
+  line-height:1.15!important;
+  font-weight:850!important;
+  letter-spacing:-.025em!important;
+}
+.footer .footer-column h4{
+  font-size:17px!important;
+  font-weight:850!important;
+  line-height:1.25!important;
+  color:#fff!important;
+}
+.footer .footer-column a,.footer .footer-link{color:rgba(255,255,255,.78)!important}
+.footer .footer-column a:hover,.footer .footer-link:hover{color:#fff!important}
+.footer-bottom{border-top-color:rgba(255,255,255,.16)!important}
+
+/* Preserve the existing contact/social artwork and the already-established mobile rows. */
+.footer .footer-follow .footer-socials{
+  display:grid!important;
+  grid-template-columns:46px 46px!important;
+  grid-auto-rows:46px!important;
+  gap:12px!important;
+  width:104px!important;
+  height:auto!important;
+}
+.footer .footer-follow .footer-social{
+  width:46px!important;height:46px!important;
+}
+
+/* Responsive: retain all controls and content; only tighten composition. */
+@media(max-width:1100px){
+  .navlinks{gap:12px!important}
+  .navlinks a{font-size:12px!important}
+  .hero-card{min-height:520px!important}
+  #tech .category-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  .trending-flip-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  .footer-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  .footer-brand{grid-column:1/-1!important;max-width:700px!important}
+}
+@media(max-width:800px){
+  .site-header .container.nav{min-height:68px!important}
+  .launch-action-inner{padding:10px 0!important}
+  .hero{padding-top:18px!important}
+  .hero-card{min-height:500px!important;border-radius:20px!important}
+  .hero-copy{padding:72px 22px 28px!important}
+  .hero-topline{padding:22px 22px 0!important}
+  .hero-copy h1{font-size:clamp(36px,10vw,58px)!important}
+  .hero-copy p{font-size:16px!important}
+  .trending-flip-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  #latest .stories{grid-template-columns:1fr!important}
+  #latest .story.featured{grid-row:auto!important}
+  #latest .story.featured img,#latest .story:not(.featured) img{min-height:0!important}
+  #tech .category-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  .section{padding:46px 0!important}
+}
+@media(max-width:560px){
+  .launch-action-inner{display:block!important}
+  .launch-action-buttons{margin-top:10px!important}
+  .hero-card{min-height:520px!important}
+  .hero-card:after{background:linear-gradient(180deg,rgba(3,15,28,.5),rgba(3,15,28,.94))!important}
+  .hero-copy{padding:92px 18px 24px!important}
+  .hero-topline{padding:18px 18px 0!important}
+  .hero-copy h1{font-size:39px!important}
+  .hero-copy p{font-size:15px!important}
+  .trending-flip-grid{grid-template-columns:1fr!important}
+  #tech .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  #tech .category-grid .cat{min-height:168px!important;padding:13px!important}
+  #tech .category-grid .cat-visual{height:92px!important;min-height:92px!important}
+  #tech .category-grid .cat-visual img{max-height:90px!important}
+  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:30px 22px!important}
+  .footer-brand{grid-column:1/-1!important}
+  .footer .footer-tagline{font-size:22px!important}
+}
+@media(max-width:380px){
+  #tech .category-grid{grid-template-columns:1fr 1fr!important}
+  .footer-grid{grid-template-columns:1fr!important}
+  .footer-brand{grid-column:auto!important}
+}
+
+/* Keep motion restrained and respect accessibility. */
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+
+/* HOMEPAGE EDITORIAL V2 — actual section composition */
+main#main-content{
+  display:flex!important;
+  flex-direction:column!important;
+}
+main#main-content > #top{order:1!important}
+main#main-content > #tech-news-flash{order:2!important}
+main#main-content > #latest-news{order:3!important}
+main#main-content > #latest{order:4!important}
+main#main-content > #tech{order:5!important}
+main#main-content > #startup-hub{order:6!important}
+main#main-content > section:nth-of-type(7){order:7!important}
+main#main-content > section:nth-of-type(8){order:8!important}
+main#main-content > #crypto-section{order:9!important}
+main#main-content > #gadgets-desk{order:10!important}
+main#main-content > #events{order:11!important}
+main#main-content > #careers{order:12!important}
+main#main-content > #about{order:13!important}
+main#main-content > #contact{order:14!important}
+main#main-content > #projects{order:15!important}
+
+/* Hero: unmistakable editorial cover treatment */
+#top.hero{padding:34px 0 12px!important}
+#top .hero-card{
+  min-height:610px!important;
+  border-radius:28px!important;
+  box-shadow:0 28px 70px rgba(4,18,34,.20)!important;
+}
+#top .hero-card > img{
+  object-position:center 42%!important;
+  filter:saturate(1.06) contrast(1.04)!important;
+}
+#top .hero-card:after{
+  background:
+    linear-gradient(90deg,rgba(2,13,27,.96) 0%,rgba(2,13,27,.86) 28%,rgba(2,13,27,.52) 55%,rgba(2,13,27,.10) 82%,rgba(2,13,27,.02) 100%)!important;
+}
+#top .hero-copy{
+  padding:118px 48px 42px!important;
+  max-width:790px!important;
+}
+#top .hero-copy h1{
+  font-size:clamp(48px,6vw,82px)!important;
+  line-height:.96!important;
+  max-width:760px!important;
+  margin:12px 0 24px!important;
+}
+#top .hero-copy p{
+  font-size:19px!important;
+  max-width:680px!important;
+  line-height:1.58!important;
+}
+#top .hero-copy .btn{
+  min-height:50px!important;
+  padding:0 22px!important;
+  font-size:14px!important;
+  font-weight:800!important;
+}
+#top .hero-topline{padding:34px 48px 0!important}
+
+/* Live flash becomes a compact newsroom rail */
+#tech-news-flash{padding:16px 0 26px!important}
+#tech-news-flash .tech-flash-bar{
+  min-height:74px!important;
+  border-radius:18px!important;
+  border:1px solid #d9e4ef!important;
+  box-shadow:0 10px 30px rgba(7,26,46,.08)!important;
+}
+
+/* Trending: clean numbered editorial cards */
+#latest-news{padding:42px 0 58px!important}
+#latest-news .section-head h2{font-size:clamp(30px,3.4vw,46px)!important}
+#latest-news .trending-flip-grid{
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:18px!important;
+}
+#latest-news .trending-flip-grid > *{
+  min-height:230px!important;
+  border-radius:18px!important;
+  border:1px solid #dce6f0!important;
+  background:#fff!important;
+  box-shadow:0 10px 28px rgba(7,26,46,.07)!important;
+}
+
+/* Featured stories comes BEFORE categories and is visually dominant */
+#latest{padding:60px 0!important}
+#latest .section-head h2{
+  font-size:clamp(32px,4vw,50px)!important;
+  font-weight:850!important;
+}
+#latest .stories{
+  grid-template-columns:minmax(0,1.7fr) minmax(300px,.85fr)!important;
+  grid-template-rows:1fr 1fr!important;
+  gap:18px!important;
+}
+#latest .story{
+  border-radius:22px!important;
+  border:1px solid #dce5ef!important;
+  box-shadow:0 14px 34px rgba(7,26,46,.09)!important;
+}
+#latest .story.featured{
+  grid-row:1 / 3!important;
+}
+#latest .story.featured img{
+  height:390px!important;
+  object-fit:cover!important;
+}
+#latest .story:not(.featured) img{
+  height:175px!important;
+  object-fit:cover!important;
+}
+#latest .story.featured .story-body{padding:26px!important}
+#latest .story.featured h3{
+  font-size:clamp(30px,3.5vw,48px)!important;
+  line-height:1.02!important;
+}
+
+/* Categories become a signature navigation band, not the main editorial focus */
+#tech{
+  padding:54px 0!important;
+  background:#f2f6fa!important;
+  border-top:1px solid #e1e9f1!important;
+  border-bottom:1px solid #e1e9f1!important;
+}
+#tech .section-head h2{font-size:clamp(28px,3.2vw,42px)!important}
+#tech .category-grid{
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:18px!important;
+}
+#tech .category-grid .cat{
+  min-height:205px!important;
+  border-radius:20px!important;
+  padding:18px!important;
+  background:#fff!important;
+  border:1px solid #dce5ef!important;
+  box-shadow:0 9px 26px rgba(7,26,46,.07)!important;
+}
+#tech .category-grid .cat-visual{
+  height:120px!important;
+  min-height:120px!important;
+}
+#tech .category-grid .cat-visual img{
+  max-height:112px!important;
+  max-width:100%!important;
+}
+#tech .category-grid .cat span{font-size:16px!important;font-weight:850!important}
+
+/* Existing ecosystem sections: more breathing room, same content */
+#startup-hub,#crypto-section,#gadgets-desk,#events,#careers,#about,#contact,#projects{
+  padding-top:64px!important;
+  padding-bottom:64px!important;
+}
+#startup-hub .section-head h2,#events .section-head h2,#careers .section-head h2{
+  font-size:clamp(28px,3.2vw,42px)!important;
+}
+#startup-hub .startup-grid,
+#crypto-section .topic-grid,
+#gadgets-desk .gadgets-grid,
+#events .events-grid-inline{
+  gap:20px!important;
+}
+#startup-hub .startup-card,
+#crypto-section .topic-card,
+#gadgets-desk .gadgets-grid > article,
+#events .event-card-inline,
+#careers .job,
+#careers .career-image{
+  border-radius:20px!important;
+  border:1px solid #dce5ef!important;
+  box-shadow:0 10px 28px rgba(7,26,46,.065)!important;
+  background:#fff!important;
+}
+
+/* Newsletter remains the existing newsletter, but visually closes the editorial journey */
+.newsletter{
+  padding:70px 0!important;
+  background:#eef4fa!important;
+}
+.newsletter .newsletter-card{
+  border-radius:26px!important;
+  box-shadow:0 24px 60px rgba(7,26,46,.16)!important;
+}
+
+/* Footer gets clearer columns without changing its contents */
+.footer{padding-top:64px!important}
+.footer .footer-grid{
+  grid-template-columns:1.45fr repeat(4,1fr)!important;
+  gap:42px 38px!important;
+}
+.footer .footer-tagline{font-size:25px!important;font-weight:850!important}
+.footer .footer-column h4{font-size:18px!important;font-weight:850!important}
+
+/* Mobile editorial stack */
+@media(max-width:900px){
+  #top .hero-card{min-height:570px!important}
+  #top .hero-copy{padding:100px 28px 32px!important}
+  #top .hero-topline{padding:26px 28px 0!important}
+  #latest-news .trending-flip-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  #latest .stories{grid-template-columns:1fr!important;grid-template-rows:auto!important}
+  #latest .story.featured{grid-row:auto!important}
+  #latest .story.featured img{height:330px!important}
+  #tech .category-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  .footer .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:560px){
+  #top .hero-card{min-height:560px!important;border-radius:20px!important}
+  #top .hero-card:after{
+    background:linear-gradient(180deg,rgba(2,13,27,.30) 0%,rgba(2,13,27,.72) 45%,rgba(2,13,27,.97) 100%)!important;
+  }
+  #top .hero-topline{padding:20px 18px 0!important}
+  #top .hero-copy{padding:100px 18px 24px!important}
+  #top .hero-copy h1{font-size:40px!important}
+  #top .hero-copy p{font-size:15px!important}
+  #latest-news .trending-flip-grid{grid-template-columns:1fr!important}
+  #tech .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  #tech .category-grid .cat{min-height:170px!important}
+  .footer .footer-grid{grid-template-columns:1fr 1fr!important}
+}
+
+
+/* HEADER + FOOTER RESTORE — leave the editorial homepage redesign untouched */
+.site-header{
+  background:rgba(255,255,255,.96)!important;
+  border-bottom:1px solid rgba(7,26,46,.09)!important;
+  box-shadow:none!important;
+}
+.site-header .container.nav{min-height:78px!important}
+.brand-name{
+  color:var(--ink)!important;
+  font-weight:800!important;
+  letter-spacing:-.045em!important;
+}
+.navlinks{gap:19px!important}
+.navlinks a{
+  color:#536174!important;
+  font-size:12.5px!important;
+  font-weight:650!important;
+  opacity:1!important;
+}
+.navlinks a:hover,.navlinks a:focus-visible{color:var(--ink)!important}
+.actions{gap:14px!important;margin-left:22px!important}
+.actions .theme-btn{margin-left:4px!important;margin-right:4px!important}
+.actions .login-btn{margin-left:4px!important}
+.iconbtn,.hamb{
+  width:42px!important;
+  height:42px!important;
+  border:0!important;
+  background:transparent!important;
+  color:var(--ink)!important;
+}
+.iconbtn:hover,.hamb:hover{background:var(--surface)!important}
+@media(max-width:1100px){
+  .site-header .container.nav{min-height:76px!important}
+  .actions{gap:14px!important}
+  .navlinks{display:none!important}
+  .search-btn,.theme-btn{display:none!important}
+  .hamb{display:grid!important}
+}
+@media(max-width:560px){
+  .site-header .container.nav{min-height:68px!important}
+  .actions{gap:5px!important;margin-left:auto!important}
+  .actions .theme-btn{margin-left:2px!important;margin-right:2px!important}
+  .actions .login-btn{margin-left:2px!important}
+  .brand-mark{width:40px!important;height:40px!important;border-radius:10px!important}
+  .brand-mark img{width:50px!important;height:50px!important}
+  .brand-name{font-size:18px!important}
+  .iconbtn,.hamb{width:40px!important;height:40px!important}
+  .login-btn{min-width:72px!important;padding:10px 12px!important}
+}
+
+/* Restore the footer exactly to its pre-editorial-restructure arrangement. */
+.footer{
+  padding:68px 0 30px!important;
+  background:linear-gradient(145deg,var(--footer) 0%,#06172a 48%,var(--footer2) 100%)!important;
+  color:#fff!important;
+}
+.footer-grid{
+  grid-template-columns:1.45fr 1fr 1fr 1fr 1.25fr!important;
+  gap:34px!important;
+}
+.footer-brand{max-width:none!important}
+.footer .footer-tagline{
+  font-size:21px!important;
+  line-height:1.2!important;
+  font-weight:800!important;
+  letter-spacing:-.025em!important;
+}
+.footer .footer-column h4{
+  font-size:18px!important;
+  line-height:1.25!important;
+  font-weight:800!important;
+  letter-spacing:.01em!important;
+  color:#fff!important;
+}
+.footer .footer-column a,.footer .footer-link{
+  color:#aab9c8!important;
+}
+.footer .footer-column a:hover,.footer .footer-link:hover{color:#fff!important}
+.footer .footer-follow .footer-socials{
+  display:grid!important;
+  grid-template-columns:46px 46px!important;
+  grid-template-rows:repeat(3,46px)!important;
+  grid-auto-flow:row!important;
+  grid-auto-columns:46px!important;
+  grid-auto-rows:46px!important;
+  gap:12px!important;
+  width:104px!important;
+  min-width:104px!important;
+  max-width:104px!important;
+  height:162px!important;
+  flex:none!important;
+  flex-wrap:unset!important;
+  align-items:center!important;
+  justify-items:center!important;
+  justify-content:start!important;
+  align-content:start!important;
+}
+.footer .footer-follow .footer-social{
+  width:46px!important;
+  height:46px!important;
+  min-width:46px!important;
+  max-width:46px!important;
+  flex:0 0 46px!important;
+  margin:0!important;
+}
+.footer .contact-icon.whatsapp-icon{
+  width:34px!important;height:34px!important;min-width:34px!important;max-width:34px!important;
+  flex:0 0 34px!important;display:grid!important;place-items:center!important;
+  background:#25D366!important;border:0!important;border-radius:10px!important;
+  box-shadow:none!important;overflow:hidden!important;position:relative!important;
+}
+.footer .contact-icon.whatsapp-icon img{
+  display:block!important;width:46px!important;height:46px!important;max-width:none!important;max-height:none!important;
+  object-fit:cover!important;object-position:center!important;border:0!important;transform:scale(1.18)!important;
+}
+.footer .contact-icon.gmail-icon{
+  width:34px!important;height:34px!important;min-width:34px!important;max-width:34px!important;
+  flex:0 0 34px!important;display:grid!important;place-items:center!important;border-radius:10px!important;
+}
+.footer-bottom{border-top-color:rgba(255,255,255,.18)!important}
+@media(max-width:1100px){
+  .footer-grid{grid-template-columns:1.35fr 1fr 1fr!important;gap:34px 28px!important}
+  .footer-brand{grid-column:1/-1!important;max-width:700px!important}
+}
+@media(max-width:800px){
+  .footer-grid{grid-template-columns:1fr 1fr!important;gap:32px 22px!important}
+  .footer-brand{grid-column:1/-1!important}
+  .footer-contact{grid-column:1/-1!important}
+}
+@media(max-width:560px){
+  .footer{padding:56px 0 28px!important}
+  .footer-grid{grid-template-columns:1fr 1fr!important;gap:34px 22px!important}
+  .footer-brand{grid-column:1/-1!important}
+  .footer-brand-lockup{font-size:19px!important}
+  .footer a,.footer p,.footer-link{font-size:13px!important}
+  .footer .footer-column h4{font-size:18px!important}
+  .footer-socials{gap:9px!important}
+  .footer-bottom{display:block!important}
+  .footer-note{margin-top:8px!important}
+  .footer .footer-follow .footer-socials{
+    display:grid!important;
+    grid-template-columns:46px 46px!important;
+    grid-template-rows:repeat(3,46px)!important;
+    gap:12px!important;
+    width:104px!important;height:162px!important;
+  }
+}
+
+
+/* FOOTER BRAND SOCIAL ICONS — restore full-color, strong brand treatment */
+.footer .footer-follow .footer-socials{
+  display:grid!important;
+  grid-template-columns:48px 48px!important;
+  grid-template-rows:repeat(3,48px)!important;
+  gap:13px!important;
+  width:109px!important;
+  min-width:109px!important;
+  max-width:109px!important;
+  height:170px!important;
+  align-items:center!important;
+  justify-items:center!important;
+  align-content:start!important;
+  justify-content:start!important;
+}
+.footer .footer-follow .footer-social{
+  width:48px!important;
+  height:48px!important;
+  min-width:48px!important;
+  max-width:48px!important;
+  min-height:48px!important;
+  max-height:48px!important;
+  padding:0!important;
+  margin:0!important;
+  border-radius:50%!important;
+  display:grid!important;
+  place-items:center!important;
+  border:1px solid rgba(255,255,255,.22)!important;
+  box-shadow:
+    0 7px 16px rgba(0,0,0,.28),
+    inset 0 1px 0 rgba(255,255,255,.22)!important;
+  transform:none!important;
+  filter:none!important;
+}
+.footer .footer-follow .footer-social svg{
+  display:block!important;
+  width:27px!important;
+  height:27px!important;
+  max-width:27px!important;
+  max-height:27px!important;
+}
+.footer .footer-follow .footer-social.facebook{
+  background:#1877F2!important;
+  color:#fff!important;
+}
+.footer .footer-follow .footer-social.x{
+  background:#050505!important;
+  color:#fff!important;
+}
+.footer .footer-follow .footer-social.youtube{
+  background:#FF0000!important;
+  color:#fff!important;
+}
+.footer .footer-follow .footer-social.instagram{
+  background:linear-gradient(135deg,#833AB4 0%,#FD1D1D 52%,#FCAF45 100%)!important;
+  color:#fff!important;
+}
+.footer .footer-follow .footer-social.telegram{
+  background:#229ED9!important;
+  color:#fff!important;
+}
+.footer .footer-follow .footer-social.instagram svg{
+  width:28px!important;
+  height:28px!important;
+  stroke-width:2.6!important;
+}
+.footer .footer-follow .footer-social:hover,
+.footer .footer-follow .footer-social:focus-visible{
+  transform:translateY(-3px)!important;
+  filter:brightness(1.08)!important;
+}
+.footer .contact-icon.whatsapp-icon{
+  width:36px!important;
+  height:36px!important;
+  min-width:36px!important;
+  max-width:36px!important;
+  min-height:36px!important;
+  max-height:36px!important;
+  flex:0 0 36px!important;
+  display:grid!important;
+  place-items:center!important;
+  padding:0!important;
+  background:#25D366!important;
+  border:0!important;
+  border-radius:10px!important;
+  box-shadow:none!important;
+  overflow:hidden!important;
+}
+.footer .contact-icon.whatsapp-icon img{
+  display:block!important;
+  width:36px!important;
+  height:36px!important;
+  min-width:36px!important;
+  min-height:36px!important;
+  max-width:36px!important;
+  max-height:36px!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  border:0!important;
+  transform:none!important;
+}
+@media(max-width:560px){
+  .footer .footer-follow .footer-socials{
+    grid-template-columns:48px 48px!important;
+    grid-template-rows:repeat(3,48px)!important;
+    gap:12px!important;
+    width:108px!important;
+    min-width:108px!important;
+    max-width:108px!important;
+    height:168px!important;
+  }
+  .footer .footer-follow .footer-social{
+    width:48px!important;
+    height:48px!important;
+    min-width:48px!important;
+    max-width:48px!important;
+  }
+}
+
+
+/* FINAL READABILITY + FEATURE-PRODUCTION POLISH */
+.eyebrow{font-size:13px!important;line-height:1.35!important}
+.meta{font-size:12px!important;line-height:1.35!important}
+.article-link{font-size:13px!important}
+.view{font-size:14px!important}
+.status{font-size:14px!important;line-height:1.15!important;font-weight:900!important}
+.production-tags span{font-size:13px!important;line-height:1.2!important}
+.project-note{font-size:13px!important;line-height:1.55!important}
+.scholarship-no{font-size:11px!important}
+.scholarship-card p{font-size:14px!important}
+.scholarship-card a{font-size:13px!important}
+.tech-flash-live{font-size:12px!important}
+.tech-flash-headline{font-size:15px!important}
+.event-card-inline p{font-size:14px!important}
+.job p,.job .meta{font-size:14px!important}
+.form-message{font-size:13px!important}
+
+/* Founder spotlight: keep the Interswitch identity clear without covering the portrait. */
+.awards-desk .award-interswitch .interswitch-brand-lockup{
+  top:auto!important;
+  bottom:24px!important;
+  left:24px!important;
+  z-index:4!important;
+}
+@media(max-width:760px){
+  .awards-desk .award-interswitch .interswitch-brand-lockup{
+    top:auto!important;
+    bottom:16px!important;
+    left:16px!important;
+  }
+}
+
+/* Academy + Business are organisation features: strong gold identity + moving launch notice. */
+.production-card .production-name{
+  color:#B8860B!important;
+  font-weight:950!important;
+  font-size:22px!important;
+  line-height:1.05!important;
+}
+.production-card .status{
+  color:#8A5A00!important;
+  background:#FFF3B8!important;
+  border:1px solid #D4A72C!important;
+  font-size:15px!important;
+  font-weight:950!important;
+  padding:8px 12px!important;
+  overflow:hidden!important;
+  position:relative!important;
+  min-width:126px!important;
+  text-align:center!important;
+}
+.production-card .status::after{
+  content:"Coming soon • Coming soon • Coming soon • Coming soon • "!important;
+  position:absolute!important;
+  left:100%!important;
+  top:50%!important;
+  transform:translateY(-50%)!important;
+  white-space:nowrap!important;
+  color:#9A6700!important;
+  font-weight:950!important;
+  animation:tpComingSoonTicker 10s linear infinite!important;
+  pointer-events:none!important;
+}
+.production-card .status{
+  color:transparent!important;
+}
+@keyframes tpComingSoonTicker{
+  from{left:100%}
+  to{left:-220%}
+}
+@media(prefers-reduced-motion:reduce){
+  .production-card .status::after{animation:none!important;left:50%!important;transform:translate(-50%,-50%)!important}
+}
+
+
+/* FINAL FEATURE TITLE FINISH — larger, heavier and premium semi-3D gold */
+.production-card .production-name{
+  display:block!important;
+  color:#F3C623!important;
+  font-size:30px!important;
+  line-height:1.05!important;
+  font-weight:950!important;
+  letter-spacing:-.025em!important;
+  text-transform:none!important;
+  text-shadow:
+    0 1px 0 #fff2a8,
+    0 2px 0 #d6a900,
+    0 3px 0 #b98500,
+    0 6px 12px rgba(116,79,0,.24)!important;
+  filter:drop-shadow(0 3px 5px rgba(110,74,0,.16))!important;
+}
+.production-card .production-top{
+  align-items:center!important;
+  gap:18px!important;
+}
+.production-card .status{
+  flex:0 0 auto!important;
+  min-width:170px!important;
+  height:42px!important;
+  padding:0 14px!important;
+  display:block!important;
+  border:2px solid #D4A72C!important;
+  border-radius:999px!important;
+  background:linear-gradient(180deg,#fff7c9 0%,#f2cf58 46%,#c28b08 100%)!important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.85),
+    inset 0 -2px 0 rgba(126,84,0,.35),
+    0 5px 12px rgba(116,79,0,.18)!important;
+  overflow:hidden!important;
+  position:relative!important;
+  color:transparent!important;
+  text-shadow:none!important;
+}
+.production-card .status::after{
+  content:"COMING SOON  •  COMING SOON  •  COMING SOON  •  "!important;
+  position:absolute!important;
+  left:100%!important;
+  top:50%!important;
+  width:max-content!important;
+  transform:translateY(-50%)!important;
+  white-space:nowrap!important;
+  color:#6E4900!important;
+  font-size:18px!important;
+  line-height:1!important;
+  font-weight:950!important;
+  letter-spacing:.035em!important;
+  text-shadow:
+    0 1px 0 #fff1a0,
+    0 2px 0 rgba(141,94,0,.45)!important;
+  animation:tpComingSoonTicker 7s linear infinite!important;
+  pointer-events:none!important;
+}
+@media(max-width:760px){
+  .production-card .production-name{
+    font-size:27px!important;
+  }
+  .production-card .production-top{
+    align-items:flex-start!important;
+    flex-direction:column!important;
+    gap:12px!important;
+  }
+  .production-card .status{
+    min-width:190px!important;
+  }
+}
+@media(max-width:420px){
+  .production-card .production-name{
+    font-size:25px!important;
+  }
+  .production-card .status{
+    min-width:180px!important;
+    height:40px!important;
+  }
+  .production-card .status::after{
+    font-size:17px!important;
+  }
+}
+
+/* The two category launch cards use the same strong organisation identity. */
+#academy-cat > span,
+#business-cat > span{
+  color:#F3C623!important;
+  font-size:18px!important;
+  line-height:1.08!important;
+  font-weight:950!important;
+  text-shadow:
+    0 1px 0 #fff2a8,
+    0 2px 0 #d6a900,
+    0 3px 0 #b98500,
+    0 5px 10px rgba(116,79,0,.20)!important;
+}
+#academy-cat > em,
+#business-cat > em{
+  color:#8A5A00!important;
+  font-size:15px!important;
+  line-height:1.15!important;
+  font-weight:950!important;
+  font-style:normal!important;
+  background:linear-gradient(180deg,#fff7c9,#e9bd35)!important;
+  border:1px solid #D4A72C!important;
+  border-radius:999px!important;
+  padding:6px 10px!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 3px 8px rgba(116,79,0,.14)!important;
+}
+
+
+/* ACADEMY + BUSINESS — unified yellow identity with complementary blue accents */
+#academy-cat > span,
+#business-cat > span,
+.production-card .production-name{
+  color:#FFD21F!important;
+  font-weight:950!important;
+  text-shadow:
+    0 1px 0 #FFF7A8,
+    0 2px 0 #F0B900,
+    0 4px 0 #C98D00,
+    0 7px 12px rgba(55,45,0,.22)!important;
+}
+#academy-cat > em,
+#business-cat > em{
+  color:#123B6D!important;
+  background:linear-gradient(180deg,#FFE978 0%,#FFD21F 55%,#E5A900 100%)!important;
+  border:2px solid #F2C200!important;
+}
+.production-card .status{
+  color:transparent!important;
+  background:linear-gradient(180deg,#FFF2A3 0%,#FFD21F 52%,#E3A800 100%)!important;
+  border:2px solid #F2C200!important;
+}
+.production-card .status::after{
+  color:#123B6D!important;
+  text-shadow:
+    0 1px 0 #FFFFFF,
+    0 2px 0 rgba(12,48,91,.28)!important;
+}
+
+
+/* CORRECTION — Academy/Business production titles are separate identities. Category cards restored to prior styling. */
+/* Do not alter the category-card treatment. */
+#academy-cat > span,
+#business-cat > span{
+  color:#F3C623!important;
+  font-size:18px!important;
+  line-height:1.08!important;
+  font-weight:950!important;
+  text-shadow:
+    0 1px 0 #fff2a8,
+    0 2px 0 #d6a900,
+    0 3px 0 #b98500,
+    0 5px 10px rgba(116,79,0,.20)!important;
+}
+#academy-cat > em,
+#business-cat > em{
+  color:#8A5A00!important;
+  font-size:15px!important;
+  line-height:1.15!important;
+  font-weight:950!important;
+  font-style:normal!important;
+  background:linear-gradient(180deg,#fff7c9,#e9bd35)!important;
+  border:1px solid #D4A72C!important;
+  border-radius:999px!important;
+  padding:6px 10px!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 3px 8px rgba(116,79,0,.14)!important;
+}
+
+/* Only the two production-feature titles: Academy = blue, Business = gold. */
+#academy-project .production-name{
+  color:#1769E8!important;
+  font-weight:950!important;
+  text-shadow:
+    0 1px 0 #BFD9FF,
+    0 2px 0 #0D4FB8,
+    0 4px 0 #083A8A,
+    0 7px 12px rgba(7,57,130,.22)!important;
+}
+#business-project .production-name{
+  color:#FFD21F!important;
+  font-weight:950!important;
+  text-shadow:
+    0 1px 0 #FFF7A8,
+    0 2px 0 #F0B900,
+    0 4px 0 #C98D00,
+    0 7px 12px rgba(116,79,0,.22)!important;
+}
+
+
+/* Production feature capsules — strong identity colours with high-contrast ticker text. */
+#academy-project .status{
+  color:#FFFFFF!important;
+  background:linear-gradient(180deg,#4B8FE8 0%,#1769E8 55%,#0D4FB8 100%)!important;
+  border:2px solid #0D4FB8!important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.35),
+    inset 0 -2px 0 rgba(5,45,110,.35),
+    0 5px 12px rgba(7,57,130,.18)!important;
+}
+#academy-project .status::after{
+  color:#FFFFFF!important;
+  text-shadow:
+    0 1px 0 rgba(0,0,0,.22),
+    0 2px 0 rgba(5,45,110,.30)!important;
+}
+#business-project .status{
+  color:#123B6D!important;
+  background:linear-gradient(180deg,#FFF4A6 0%,#FFD21F 52%,#E5A900 100%)!important;
+  border:2px solid #D49A00!important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.82),
+    inset 0 -2px 0 rgba(126,84,0,.30),
+    0 5px 12px rgba(116,79,0,.18)!important;
+}
+#business-project .status::after{
+  color:#123B6D!important;
+  text-shadow:
+    0 1px 0 #FFF8C7,
+    0 2px 0 rgba(12,48,91,.28)!important;
+}
+
+
+/* Interswitch founder spotlight — keep the portrait completely unobstructed.
+   The brand lockup sits in a horizontal strip below the image, like a clean editorial credit. */
+.awards-desk .award-interswitch{
+  display:flex!important;
+  flex-direction:column!important;
+  overflow:hidden!important;
+}
+.awards-desk .award-interswitch .award-media{
+  position:relative!important;
+  overflow:hidden!important;
+}
+.awards-desk .award-interswitch .interswitch-brand-lockup{
+  position:static!important;
+  order:2!important;
+  width:100%!important;
+  box-sizing:border-box!important;
+  margin:0!important;
+  padding:12px 18px!important;
+  min-height:52px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:10px!important;
+  background:#FFFFFF!important;
+  border:0!important;
+  border-top:1px solid #E3E8EE!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  z-index:2!important;
+}
+.awards-desk .award-interswitch .interswitch-brand-lockup img{
+  position:static!important;
+  max-width:100%!important;
+}
+@media(max-width:760px){
+  .awards-desk .award-interswitch .interswitch-brand-lockup{
+    padding:10px 14px!important;
+    min-height:48px!important;
+  }
+}
+
+
+/* Founder spotlight — final image, caption and editorial readability pass. */
+.awards-desk .award-interswitch .award-media > img{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:420px!important;
+  max-height:640px!important;
+  object-fit:cover!important;
+  object-position:center 42%!important;
+  filter:brightness(1.08) saturate(1.08) contrast(1.08)!important;
+  image-rendering:auto!important;
+  background:#eef2f5!important;
+}
+.awards-desk .award-interswitch .interswitch-brand-lockup{
+  padding:14px 20px!important;
+  min-height:70px!important;
+  align-items:center!important;
+  gap:16px!important;
+}
+.awards-desk .award-interswitch .interswitch-brand-lockup > img{
+  width:132px!important;
+  height:auto!important;
+  flex:0 0 auto!important;
+}
+.awards-desk .award-interswitch .interswitch-photo-caption{
+  display:flex!important;
+  flex-direction:column!important;
+  justify-content:center!important;
+  gap:2px!important;
+  min-width:0!important;
+  color:#071a2d!important;
+}
+.awards-desk .award-interswitch .interswitch-photo-caption strong{
+  display:block!important;
+  font-size:18px!important;
+  line-height:1.15!important;
+  font-weight:950!important;
+  letter-spacing:-.015em!important;
+  color:#071a2d!important;
+}
+.awards-desk .award-interswitch .interswitch-photo-caption span{
+  display:block!important;
+  font-size:14px!important;
+  line-height:1.35!important;
+  font-weight:800!important;
+  color:#33465a!important;
+}
+.awards-desk .award-interswitch > div:last-child{
+  color:#17283a!important;
+}
+.awards-desk .award-interswitch > div:last-child .award-emblem{
+  color:#1769e8!important;
+  font-size:14px!important;
+  line-height:1.25!important;
+  font-weight:950!important;
+  letter-spacing:.035em!important;
+}
+.awards-desk .award-interswitch > div:last-child .meta{
+  color:#40566b!important;
+  font-size:14px!important;
+  line-height:1.35!important;
+  font-weight:850!important;
+}
+.awards-desk .award-interswitch > div:last-child h3{
+  color:#071a2d!important;
+  font-size:clamp(28px,3vw,42px)!important;
+  line-height:1.06!important;
+  font-weight:950!important;
+  letter-spacing:-.035em!important;
+  margin:10px 0 16px!important;
+}
+.awards-desk .award-interswitch > div:last-child p{
+  color:#26394c!important;
+  font-size:16px!important;
+  line-height:1.72!important;
+  font-weight:600!important;
+  margin:0 0 15px!important;
+}
+.awards-desk .award-interswitch > div:last-child .btn.primary{
+  font-weight:900!important;
+  min-height:48px!important;
+}
+@media(max-width:760px){
+  .awards-desk .award-interswitch .award-media > img{
+    min-height:300px!important;
+    max-height:520px!important;
+    object-position:center 40%!important;
+  }
+  .awards-desk .award-interswitch .interswitch-brand-lockup{
+    padding:12px 14px!important;
+    min-height:76px!important;
+    gap:12px!important;
+  }
+  .awards-desk .award-interswitch .interswitch-brand-lockup > img{
+    width:108px!important;
+  }
+  .awards-desk .award-interswitch .interswitch-photo-caption strong{
+    font-size:17px!important;
+  }
+  .awards-desk .award-interswitch .interswitch-photo-caption span{
+    font-size:13px!important;
+  }
+  .awards-desk .award-interswitch > div:last-child h3{
+    font-size:30px!important;
+  }
+  .awards-desk .award-interswitch > div:last-child p{
+    font-size:15px!important;
+    line-height:1.65!important;
+  }
+}
+
+
+/* Targeted TechPulse Academy + Business card treatment */
+#academy-cat > span,
+#business-cat > span {
+  color: #000 !important;
+  background: transparent !important;
+  font-weight: 950 !important;
+  text-shadow: none !important;
+}
+
+#academy-cat > em,
+#business-cat > em {
+  color: #000 !important;
+  background: #d90429 !important;
+  border-color: #d90429 !important;
+  font-weight: 950 !important;
+  text-shadow: none !important;
+}
+
+
+/* Contact cards: keep WhatsApp identical to Gmail in the contact panel. */
+.contact-actions .whatsapp-icon{
+  width:34px!important;
+  height:34px!important;
+  flex:0 0 34px!important;
+  border-radius:10px!important;
+  background:#FBFBFB!important;
+  border:1px solid #e2e8ef!important;
+  box-shadow:none!important;
+  overflow:hidden!important;
+  display:grid!important;
+  place-items:center!important;
+}
+.contact-actions .whatsapp-icon svg{
+  width:22px!important;
+  height:22px!important;
+  display:block!important;
+}
+
+/* NEWSROOM UI V3 — inspired by the information hierarchy of Technext, TechCabal and The Verge.
+   Preserve the existing homepage/header/hero/flash structure. */
+#latest-news .trending-flip-grid{
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:22px!important;
+  align-items:stretch!important;
+}
+#latest-news .editorial-flip-card{
+  min-height:0!important;
+  border:1px solid #dbe4ed!important;
+  border-radius:18px!important;
+  background:#fff!important;
+  overflow:hidden!important;
+  box-shadow:0 8px 24px rgba(7,26,46,.055)!important;
+  cursor:pointer!important;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease!important;
+}
+#latest-news .editorial-flip-card:hover,
+#latest-news .editorial-flip-card:focus-visible{
+  transform:translateY(-3px)!important;
+  box-shadow:0 16px 34px rgba(7,26,46,.10)!important;
+  border-color:#b8c8d8!important;
+  outline:none!important;
+}
+#latest-news .editorial-flip-inner,
+#latest-news .editorial-flip-face,
+#latest-news .editorial-flip-front{
+  position:static!important;
+  width:auto!important;
+  height:auto!important;
+  min-height:0!important;
+  transform:none!important;
+  backface-visibility:visible!important;
+}
+#latest-news .editorial-media{
+  position:relative!important;
+  height:210px!important;
+  overflow:hidden!important;
+  background:#edf2f6!important;
+}
+#latest-news .editorial-media img{
+  width:100%!important;
+  height:100%!important;
+  object-fit:cover!important;
+  display:block!important;
+  transition:transform .35s ease!important;
+}
+#latest-news .editorial-flip-card:hover .editorial-media img{transform:scale(1.025)!important}
+#latest-news .editorial-number{
+  position:absolute!important;
+  left:14px!important;
+  top:14px!important;
+  display:grid!important;
+  place-items:center!important;
+  width:34px!important;
+  height:34px!important;
+  border-radius:50%!important;
+  background:rgba(7,26,45,.86)!important;
+  color:#fff!important;
+  font-size:11px!important;
+  font-weight:900!important;
+}
+#latest-news .editorial-copy{
+  padding:18px 18px 20px!important;
+}
+#latest-news .editorial-card-meta{
+  display:flex!important;
+  align-items:center!important;
+  gap:6px!important;
+  margin-bottom:9px!important;
+  color:#1769e8!important;
+  font-size:11px!important;
+  line-height:1.25!important;
+  font-weight:850!important;
+  text-transform:uppercase!important;
+  letter-spacing:.055em!important;
+}
+#latest-news .editorial-copy h3{
+  margin:0 0 10px!important;
+  color:#071a2d!important;
+  font-size:clamp(21px,1.85vw,28px)!important;
+  line-height:1.08!important;
+  letter-spacing:-.025em!important;
+  font-weight:900!important;
+}
+#latest-news .editorial-copy p{
+  margin:0 0 14px!important;
+  color:#45576a!important;
+  font-size:14px!important;
+  line-height:1.58!important;
+}
+#latest-news .editorial-card-byline{
+  display:flex!important;
+  gap:6px!important;
+  align-items:center!important;
+  color:#68788a!important;
+  font-size:11px!important;
+  line-height:1.35!important;
+  margin-bottom:13px!important;
+}
+#latest-news .editorial-read-link{
+  display:inline-flex!important;
+  align-items:center!important;
+  gap:5px!important;
+  color:#071a2d!important;
+  font-size:12px!important;
+  font-weight:900!important;
+}
+#latest-news .editorial-flip-back{display:none!important}
+
+/* Lead-story hierarchy: one visual anchor followed by a clean news grid. */
+#latest-news .editorial-flip-card:first-child{
+  grid-column:span 2!important;
+  grid-row:span 2!important;
+}
+#latest-news .editorial-flip-card:first-child .editorial-media{height:330px!important}
+#latest-news .editorial-flip-card:first-child .editorial-copy{padding:22px 24px 24px!important}
+#latest-news .editorial-flip-card:first-child .editorial-copy h3{
+  font-size:clamp(28px,3vw,42px)!important;
+}
+#latest-news .editorial-flip-card:first-child .editorial-copy p{
+  font-size:15.5px!important;
+  line-height:1.65!important;
+  max-width:720px!important;
+}
+
+/* Article reader gets a newsroom byline/read-time rhythm. */
+#articleMeta{
+  color:#657589!important;
+  font-size:12px!important;
+  line-height:1.4!important;
+  font-weight:650!important;
+}
+
+/* CEO spotlight: person-first editorial treatment. */
+#founder-of-month .award-media > img{
+  object-position:center 25%!important;
+}
+#founder-of-month .interswitch-photo-caption{
+  background:#fff!important;
+}
+@media(max-width:1100px){
+  #latest-news .trending-flip-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  #latest-news .editorial-flip-card:first-child{grid-column:span 2!important}
+}
+@media(max-width:800px){
+  #latest-news .trending-flip-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  #latest-news .editorial-flip-card:first-child{grid-column:1/-1!important;grid-row:auto!important}
+  #latest-news .editorial-flip-card:first-child .editorial-media{height:280px!important}
+}
+@media(max-width:560px){
+  #latest-news .trending-flip-grid{grid-template-columns:1fr!important}
+  #latest-news .editorial-flip-card:first-child{grid-column:auto!important}
+  #latest-news .editorial-media,
+  #latest-news .editorial-flip-card:first-child .editorial-media{height:225px!important}
+  #latest-news .editorial-copy,
+  #latest-news .editorial-flip-card:first-child .editorial-copy{padding:16px 16px 18px!important}
+  #latest-news .editorial-copy h3,
+  #latest-news .editorial-flip-card:first-child .editorial-copy h3{font-size:23px!important}
+}
+
+
+/* TECHPULSE EDITORIAL COLOUR PASS — text colour only.
+   Preserve all existing typography, sizing, spacing, layout and imagery. */
+:root{
+  --tp-ink:#17191C;
+  --tp-muted:#5B6470;
+  --tp-red:#C5162E;
+  --tp-red-dark:#9F1024;
+  --tp-burgundy:#7D1828;
+  --tp-gold:#A87816;
+  --tp-green:#176B55;
+  --tp-blue:#245A8D;
+}
+
+/* Core editorial text hierarchy */
+body{
+  color:var(--tp-ink);
+}
+h1,h2,h3,h4,h5,h6{
+  color:var(--tp-ink);
+}
+p{
+  color:#3F4852;
+}
+
+/* Section/editorial labels: restrained red instead of generic blue. */
+#latest-news .editorial-card-meta{
+  color:var(--tp-red)!important;
+}
+#latest-news .editorial-card-byline{
+  color:#68717B!important;
+}
+#latest-news .editorial-copy h3{
+  color:var(--tp-ink)!important;
+}
+#latest-news .editorial-copy p{
+  color:#4B5560!important;
+}
+#latest-news .editorial-read-link{
+  color:var(--tp-red-dark)!important;
+}
+#latest-news .editorial-read-link:hover{
+  color:var(--tp-red)!important;
+}
+#latest-news .editorial-number{
+  color:#FFFFFF!important;
+}
+
+/* Feature/spotlight copy: warmer, premium editorial contrast. */
+.awards-desk .award-interswitch .interswitch-photo-caption{
+  color:#20252A!important;
+}
+.awards-desk .award-interswitch .interswitch-photo-caption strong{
+  color:var(--tp-ink)!important;
+}
+.awards-desk .award-interswitch .interswitch-photo-caption span{
+  color:#59636D!important;
+}
+.awards-desk .award-interswitch > div:last-child .award-emblem{
+  color:var(--tp-red)!important;
+}
+.awards-desk .award-interswitch > div:last-child .meta{
+  color:#68727C!important;
+}
+.awards-desk .award-interswitch > div:last-child h3{
+  color:var(--tp-ink)!important;
+}
+.awards-desk .award-interswitch > div:last-child p{
+  color:#3F4852!important;
+}
+
+/* Article reader: strong headline, red editorial eyebrow, calm reading colour. */
+#articleMeta{
+  color:#69737E!important;
+}
+#articleReader h1,
+#articleReader .article-title{
+  color:var(--tp-ink)!important;
+}
+#articleReader p{
+  color:#343B43!important;
+}
+#articleReader h2,
+#articleReader h3,
+#articleReader h4{
+  color:#252A30!important;
+}
+#articleReader a{
+  color:var(--tp-red)!important;
+}
+
+/* Academy / Business names retain their existing size and weight; colour only. */
+#academy-cat > span,
+#business-cat > span{
+  color:#17191C!important;
+}
+#academy-cat > em,
+#business-cat > em{
+  color:#FFFFFF!important;
+}
+
+/* Small metadata and secondary labels elsewhere on the page. */
+.meta,
+.eyebrow,
+.kicker{
+  color:#66717C;
+}
+.section-kicker,
+.section-label{
+  color:var(--tp-red);
+}
+
+/* Keep the Tech News Flash ticker's existing colour treatment untouched. */
+#tech-news-flash,
+#tech-news-flash *{
+  /* intentionally no colour override */
+}
+
+/* Links: red only where they function as editorial/action text. */
+a:not(.nav-link):not(.social-link){
+  text-decoration-color:currentColor;
+}
+
+
+/* TECHPULSE FOOTER — GRAPHITE EDITORIAL FINISH
+   Preserve approved logo, icon artwork, text colours and footer content.
+   Replace the heavy navy slab with a restrained two-tone neutral system. */
+.footer{
+  position:relative!important;
+  padding:0 0 30px!important;
+  background:#101214!important;
+  background-image:none!important;
+  color:#f5f5f5!important;
+  overflow:hidden!important;
+}
+.footer::before{
+  display:none!important;
+}
+.footer-grid{
+  position:relative!important;
+  grid-template-columns:1.45fr 1fr 1fr 1fr 1.25fr!important;
+  gap:34px!important;
+  align-items:start!important;
+}
+.footer-brand{
+  position:relative!important;
+  isolation:isolate!important;
+  grid-column:1/-1!important;
+  max-width:none!important;
+  padding:64px 0 42px!important;
+  margin:0!important;
+}
+.footer-brand::before{
+  content:""!important;
+  position:absolute!important;
+  z-index:-1!important;
+  top:0!important;
+  bottom:0!important;
+  left:50%!important;
+  width:100vw!important;
+  transform:translateX(-50%)!important;
+  background:#151719!important;
+}
+.footer .footer-tagline{
+  color:#f5f5f5!important;
+}
+.footer .footer-blurb{
+  color:#aeb3b8!important;
+  max-width:560px!important;
+}
+.footer .footer-column,
+.footer .footer-contact,
+.footer .footer-follow{
+  padding-top:34px!important;
+}
+.footer .footer-column h4,
+.footer .footer-column a,
+.footer .footer-link,
+.footer .footer-contact,
+.footer .footer-follow{
+  color:#f5f5f5!important;
+}
+.footer .footer-column a,
+.footer .footer-link{
+  color:#c4c8cc!important;
+}
+.footer .footer-column a:hover,
+.footer .footer-link:hover,
+.footer .footer-column a:focus-visible,
+.footer .footer-link:focus-visible{
+  color:#fff!important;
+}
+.footer-bottom{
+  margin-top:38px!important;
+  padding-top:20px!important;
+  border-top:1px solid #2a2d31!important;
+  color:#8f959b!important;
+}
+.footer-bottom .copyright,
+.footer-bottom .footer-note{
+  color:#8f959b!important;
+}
+.footer .footer-social{
+  box-shadow:0 6px 16px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.18)!important;
+}
+@media(max-width:1100px){
+  .footer-grid{
+    grid-template-columns:1.35fr 1fr 1fr!important;
+    gap:30px 28px!important;
+  }
+  .footer-brand{
+    grid-column:1/-1!important;
+    padding:58px 0 38px!important;
+  }
+  .footer .footer-column,
+  .footer .footer-contact,
+  .footer .footer-follow{
+    padding-top:28px!important;
+  }
+}
+@media(max-width:800px){
+  .footer-grid{
+    grid-template-columns:1fr 1fr!important;
+    gap:26px 22px!important;
+  }
+  .footer-brand{
+    grid-column:1/-1!important;
+    padding:52px 0 34px!important;
+  }
+}
+@media(max-width:560px){
+  .footer{
+    padding:0 0 24px!important;
+  }
+  .footer-grid{
+    grid-template-columns:1fr 1fr!important;
+    gap:28px 20px!important;
+  }
+  .footer-brand{
+    grid-column:1/-1!important;
+    padding:48px 0 30px!important;
+  }
+  .footer .footer-column,
+  .footer .footer-contact,
+  .footer .footer-follow{
+    padding-top:24px!important;
+  }
+  .footer-bottom{
+    margin-top:30px!important;
+    padding-top:18px!important;
+  }
+}
+
+
+/* NEWSLETTER ART ACCENT — subscribe-aligned monoline script only */
+.newsletter-note-card{
+  color:#d71920!important;
+  font-family:"Sacramento",cursive!important;
+  font-size:28px!important;
+  line-height:1.02!important;
+  font-weight:700!important;
+  letter-spacing:0!important;
+  text-align:center!important;
+  padding:14px 10px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  text-transform:none!important;
+}
+@media(max-width:560px){
+  .newsletter-note-card{
+    font-size:25px!important;
+    padding:12px 9px!important;
+  }
+}
+
+
+/* SELECTIVE HEADLINE DEPTH — 2026-10-14
+   Restrained shadow-only depth on two major section headings and the Academy
+   promotional title. Font, size, weight, colour, spacing and layout are untouched.
+   Keep the cover story, trending rail and regular article headlines editorial-flat. */
+#tech .section-head h2,
+#startup-hub .section-head h2{
+  text-shadow:0 1px 0 rgba(255,255,255,.72),0 2px 0 rgba(7,26,46,.055)!important;
+}
+#academy-project .production-name{
+  text-shadow:0 1px 0 rgba(255,255,255,.52),0 2px 0 rgba(7,26,46,.075)!important;
+}
+
+
+/* TRENDING NOW — confident editorial masthead, scoped to this section only */
+#latest-news .section-head{
+  align-items:end!important;
+  gap:18px!important;
+  padding-bottom:4px!important;
+}
+#latest-news .section-head>div{min-width:0!important}
+#latest-news .section-head .eyebrow{
+  margin:0 0 10px!important;
+  color:#47765b!important;
+  font-family:"Plus Jakarta Sans",Inter,Arial,sans-serif!important;
+  font-size:11px!important;
+  line-height:1.2!important;
+  font-weight:800!important;
+  letter-spacing:.17em!important;
+  text-transform:uppercase!important;
+}
+#latest-news .section-head h2{
+  position:relative!important;
+  display:inline-block!important;
+  margin:0!important;
+  padding:0 0 13px!important;
+  color:#171a18!important;
+  font-family:"Plus Jakarta Sans",Inter,Arial,sans-serif!important;
+  font-size:clamp(38px,4.8vw,60px)!important;
+  font-weight:800!important;
+  line-height:.98!important;
+  letter-spacing:-.065em!important;
+  text-transform:none!important;
+  -webkit-text-fill-color:#171a18!important;
+  background:none!important;
+  background-image:none!important;
+}
+#latest-news .section-head h2:after{
+  content:""!important;
+  position:absolute!important;
+  left:1px!important;
+  bottom:0!important;
+  width:54px!important;
+  height:4px!important;
+  background:#27834d!important;
+  border-radius:0!important;
+}
+#latest-news .section-head .view{
+  color:#5b625d!important;
+  font-family:"Plus Jakarta Sans",Inter,Arial,sans-serif!important;
+  font-size:12px!important;
+  font-weight:650!important;
+  letter-spacing:.005em!important;
+}
+#latest-news .rule{margin-top:17px!important}
+@media(max-width:760px){
+  #latest-news .section-head{align-items:flex-start!important;gap:10px!important}
+  #latest-news .section-head .eyebrow{font-size:10px!important;letter-spacing:.14em!important;margin-bottom:8px!important}
+  #latest-news .section-head h2{font-size:clamp(36px,10vw,46px)!important;padding-bottom:11px!important}
+  #latest-news .section-head h2:after{width:44px!important;height:3px!important}
+  #latest-news .section-head .view{font-size:11px!important}
+}

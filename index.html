@@ -1,0 +1,1289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="max-image-preview:large">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071a2d">
+  <meta name="description" content="TechPulse Africa — technology, innovation, digital skills, opportunities and business across Africa.">
+  <meta property="og:title" content="TechPulse Africa — Technology. Innovation. What's next.">
+  <meta property="og:description" content="Technology, innovation, digital skills and opportunities shaping Africa's next chapter.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://techpulse-africa-frontend-main.techpulseafrica-preview.workers.dev/">
+  <link rel="canonical" href="https://techpulse-africa-frontend-main.techpulseafrica-preview.workers.dev/">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/techpulse-africa-favicon-32.png?v=prime-pulse-icon-4">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/techpulse-africa-browser-icon.png?v=prime-pulse-icon-4">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/techpulse-africa-browser-icon.png?v=prime-pulse-icon-4">
+  <link rel="shortcut icon" type="image/png" href="/assets/techpulse-africa-favicon-32.png?v=prime-pulse-icon-4">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/techpulse-africa-apple-touch-icon.png?v=prime-pulse-icon-4">
+  <link rel="manifest" href="/site.webmanifest?v=prime-pulse-icon-4">
+  <meta name="msapplication-TileImage" content="/assets/techpulse-africa-browser-icon.png?v=prime-pulse-icon-4">
+  <title>TechPulse Africa — Technology. Innovation. What's next.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261016-standalone-hamburger-mobile-fix-16">
+  <link rel="stylesheet" href="editorial-reading-quality.css?v=20261014-1">
+  <link rel="stylesheet" href="homepage-redesign.css?v=20261016-trending-masthead-1">
+  <link rel="stylesheet" href="cloudflare-quality-audit.css?v=20261017-audit-pass-1">
+  <link rel="stylesheet" href="editorial-quality-upgrade.css?v=20261104-phase1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800;900&display=swap" rel="stylesheet">
+
+<style>
+/* Feed Check: premium editorial promo. Scoped to this component only. */
+/* Feed Check contrast fix: keep the light editorial panel readable in every theme. */
+.feed-check-section,
+body.soft-dark .feed-check-section,
+body.dark-mode .feed-check-section,
+[data-theme="dark"] .feed-check-section{
+  background:#FBFBFB!important;
+  color:#111820!important;
+}
+.feed-check-card,
+body.soft-dark .feed-check-card,
+body.dark-mode .feed-check-card,
+[data-theme="dark"] .feed-check-card{
+  background:#FBFBFB!important;
+  color:#111820!important;
+  color-scheme:light;
+}
+.feed-check-kicker,
+body.soft-dark .feed-check-kicker,
+body.dark-mode .feed-check-kicker,
+[data-theme="dark"] .feed-check-kicker{color:#475363!important}
+.feed-check-copy h2,
+body.soft-dark .feed-check-copy h2,
+body.dark-mode .feed-check-copy h2,
+[data-theme="dark"] .feed-check-copy h2{color:#17191c!important}
+.feed-check-copy h2 em,
+body.soft-dark .feed-check-copy h2 em,
+body.dark-mode .feed-check-copy h2 em,
+[data-theme="dark"] .feed-check-copy h2 em{color:#1769a0!important}
+.feed-check-copy p,
+body.soft-dark .feed-check-copy p,
+body.dark-mode .feed-check-copy p,
+[data-theme="dark"] .feed-check-copy p{color:#46515c!important}
+.feed-check-cta,
+body.soft-dark .feed-check-cta,
+body.dark-mode .feed-check-cta,
+[data-theme="dark"] .feed-check-cta{background:#191d21!important;color:#fff!important;border-color:#191d21!important}
+.feed-check-cta span,
+body.soft-dark .feed-check-cta span,
+body.dark-mode .feed-check-cta span,
+[data-theme="dark"] .feed-check-cta span{color:#d2b477!important}
+.feed-check-art,
+body.soft-dark .feed-check-art,
+body.dark-mode .feed-check-art,
+[data-theme="dark"] .feed-check-art{background:#191d21!important;color:#fff!important}
+.feed-check-art-top,
+body.soft-dark .feed-check-art-top,
+body.dark-mode .feed-check-art-top,
+[data-theme="dark"] .feed-check-art-top{color:#d4dbe4!important}
+.feed-check-art b,
+body.soft-dark .feed-check-art b,
+body.dark-mode .feed-check-art b,
+[data-theme="dark"] .feed-check-art b{color:#f7f7f4!important}
+.feed-check-art b i,
+body.soft-dark .feed-check-art b i,
+body.dark-mode .feed-check-art b i,
+[data-theme="dark"] .feed-check-art b i{color:#d2b477!important}
+.feed-check-art-bottom,
+body.soft-dark .feed-check-art-bottom,
+body.dark-mode .feed-check-art-bottom,
+[data-theme="dark"] .feed-check-art-bottom{color:#c7ced6!important}
+.feed-check-art-bottom strong,
+body.soft-dark .feed-check-art-bottom strong,
+body.dark-mode .feed-check-art-bottom strong,
+[data-theme="dark"] .feed-check-art-bottom strong{color:#fff!important}
+
+.feed-check-section{padding:26px 0 48px}
+.feed-check-card{--fc-ink:#111820;--fc-paper:#fbfbfb;position:relative;display:grid;grid-template-columns:minmax(0,1.22fr) minmax(270px,.78fr);gap:clamp(24px,4vw,54px);align-items:stretch;overflow:hidden;text-decoration:none;color:var(--fc-ink);background:var(--fc-paper);border:1px solid #dce1e6;border-radius:18px;box-shadow:0 18px 48px rgba(13,24,36,.085);padding:clamp(24px,4vw,46px);isolation:isolate;transition:box-shadow .22s ease,transform .22s ease,border-color .22s ease}
+.feed-check-card:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:#1769e8}
+.feed-check-card:hover{transform:translateY(-3px);box-shadow:0 24px 56px rgba(13,24,36,.13);border-color:#b8c4d0}
+.feed-check-card:focus-visible{outline:3px solid #1769e8;outline-offset:4px}
+.feed-check-copy{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0}
+.feed-check-kicker{display:inline-flex;align-items:center;gap:9px;color:#475363;background:transparent;padding:0;font-size:.68rem;line-height:1.4;letter-spacing:.15em;font-weight:800;text-transform:uppercase}
+.feed-check-kicker:before{content:"";width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#1769e8;box-shadow:0 0 0 4px rgba(23,105,232,.10)}
+.feed-check-copy h2{font-size:clamp(2.75rem,5.5vw,5.2rem);line-height:.91;letter-spacing:-.078em;margin:22px 0 18px;font-weight:800;max-width:720px}
+.feed-check-copy h2 em{font-style:normal;color:#1769e8}
+.feed-check-copy p{max-width:590px;font-size:clamp(.94rem,1.2vw,1.04rem);line-height:1.75;color:#566170;margin:0 0 26px}
+.feed-check-cta{display:inline-flex;gap:20px;align-items:center;justify-content:space-between;background:#111820;color:#fff;padding:13px 16px 13px 18px;border:1px solid #111820;border-radius:6px;font-size:.84rem;font-weight:750;letter-spacing:-.01em;transition:background .2s ease,color .2s ease,border-color .2s ease}
+.feed-check-cta span{font-size:1.2rem;line-height:1;color:#91bfff;transition:transform .2s ease}
+.feed-check-card:hover .feed-check-cta{background:#1769e8;border-color:#1769e8}
+.feed-check-card:hover .feed-check-cta span{color:#fff;transform:translate(2px,-2px)}
+.feed-check-art{position:relative;min-height:270px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:25px 26px;border-radius:10px;background:#111820;color:#fff;transform:none}
+.feed-check-art:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 0 48%,rgba(255,255,255,.035) 48% 49%,transparent 49% 100%),radial-gradient(circle at 100% 0,rgba(23,105,232,.24),transparent 54%);pointer-events:none}
+.feed-check-art:after{content:"";position:absolute;right:-48px;bottom:-75px;width:210px;height:210px;border:1px solid rgba(255,255,255,.12);border-radius:50%;box-shadow:0 0 0 24px rgba(255,255,255,.025),0 0 0 49px rgba(255,255,255,.02),0 0 0 75px rgba(255,255,255,.015);pointer-events:none}
+.feed-check-art>*{position:relative;z-index:1}
+.feed-check-art-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:17px;border-bottom:1px solid rgba(255,255,255,.16);font-size:.64rem;font-weight:800;letter-spacing:.16em;color:#d4dbe4;text-transform:uppercase}
+.feed-check-art-top strong{font-size:1.05rem;letter-spacing:-.08em;color:#fff}
+.feed-check-art-main{display:grid;grid-template-columns:auto 1fr;gap:15px;align-items:start;margin:26px 0}
+.feed-check-art-mark{display:grid;place-items:center;width:48px;height:48px;flex:0 0 48px;border:1px solid rgba(255,255,255,.24);border-radius:14px;background:#050608;box-shadow:0 5px 0 #050608,0 7px 0 rgba(255,255,255,.1);overflow:hidden}
+.feed-check-art-mark svg{display:block;width:27px;height:27px;fill:#fff}
+.feed-check-art b{display:block;font-size:clamp(1.8rem,3vw,2.65rem);line-height:.98;letter-spacing:-.065em;font-weight:900;text-shadow:0 1px 0 #c7d0db,0 2px 0 #8c9aa9,0 3px 0 #5a6877,0 4px 0 #344150,0 7px 12px rgba(0,0,0,.38);transform:translateY(-2px)}
+.feed-check-art b i{display:block;font-style:normal;color:#91bfff;text-shadow:0 1px 0 #6689bd,0 2px 0 #3f5d8b,0 3px 0 #29466f,0 5px 0 #182d4c,0 8px 14px rgba(0,0,0,.4)}
+.feed-check-art-bottom{display:flex;justify-content:space-between;align-items:end;gap:12px;padding-top:14px;border-top:1px solid rgba(255,255,255,.16);font-size:.65rem;font-weight:850;letter-spacing:.12em;line-height:1.6;color:#aeb9c6;text-transform:uppercase;text-shadow:0 1px 0 #6e7885,0 2px 0 #3f4852,0 3px 5px rgba(0,0,0,.35)}
+.feed-check-art-bottom strong{font-size:.72rem;color:#fff;text-shadow:0 1px 0 #7d8998,0 2px 0 #46515e,0 4px 6px rgba(0,0,0,.42)}
+@media(max-width:760px){.feed-check-section{padding:18px 0 34px}.feed-check-card{grid-template-columns:1fr;gap:24px;padding:25px 22px;border-radius:14px}.feed-check-copy h2{font-size:clamp(2.8rem,13vw,4.1rem);margin:19px 0 15px}.feed-check-copy p{font-size:.94rem;margin-bottom:21px}.feed-check-art{min-height:235px;padding:21px}.feed-check-art b{font-size:clamp(2rem,9vw,2.65rem)}.feed-check-cta{max-width:100%;gap:14px}.feed-check-kicker{font-size:.62rem;letter-spacing:.12em}}
+@media(prefers-reduced-motion:reduce){.feed-check-card,.feed-check-cta,.feed-check-cta span{transition:none}.feed-check-card:hover{transform:none}}</style>
+
+
+  <style id="cover-story-editorial-cta-and-photo">
+    /* Quiet editorial treatment: no purple, bevel, glow or extruded text. */
+    #top .hero-copy button[data-article="cover"]{
+      position:relative!important;isolation:isolate!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:12px!important;
+      min-height:50px!important;padding:12px 20px!important;color:#f7f7f4!important;
+      background:#191919!important;border:1px solid #b99a62!important;border-radius:4px!important;
+      font-family:Inter,"Helvetica Neue",Arial,sans-serif!important;font-size:14px!important;font-weight:750!important;letter-spacing:.005em!important;
+      text-shadow:none!important;box-shadow:0 3px 10px rgba(0,0,0,.16)!important;
+      transform:none!important;transition:background-color .18s ease,border-color .18s ease!important;
+    }
+    #top .hero-copy button[data-article="cover"] span{color:#d2b477!important;font-size:1.15em!important;font-weight:700!important;text-shadow:none!important}
+    #top .hero-copy button[data-article="cover"]:hover{background:#292929!important;border-color:#d2b477!important;filter:none!important;transform:none!important;box-shadow:0 4px 12px rgba(0,0,0,.2)!important}
+    #top .hero-copy button[data-article="cover"]:active{transform:none!important;box-shadow:0 2px 6px rgba(0,0,0,.18)!important}
+    #top .hero-card>img{object-fit:cover!important;object-position:center 42%!important;filter:brightness(1.045) contrast(1.105) saturate(1.09) sepia(.025)!important;transform:scale(1.006)!important;image-rendering:auto!important}
+    #top .hero-card:after{background:linear-gradient(90deg,rgba(2,10,20,.91) 0%,rgba(2,10,20,.76) 32%,rgba(2,10,20,.38) 58%,rgba(2,10,20,.08) 86%,rgba(2,10,20,.02) 100%)!important}
+    @media(max-width:760px){
+      #top .hero-copy button[data-article="cover"]{min-height:48px!important;padding:11px 16px!important;font-size:14px!important}
+      #top .hero-card>img{object-position:center 38%!important;filter:brightness(1.04) contrast(1.09) saturate(1.08)!important}
+      #top .hero-card:after{background:linear-gradient(0deg,rgba(2,10,20,.94) 0%,rgba(2,10,20,.82) 34%,rgba(2,10,20,.25) 72%,rgba(2,10,20,.06) 100%)!important}
+    }
+    @media(prefers-reduced-motion:reduce){#top .hero-copy button[data-article="cover"]{transition:none!important}}
+  </style>
+
+  <!-- Featured News: restrained editorial selection after Trending Now, following the cover story and live ticker. -->
+  <style id="featured-news-section-style">
+    /* Homepage sections use flex ordering in homepage-redesign.css. Give Featured News an explicit position so its default order cannot pull it above the hero. */
+    main#main-content > #featured-news{order:4!important}
+    main#main-content > .feed-check-section{order:5!important}
+
+    .featured-news-section{padding-top:clamp(26px,3.2vw,40px);padding-bottom:clamp(34px,4vw,48px);background:#fbfbfb;border-top:1px solid #dedfe1;border-bottom:1px solid #dedfe1}
+    .featured-news-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:22px;margin:0 0 16px}
+    .featured-news-heading-copy{min-width:0}
+    .featured-news-eyebrow{display:block;color:#62666b;font-size:.68rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:7px}
+    .featured-news-heading h2{margin:0;color:#17191c;font-size:clamp(1.9rem,3.4vw,2.75rem);font-weight:850;line-height:1.02;letter-spacing:-.055em;text-transform:none}
+    .featured-news-heading h2 span{color:#555b61}
+    .featured-news-heading p{margin:8px 0 0;color:#626970;font-size:clamp(.88rem,1.05vw,.97rem);font-weight:500;line-height:1.5}
+    .featured-news-badge{flex:0 0 auto;padding:7px 10px;border:1px solid #cfd2d5;border-radius:3px;background:transparent;color:#444a50;font-size:.65rem;font-weight:800;letter-spacing:.08em;white-space:nowrap}
+    .featured-news-rule{height:2px;margin:0 0 18px;background:#dedfe1;overflow:hidden}
+    .featured-news-rule span{display:block;width:72px;height:100%;background:#262a2e}
+    @media(max-width:600px){.featured-news-section{padding-top:25px;padding-bottom:30px}.featured-news-heading{align-items:flex-start;gap:12px}.featured-news-heading h2{font-size:clamp(1.9rem,8vw,2.45rem)}.featured-news-heading p{max-width:32ch;font-size:.88rem}.featured-news-badge{font-size:.58rem;padding:7px 8px;margin-top:2px}}
+  </style>
+
+
+  <style id="tp-hamburger-menu-refresh">
+/* Hamburger drawer only: strong editorial hierarchy, accessible contrast, consistent touch targets. */
+#mobileMenu[hidden]{display:none!important}
+#mobileMenu.mobile-menu{position:fixed;z-index:10050;inset:0 auto 0 0;width:min(420px,100vw);height:100vh;height:100dvh;max-height:100dvh;box-sizing:border-box;margin:0;padding:0;background:#fff;color:#17191c;border:0;border-right:1px solid #d5d8db;border-radius:0;box-shadow:16px 0 46px rgba(18,22,27,.18);overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#9da3a9 #f1f2f3;font-family:"Inter Display",Inter,"Helvetica Neue",Arial,sans-serif;-webkit-overflow-scrolling:touch}
+#mobileMenu.mobile-menu:before{content:"";position:fixed;z-index:-1;inset:0 auto 0 0;width:100vw;background:rgba(12,15,19,.56);pointer-events:none}
+#mobileMenu .tp-menu-head{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 22px 13px;border-bottom:1px solid #d9dcdf;background:#fff}
+#mobileMenu .tp-menu-eyebrow{display:block;color:#343a40;font-size:.8rem;line-height:1.4;letter-spacing:.11em;font-weight:800}
+#mobileMenu .tp-menu-eyebrow:after{content:"";display:block;width:34px;height:3px;margin-top:7px;background:#c84b36}
+#mobileMenu .tp-menu-close{display:grid;place-items:center;width:44px;height:44px;flex:0 0 44px;border:1px solid #c5c9cd;border-radius:0;background:#fff;color:#17191c;font-family:Arial,sans-serif;font-size:1.7rem;font-weight:300;line-height:1;cursor:pointer}
+#mobileMenu .tp-menu-close:hover{background:#f0f1f2;border-color:#969ca2}
+#mobileMenu .tp-menu-groups{display:block!important;padding:0 22px!important;margin:0!important}
+#mobileMenu .tp-menu-group{padding:12px 0 10px;border-bottom:1px solid #d9dcdf}
+#mobileMenu .tp-menu-label{display:flex;align-items:center;gap:10px;margin:0 0 6px;color:#343a40;font-size:.8rem;font-weight:800;letter-spacing:.095em;line-height:1.45;text-transform:uppercase}
+#mobileMenu .tp-menu-label:after{content:"";height:1px;flex:1;background:#d9dcdf}
+#mobileMenu .tp-menu-group>a{position:relative;display:grid;grid-template-columns:25px minmax(0,1fr) 14px;align-items:center;gap:12px;min-height:44px;padding:7px 9px;margin:0 -9px;border:1px solid transparent;border-radius:0;color:#191c20;text-decoration:none;font-size:1.04rem;font-weight:650;line-height:1.38;letter-spacing:-.012em;background:transparent}
+#mobileMenu .tp-menu-group>a svg{width:22px;height:22px;display:block;flex-shrink:0;fill:none;stroke:#444b52;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+#mobileMenu .tp-menu-group>a span{min-width:0;overflow-wrap:anywhere;word-break:normal;white-space:normal}
+#mobileMenu .tp-menu-group>a b{font-family:Arial,sans-serif;font-size:1.35rem;line-height:1;font-weight:400;color:#686f76;text-align:right}
+#mobileMenu .tp-menu-group>a:hover,#mobileMenu .tp-menu-group>a:focus-visible{background:#f0f1f2;border-color:#d9dcdf;color:#111316;outline:none}
+#mobileMenu .tp-menu-group>a:hover svg,#mobileMenu .tp-menu-group>a:focus-visible svg{stroke:#b83e2b}
+#mobileMenu .tp-menu-group>a:hover b,#mobileMenu .tp-menu-group>a:focus-visible b{color:#b83e2b}
+#mobileMenu .tp-menu-group>a:focus-visible{box-shadow:inset 0 0 0 1px #b83e2b}
+#mobileMenu .mobile-social{margin:0;padding:16px 22px calc(20px + env(safe-area-inset-bottom));border:0}
+#mobileMenu .mobile-social h3{margin:0 0 12px;color:#343a40;font-size:.8rem;font-weight:800;letter-spacing:.095em;text-transform:uppercase}
+#mobileMenu .tp-menu-social-row{display:grid;grid-template-columns:repeat(5,minmax(44px,1fr));gap:8px;max-width:300px}
+#mobileMenu .tp-menu-social-row>a{display:grid;place-items:center;width:100%;min-width:44px;height:44px;border:1px solid #cbd0d4;border-radius:0;background:#fff;color:#282d32;text-decoration:none}
+#mobileMenu .tp-menu-social-row>a:hover,#mobileMenu .tp-menu-social-row>a:focus-visible{background:#f0f1f2;border-color:#92999f;color:#b83e2b;outline:none}
+#mobileMenu .tp-menu-social-row>a:focus-visible{box-shadow:inset 0 0 0 1px #b83e2b}
+#mobileMenu .tp-menu-social-row svg{width:20px;height:20px;display:block;flex-shrink:0}
+@media(prefers-color-scheme:dark){body:not(.light-mode):not([data-theme="light"]) #mobileMenu.mobile-menu{background:#191b1e;color:#f5f5f3;border-right-color:#363a3e;box-shadow:16px 0 46px rgba(0,0,0,.42);scrollbar-color:#555b60 #191b1e}body:not(.light-mode):not([data-theme="light"]) #mobileMenu .tp-menu-head{background:#191b1e;border-bottom-color:#383c40}body:not(.light-mode):not([data-theme="light"]) #mobileMenu .tp-menu-eyebrow{color:#d6d9dc}body:not(.light-mode):not([data-theme="light"]) #mobileMenu .tp-menu-close{color:#f5f5f3;background:#191b1e;border-color:#4b5055}body:not(.light-mode):not([data-theme="light"]) #mobileMenu .tp-menu-close:hover{background:#2b2f33}body:not(.light-mode):not([data-theme="light"]) #mobileMenu .tp-menu-group{border-bottom-color:#383c40}body:not(.light-mode):not([data-theme="light"]) #mobileMenu .tp-menu-label,body:not(.light-mode):not([data-theme="light"]) #mobileMenu .mobile-social h3{color:#d0d4d7}body:not(.light-mode):not([data-theme="light"]) #mobileMenu .tp-menu-label:after{background:#383c40}body:not(.light-mode):not([data-theme="light"]) #mobileMenu .tp-menu-group>a{color:#f1f2f0}body:not(.light-mode):not([data-theme="light"]) #mobileMenu .tp-menu-group>a svg{stroke:#cbd0d4}body:not(.light-mode):not([data-theme="light"]) #mobileMenu .tp-menu-group>a b{color:#aeb4b9}body:not(.light-mode):not([data-theme="light"]) #mobileMenu .tp-menu-group>a:hover,body:not(.light-mode):not([data-theme="light"]) #mobileMenu .tp-menu-group>a:focus-visible{background:#282c30;border-color:#3b4045;color:#fff}body:not(.light-mode):not([data-theme="light"]) #mobileMenu .tp-menu-social-row>a{background:#191b1e;border-color:#454a4f;color:#f0f1f0}body:not(.light-mode):not([data-theme="light"]) #mobileMenu .tp-menu-social-row>a:hover{background:#2b2f33;border-color:#777e83}}
+body.dark-mode #mobileMenu.mobile-menu,html[data-theme="dark"] #mobileMenu.mobile-menu,body[data-theme="dark"] #mobileMenu.mobile-menu{background:#191b1e;color:#f5f5f3;border-right-color:#363a3e;box-shadow:16px 0 46px rgba(0,0,0,.42);scrollbar-color:#555b60 #191b1e}
+body.dark-mode #mobileMenu .tp-menu-head,html[data-theme="dark"] #mobileMenu .tp-menu-head,body[data-theme="dark"] #mobileMenu .tp-menu-head{background:#191b1e;border-bottom-color:#383c40}
+body.dark-mode #mobileMenu .tp-menu-eyebrow,html[data-theme="dark"] #mobileMenu .tp-menu-eyebrow,body[data-theme="dark"] #mobileMenu .tp-menu-eyebrow{color:#d6d9dc}
+body.dark-mode #mobileMenu .tp-menu-close,html[data-theme="dark"] #mobileMenu .tp-menu-close,body[data-theme="dark"] #mobileMenu .tp-menu-close{color:#f5f5f3;background:#191b1e;border-color:#4b5055}
+body.dark-mode #mobileMenu .tp-menu-group,html[data-theme="dark"] #mobileMenu .tp-menu-group,body[data-theme="dark"] #mobileMenu .tp-menu-group{border-bottom-color:#383c40}
+body.dark-mode #mobileMenu .tp-menu-label,html[data-theme="dark"] #mobileMenu .tp-menu-label,body[data-theme="dark"] #mobileMenu .tp-menu-label,body.dark-mode #mobileMenu .mobile-social h3,html[data-theme="dark"] #mobileMenu .mobile-social h3,body[data-theme="dark"] #mobileMenu .mobile-social h3{color:#d0d4d7}
+body.dark-mode #mobileMenu .tp-menu-label:after,html[data-theme="dark"] #mobileMenu .tp-menu-label:after,body[data-theme="dark"] #mobileMenu .tp-menu-label:after{background:#383c40}
+body.dark-mode #mobileMenu .tp-menu-group>a,html[data-theme="dark"] #mobileMenu .tp-menu-group>a,body[data-theme="dark"] #mobileMenu .tp-menu-group>a{color:#f1f2f0}
+body.dark-mode #mobileMenu .tp-menu-group>a svg,html[data-theme="dark"] #mobileMenu .tp-menu-group>a svg,body[data-theme="dark"] #mobileMenu .tp-menu-group>a svg{stroke:#cbd0d4}
+body.dark-mode #mobileMenu .tp-menu-group>a:hover,html[data-theme="dark"] #mobileMenu .tp-menu-group>a:hover,body[data-theme="dark"] #mobileMenu .tp-menu-group>a:hover{background:#282c30;border-color:#3b4045;color:#fff}
+body.dark-mode #mobileMenu .tp-menu-social-row>a,html[data-theme="dark"] #mobileMenu .tp-menu-social-row>a,body[data-theme="dark"] #mobileMenu .tp-menu-social-row>a{background:#191b1e;border-color:#454a4f;color:#f0f1f0}
+body.dark-mode #mobileMenu .tp-menu-social-row>a:hover,html[data-theme="dark"] #mobileMenu .tp-menu-social-row>a:hover,body[data-theme="dark"] #mobileMenu .tp-menu-social-row>a:hover{background:#2b2f33;border-color:#777e83}
+body.light-mode #mobileMenu.mobile-menu,html[data-theme="light"] #mobileMenu.mobile-menu,body[data-theme="light"] #mobileMenu.mobile-menu{background:#fff;color:#17191c;border-right-color:#d5d8db}
+body.light-mode #mobileMenu .tp-menu-head,html[data-theme="light"] #mobileMenu .tp-menu-head,body[data-theme="light"] #mobileMenu .tp-menu-head{background:#fff;border-bottom-color:#d9dcdf}
+body.light-mode #mobileMenu .tp-menu-eyebrow,html[data-theme="light"] #mobileMenu .tp-menu-eyebrow,body[data-theme="light"] #mobileMenu .tp-menu-eyebrow{color:#343a40}
+body.light-mode #mobileMenu .tp-menu-close,html[data-theme="light"] #mobileMenu .tp-menu-close,body[data-theme="light"] #mobileMenu .tp-menu-close{color:#17191c;background:#fff;border-color:#c5c9cd}
+body.light-mode #mobileMenu .tp-menu-group,html[data-theme="light"] #mobileMenu .tp-menu-group,body[data-theme="light"] #mobileMenu .tp-menu-group{border-bottom-color:#d9dcdf}
+body.light-mode #mobileMenu .tp-menu-label,html[data-theme="light"] #mobileMenu .tp-menu-label,body[data-theme="light"] #mobileMenu .tp-menu-label,body.light-mode #mobileMenu .mobile-social h3,html[data-theme="light"] #mobileMenu .mobile-social h3,body[data-theme="light"] #mobileMenu .mobile-social h3{color:#343a40}
+body.light-mode #mobileMenu .tp-menu-label:after,html[data-theme="light"] #mobileMenu .tp-menu-label:after,body[data-theme="light"] #mobileMenu .tp-menu-label:after{background:#d9dcdf}
+body.light-mode #mobileMenu .tp-menu-group>a,html[data-theme="light"] #mobileMenu .tp-menu-group>a,body[data-theme="light"] #mobileMenu .tp-menu-group>a{color:#191c20}
+body.light-mode #mobileMenu .tp-menu-group>a svg,html[data-theme="light"] #mobileMenu .tp-menu-group>a svg,body[data-theme="light"] #mobileMenu .tp-menu-group>a svg{stroke:#444b52}
+body.light-mode #mobileMenu .tp-menu-social-row>a,html[data-theme="light"] #mobileMenu .tp-menu-social-row>a,body[data-theme="light"] #mobileMenu .tp-menu-social-row>a{background:#fff;border-color:#cbd0d4;color:#282d32}
+@media(max-width:600px){#mobileMenu.mobile-menu{width:100vw;border-right:0}#mobileMenu .tp-menu-head{padding:calc(12px + env(safe-area-inset-top)) 18px 10px}#mobileMenu .tp-menu-groups{padding:0 18px!important}#mobileMenu .tp-menu-group{padding:9px 0 8px}#mobileMenu .tp-menu-group>a{grid-template-columns:25px minmax(0,1fr) 12px;gap:10px;min-height:44px;font-size:1.02rem;padding:6px 7px;margin-inline:-7px}#mobileMenu .tp-menu-group>a svg{width:22px;height:22px}#mobileMenu .mobile-social{padding:14px 18px calc(18px + env(safe-area-inset-bottom))}#mobileMenu .tp-menu-social-row{gap:7px;max-width:100%}}
+@media(max-width:360px){#mobileMenu .tp-menu-head{padding-inline:15px}#mobileMenu .tp-menu-groups{padding-inline:15px!important}#mobileMenu .mobile-social{padding-inline:15px}#mobileMenu .tp-menu-group>a{font-size:.99rem;gap:8px;grid-template-columns:23px minmax(0,1fr) 11px}#mobileMenu .tp-menu-social-row{grid-template-columns:repeat(5,minmax(40px,1fr));gap:5px}#mobileMenu .tp-menu-social-row>a{min-width:40px;height:42px}}
+@media(prefers-reduced-motion:reduce){#mobileMenu .tp-menu-group>a,#mobileMenu .tp-menu-group>a svg,#mobileMenu .tp-menu-group>a b,#mobileMenu .tp-menu-close,#mobileMenu .tp-menu-social-row>a{transition:none}}
+
+
+/* Mobile alignment correction: keep the drawer on one predictable grid. */
+#mobileMenu.mobile-menu{box-sizing:border-box;overflow-x:hidden}
+#mobileMenu.mobile-menu *,#mobileMenu.mobile-menu *:before,#mobileMenu.mobile-menu *:after{box-sizing:border-box}
+#mobileMenu .tp-menu-head{width:100%;min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+#mobileMenu .tp-menu-eyebrow{min-width:0;flex:1;line-height:1.35}
+#mobileMenu .tp-menu-close{display:flex;align-items:center;justify-content:center;flex:0 0 44px;padding:0;margin:0}
+#mobileMenu .tp-menu-groups{display:block!important;width:100%;max-width:none!important;margin:0!important}
+#mobileMenu .tp-menu-group{display:block;width:100%;min-width:0;margin:0}
+#mobileMenu .tp-menu-label{display:flex;align-items:center;width:100%;min-width:0;line-height:1.35}
+#mobileMenu .tp-menu-label:after{display:block;min-width:12px;flex:1}
+#mobileMenu .tp-menu-group>a{display:grid!important;width:100%;min-width:0;box-sizing:border-box;grid-template-columns:24px minmax(0,1fr) 12px;align-items:center;column-gap:12px;justify-content:initial;text-align:left}
+#mobileMenu .tp-menu-group>a>svg{display:block;width:22px;height:22px;min-width:22px;max-width:22px;margin:0;justify-self:center;align-self:center}
+#mobileMenu .tp-menu-group>a>span{display:block;min-width:0;width:100%;margin:0;padding:0;line-height:1.35;text-align:left;white-space:normal;overflow-wrap:anywhere}
+#mobileMenu .tp-menu-group>a>b{display:block;min-width:12px;width:12px;margin:0;padding:0;text-align:center;justify-self:end;align-self:center;line-height:1}
+#mobileMenu .mobile-social{display:block;width:100%;min-width:0;margin:0}
+#mobileMenu .mobile-social h3{display:block;width:100%;margin:0 0 12px;text-align:left;line-height:1.35}
+#mobileMenu .tp-menu-social-row{display:flex!important;align-items:center;justify-content:space-between;gap:8px;width:100%;max-width:none!important;margin:0;padding:0}
+#mobileMenu .tp-menu-social-row>a{display:flex!important;align-items:center;justify-content:center;flex:1 1 0;width:auto!important;min-width:0!important;max-width:56px;height:46px;margin:0;padding:0;justify-self:auto;border-radius:0}
+#mobileMenu .tp-menu-social-row>a>span{display:flex;align-items:center;justify-content:center;width:100%;height:100%;margin:0;padding:0}
+#mobileMenu .tp-menu-social-row svg{display:block;width:21px;height:21px;max-width:21px;margin:0}
+@media(max-width:600px){
+ #mobileMenu.mobile-menu{width:100vw;max-width:100vw;padding:0}
+ #mobileMenu .tp-menu-head{padding:calc(13px + env(safe-area-inset-top)) 18px 12px}
+ #mobileMenu .tp-menu-groups{padding:0 18px!important}
+ #mobileMenu .tp-menu-group{padding:10px 0 8px}
+ #mobileMenu .tp-menu-label{font-size:.73rem;letter-spacing:.12em;margin-bottom:7px}
+ #mobileMenu .tp-menu-group>a{min-height:46px;padding:7px 8px;margin:0 -8px;grid-template-columns:24px minmax(0,1fr) 12px;column-gap:11px;font-size:1.02rem;line-height:1.35}
+ #mobileMenu .mobile-social{padding:16px 18px calc(20px + env(safe-area-inset-bottom))}
+ #mobileMenu .tp-menu-social-row{gap:8px}
+ #mobileMenu .tp-menu-social-row>a{flex:1 1 0;max-width:none;height:44px}
+}
+@media(max-width:360px){
+ #mobileMenu .tp-menu-head{padding-inline:15px}
+ #mobileMenu .tp-menu-groups{padding-inline:15px!important}
+ #mobileMenu .mobile-social{padding-inline:15px}
+ #mobileMenu .tp-menu-group>a{grid-template-columns:22px minmax(0,1fr) 11px;column-gap:9px;font-size:.99rem}
+ #mobileMenu .tp-menu-group>a>svg{width:20px;height:20px;min-width:20px;max-width:20px}
+ #mobileMenu .tp-menu-group>a>b{width:11px;min-width:11px}
+ #mobileMenu .tp-menu-social-row{gap:6px}
+ #mobileMenu .tp-menu-social-row>a{height:42px}
+}
+</style>
+
+
+  <style id="cover-story-position-refinement">
+    /* Keep the cover story balanced: clear top label, headline centred in the available image area, no excessive empty space above the copy. */
+    #top.hero{padding:24px 0 10px!important}
+    #top .hero-card{min-height:clamp(500px,48vw,590px)!important;border-radius:22px!important}
+    #top .hero-topline{padding:28px 42px 0!important}
+    #top .hero-copy{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;flex:1 1 auto!important;max-width:790px!important;padding:42px 42px 38px!important}
+    #top .hero-copy h1{max-width:700px!important;font-size:clamp(42px,5.2vw,72px)!important;line-height:.99!important;margin:10px 0 18px!important}
+    #top .hero-copy p{max-width:590px!important;font-size:clamp(16px,1.35vw,18px)!important;line-height:1.55!important}
+    #top .hero-card>img{object-position:center 42%!important}
+    @media(max-width:760px){
+      #top.hero{padding:16px 0 8px!important}
+      #top .hero-card{min-height:620px!important;border-radius:16px!important}
+      #top .hero-topline{padding:22px 22px 0!important;gap:8px!important;flex-wrap:wrap!important}
+      #top .hero-copy{justify-content:flex-end!important;padding:40px 22px 28px!important}
+      #top .hero-copy h1{font-size:clamp(36px,9.4vw,48px)!important;line-height:1.02!important;letter-spacing:-.045em!important;margin:9px 0 15px!important}
+      #top .hero-copy p{font-size:15.5px!important;line-height:1.52!important;margin-bottom:18px!important}
+      #top .hero-meta{display:flex!important;flex-wrap:wrap!important;gap:7px!important;font-size:12px!important}
+      #top .hero-card>img{object-position:center 38%!important}
+    }
+  </style>
+
+
+<style id="tp-footer-conference-style">
+  .tp-footer-conference{position:relative;isolation:isolate;min-height:clamp(220px,31vw,390px);overflow:hidden;background:#17191d;border-top:1px solid rgba(255,255,255,.12)}
+  .tp-footer-conference>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 44%;filter:brightness(.84) contrast(1.06) saturate(.94);display:block}
+  .tp-footer-conference-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,14,17,.91) 0%,rgba(12,14,17,.72) 34%,rgba(12,14,17,.22) 72%,rgba(12,14,17,.12) 100%),linear-gradient(0deg,rgba(12,14,17,.48),transparent 65%)}
+  .tp-footer-conference-copy{position:relative;z-index:1;min-height:inherit;max-width:1240px;margin:0 auto;padding:clamp(30px,5vw,64px) clamp(22px,5vw,64px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:#fff}
+  .tp-footer-conference-copy>span{font-size:.7rem;font-weight:850;letter-spacing:.17em;color:#e4c38b;margin-bottom:12px}
+  .tp-footer-conference-copy>strong{max-width:14ch;font-size:clamp(2rem,4.5vw,4.2rem);line-height:.98;letter-spacing:-.055em;font-weight:850;text-wrap:balance}
+  .tp-footer-conference-copy>small{margin-top:22px;font-size:.74rem;line-height:1.5;color:rgba(255,255,255,.82)}
+  .tp-footer-conference-copy a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+  @media(max-width:600px){.tp-footer-conference{min-height:255px}.tp-footer-conference>img{object-position:57% center}.tp-footer-conference-shade{background:linear-gradient(90deg,rgba(12,14,17,.83),rgba(12,14,17,.36)),linear-gradient(0deg,rgba(12,14,17,.58),transparent 75%)}.tp-footer-conference-copy>strong{max-width:12ch;font-size:clamp(2rem,10vw,3rem)}.tp-footer-conference-copy>small{max-width:31ch}}
+  @media(prefers-reduced-motion:reduce){.tp-footer-conference *{scroll-behavior:auto!important}}
+</style>
+  <style id="tp-standalone-hamburger-v4">
+/* Header repair: use a single, predictable grid at tablet/mobile widths. */
+.site-header{isolation:isolate}
+.site-header .container.nav{
+  box-sizing:border-box!important; display:flex!important; flex-flow:row nowrap!important;
+  align-items:center!important; justify-content:flex-start!important;
+  min-width:0!important; min-height:76px!important; height:auto!important;
+  gap:clamp(8px,1vw,14px)!important; padding:10px 0!important; overflow:visible!important;
+}
+.site-header .nav>#menuToggle.hamb{
+  position:relative!important; inset:auto!important; transform:none!important;
+  display:grid!important; place-items:center!important; align-self:center!important;
+  flex:0 0 40px!important; width:40px!important; min-width:40px!important; max-width:40px!important;
+  height:42px!important; margin:0!important; padding:0!important;
+  border:0!important; border-radius:0!important; background:transparent!important;
+  box-shadow:none!important; color:#151719!important; cursor:pointer!important;
+  z-index:10080!important; -webkit-tap-highlight-color:transparent!important;
+}
+.site-header .nav>#menuToggle.hamb .header-menu-icon{
+  display:block!important; visibility:visible!important; opacity:1!important;
+  width:25px!important; height:22px!important; min-width:25px!important; max-width:25px!important;
+}
+.site-header .nav>#menuToggle.hamb .header-menu-icon path{stroke:currentColor!important;stroke-width:2.8!important}
+.site-header .nav>#menuToggle.hamb:before{content:none!important;display:none!important}
+.site-header .nav>#menuToggle.hamb:hover{color:#b94732!important;background:transparent!important;box-shadow:none!important}
+.site-header .nav>#menuToggle.hamb:focus-visible{outline:2px solid #b94732!important;outline-offset:3px!important}
+.site-header .nav>.brand{
+  box-sizing:border-box!important; display:flex!important; align-items:center!important;
+  justify-content:flex-start!important; position:relative!important;
+  flex:0 1 210px!important; min-width:0!important; width:auto!important; max-width:210px!important;
+  height:48px!important; margin:0!important; padding:0!important; overflow:visible!important;
+  visibility:visible!important; opacity:1!important; white-space:nowrap!important; text-decoration:none!important;
+}
+.site-header .nav>.brand .tp-header-full-logo{
+  box-sizing:border-box!important; display:block!important; visibility:visible!important; opacity:1!important;
+  flex:0 1 auto!important; width:100%!important; max-width:210px!important; min-width:0!important;
+  height:48px!important; object-fit:contain!important; object-position:left center!important;
+}
+.site-header .nav>.brand .tp-header-logo-fallback{
+  display:block!important; color:#17191c!important; font-size:clamp(16px,1.5vw,20px)!important;
+  line-height:1!important; letter-spacing:-.045em!important; white-space:nowrap!important;
+}
+.site-header .nav>.brand .tp-header-logo-fallback[hidden]{display:none!important}
+.site-header .nav>.brand .tp-header-logo-fallback strong{font-weight:900!important}
+.site-header .nav>.navlinks{
+  display:flex!important; align-items:center!important; justify-content:center!important;
+  flex:1 1 auto!important; min-width:0!important; gap:clamp(7px,.85vw,13px)!important;
+  margin:0!important; white-space:nowrap!important;
+}
+.site-header .nav>.navlinks a{font-size:clamp(10px,.9vw,12px)!important;line-height:1.2!important}
+.site-header .nav>.actions{
+  display:flex!important; align-items:center!important; justify-content:flex-end!important;
+  flex:0 0 auto!important; gap:6px!important; min-width:max-content!important;
+  margin:0 0 0 auto!important; padding:0!important;
+}
+.site-header .nav>.actions .iconbtn{
+  box-sizing:border-box!important; display:grid!important; place-items:center!important; align-self:center!important;
+  flex:0 0 40px!important; width:40px!important; min-width:40px!important; max-width:40px!important;
+  height:42px!important; margin:0!important; padding:0!important; border-radius:0!important;
+  background:transparent!important; border:0!important; box-shadow:none!important;
+}
+.site-header .nav>.actions .header-icon{
+  display:block!important; width:22px!important; height:22px!important;
+  min-width:22px!important; max-width:22px!important; object-fit:contain!important; opacity:1!important; margin:0!important;
+}
+.site-header .nav>.actions .hamb{display:none!important}
+body.dark-mode .site-header .nav>#menuToggle.hamb,html[data-theme="dark"] .site-header .nav>#menuToggle.hamb,
+body[data-theme="dark"] .site-header .nav>#menuToggle.hamb,body.soft-dark .site-header .nav>#menuToggle.hamb{color:#f0f0ed!important}
+body.dark-mode .site-header .nav>.brand .tp-header-logo-fallback,html[data-theme="dark"] .site-header .nav>.brand .tp-header-logo-fallback,
+body[data-theme="dark"] .site-header .nav>.brand .tp-header-logo-fallback,body.soft-dark .site-header .nav>.brand .tp-header-logo-fallback{color:#f4f4f2!important}
+@media(max-width:1100px){
+  .site-header .container.nav{
+    display:grid!important; grid-template-columns:40px minmax(0,1fr) auto!important;
+    grid-template-areas:"menu brand actions"!important; align-items:center!important;
+    column-gap:clamp(8px,1.6vw,14px)!important; row-gap:0!important;
+    min-height:70px!important; padding:8px 12px!important;
+  }
+  .site-header .nav>#menuToggle.hamb{grid-area:menu!important;justify-self:start!important}
+  .site-header .nav>.brand{
+    grid-area:brand!important; flex:none!important; width:100%!important; min-width:0!important;
+    max-width:190px!important; height:44px!important; justify-self:start!important;
+  }
+  .site-header .nav>.brand .tp-header-full-logo{width:100%!important;max-width:190px!important;height:44px!important}
+  .site-header .nav>.navlinks{display:none!important}
+  .site-header .nav>.actions{grid-area:actions!important;justify-self:end!important;gap:6px!important;margin:0!important;min-width:0!important}
+  .site-header .nav>.actions .iconbtn{flex:none!important;width:40px!important;min-width:40px!important;max-width:40px!important;height:42px!important}
+}
+@media(max-width:600px){
+  .site-header .container.nav{
+    grid-template-columns:30px minmax(0,1fr) auto!important;
+    column-gap:clamp(4px,1.3vw,7px)!important; min-height:62px!important;
+    padding:7px 10px!important;
+  }
+  .site-header .nav>#menuToggle.hamb{
+    width:30px!important;min-width:30px!important;max-width:30px!important;flex:none!important;height:40px!important;
+  }
+  .site-header .nav>#menuToggle.hamb .header-menu-icon{width:23px!important;height:21px!important}
+  .site-header .nav>.brand{
+    width:100%!important;min-width:0!important;max-width:190px!important;height:40px!important;
+  }
+  .site-header .nav>.brand .tp-header-full-logo{
+    display:block!important;width:100%!important;min-width:0!important;max-width:190px!important;height:40px!important;
+    object-fit:contain!important;object-position:left center!important;
+  }
+  .site-header .nav>.brand .tp-header-logo-fallback{font-size:clamp(13px,4.2vw,17px)!important}
+  .site-header .nav>.actions{gap:clamp(2px,1vw,5px)!important}
+  .site-header .nav>.actions .iconbtn{
+    width:clamp(32px,9vw,36px)!important;min-width:clamp(32px,9vw,36px)!important;
+    max-width:clamp(32px,9vw,36px)!important;height:40px!important;flex:none!important;
+  }
+  .site-header .nav>.actions .header-icon{width:24px!important;height:24px!important;min-width:24px!important;max-width:24px!important}
+}
+@media(max-width:360px){
+  .site-header .container.nav{grid-template-columns:27px minmax(0,1fr) auto!important;padding-inline:7px!important;column-gap:4px!important}
+  .site-header .nav>#menuToggle.hamb{width:27px!important;min-width:27px!important;max-width:27px!important}
+  .site-header .nav>.brand .tp-header-full-logo{max-width:100%!important}
+  .site-header .nav>.actions{gap:1px!important}
+  .site-header .nav>.actions .iconbtn{width:30px!important;min-width:30px!important;max-width:30px!important}
+  .site-header .nav>.actions .header-icon{width:22px!important;height:22px!important;min-width:22px!important;max-width:22px!important}
+}
+@media(prefers-reduced-motion:reduce){.site-header .nav>#menuToggle.hamb{transition:none!important}}
+</style>
+
+<style id="techpulse-homepage-flow-spacing-fix">
+/* Homepage flow correction: the main grid was laying sections into two columns,
+   leaving large apparent blank gaps between the hero and editorial sections. */
+#main-content{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:0!important;
+}
+#main-content>section{
+  display:block!important;
+  width:100%!important;
+  min-width:0!important;
+  grid-column:auto!important;
+  grid-row:auto!important;
+}
+#main-content .container{
+  width:min(100% - 32px, 1280px)!important;
+  margin-inline:auto!important;
+}
+#main-content #top.hero{
+  margin:0!important;
+  padding:18px 0 24px!important;
+}
+#main-content #top .hero-card{
+  min-height:clamp(420px, 48vw, 590px)!important;
+}
+#main-content #latest-news.trending-section{
+  margin:0!important;
+  padding:32px 0 48px!important;
+}
+#main-content #latest-news .section-head{
+  margin-top:0!important;
+}
+@media(max-width:760px){
+  #main-content .container{
+    width:calc(100% - 28px)!important;
+  }
+  #main-content #top.hero{
+    padding:12px 0 18px!important;
+  }
+  #main-content #top .hero-card{
+    min-height:clamp(470px, 130vw, 620px)!important;
+  }
+  #main-content #latest-news.trending-section{
+    padding:24px 0 36px!important;
+  }
+}
+</style>
+
+
+<style id="techpulse-hero-reserved-height-fix">
+/* Fix the remaining gap: an older global .hero rule gives the section 70vh
+   minimum height and vertically centers its card, reserving a tall empty block. */
+#main-content > #top.hero{
+  min-height:0!important;
+  height:auto!important;
+  display:block!important;
+  align-items:initial!important;
+  justify-content:initial!important;
+  padding:12px 0 18px!important;
+}
+#main-content > #top.hero > .container{
+  min-height:0!important;
+  height:auto!important;
+}
+#main-content > #top.hero .hero-card{
+  margin:0!important;
+}
+#main-content > #latest-news.trending-section{
+  margin-top:0!important;
+  padding-top:24px!important;
+}
+@media(min-width:761px){
+  #main-content > #top.hero{padding:18px 0 22px!important}
+  #main-content > #latest-news.trending-section{padding-top:32px!important}
+}
+</style>
+
+<style id="tp-hamburger-listing-final-polish">
+@media(max-width:600px){
+  #mobileMenu.mobile-menu{width:min(420px,calc(100vw - 34px))!important;max-width:420px!important;border-right:1px solid #d5d8db!important;border-radius:0 12px 12px 0!important;box-shadow:12px 0 38px rgba(18,22,27,.2)!important}
+  #mobileMenu .tp-menu-head{min-height:72px!important;padding-left:20px!important;padding-right:16px!important}
+  #mobileMenu .tp-menu-group{padding:11px 0 10px!important}
+  #mobileMenu .tp-menu-group>a{min-height:48px!important;font-size:1rem!important;letter-spacing:0!important}
+  #mobileMenu .tp-menu-label{font-size:.74rem!important;letter-spacing:.11em!important}
+  #mobileMenu .tp-menu-social-row{grid-template-columns:repeat(auto-fit,minmax(44px,44px))!important;max-width:100%!important}
+}
+@media(max-width:360px){#mobileMenu.mobile-menu{width:min(390px,calc(100vw - 26px))!important}}
+#mobileMenu .tp-menu-group>a{-webkit-tap-highlight-color:transparent;transition:background-color .16s ease,border-color .16s ease,color .16s ease}
+#mobileMenu .tp-menu-social-row>a{transition:background-color .16s ease,border-color .16s ease,color .16s ease}
+@media(prefers-reduced-motion:reduce){#mobileMenu .tp-menu-group>a,#mobileMenu .tp-menu-social-row>a{transition:none!important}}
+
+[data-placeholder="true"]{pointer-events:none;cursor:default}
+</style>
+<link rel="stylesheet" href="startup-hub.css?v=built-in-africa-1">
+  <link rel="stylesheet" href="/brand-refinement.css?v=prime-pulse-editorial-colour-1">
+</head>
+<body class="tp-news-visual-scale">
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+<header class="site-header" id="site-header">
+  <div class="container nav">
+    <button class="hamb" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg class="header-menu-icon" viewBox="0 0 26 22" width="26" height="22" aria-hidden="true" focusable="false">
+        <path d="M2 3H24 M2 11H24 M2 19H24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="butt" stroke-linejoin="miter"/>
+      </svg>
+    </button>
+    <a class="brand" href="#top" aria-label="TechPulse Africa home">
+      <img class="tp-header-full-logo" src="assets/techpulse-africa-logo.png" alt="TechPulse Africa" width="220" height="64" fetchpriority="high" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tp-header-logo-fallback" hidden><strong>TechPulse</strong> Africa</span>
+    </a>
+    <nav class="navlinks" aria-label="Primary navigation">
+      <a href="#top">Home</a><a href="#tech">Tech</a><a href="#expanded-ai">AI</a><a href="#expanded-fintech">Fintech</a><a href="#expanded-cybersecurity">Cybersecurity</a><a href="#careers">Careers</a><a href="#academy-cat">Academy · coming soon</a><a href="#business-cat">Business · coming soon</a><a href="/built-in-africa.html">Startups</a><a href="#tp-events-opportunities">Events</a><a href="social-column.html">Social Column <span aria-hidden="true">↗</span></a>
+    </nav>
+    <div class="actions">
+      <button class="iconbtn search-btn" id="searchOpen" aria-label="Open search" aria-controls="searchPanel" aria-expanded="false">
+        <img class="header-icon header-search-icon" src="assets/icons/phosphor-magnifying-glass-regular.svg" alt="" aria-hidden="true">
+      </button>
+      <button class="iconbtn theme-btn" id="themeToggle" aria-label="Toggle theme" aria-pressed="false">
+        <img class="header-icon header-theme-icon" src="assets/icons/phosphor-moon-regular.svg" alt="" aria-hidden="true">
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu container" id="mobileMenu" aria-label="Mobile navigation" hidden>
+    <div class="tp-menu-head">
+      <span class="tp-menu-eyebrow">EXPLORE TECHPULSE</span>
+      <button class="tp-menu-close" id="mobileMenuClose" type="button" aria-label="Close menu">×</button>
+    </div>
+    <div class="mobile-menu-links tp-menu-groups">
+      <div class="tp-menu-group">
+        <p class="tp-menu-label">Discover</p>
+        <a href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Home</span><b aria-hidden="true">›</b></a>
+        <a href="#tech"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 1v3m6-3v3M9 20v3m6-3v3M1 9h3m-3 6h3m16-6h3m-3 6h3"/></svg><span>Tech</span><b aria-hidden="true">›</b></a>
+        <a href="#tpBreakingViewport"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 2-9 12h7l-1 8 10-13h-7z"/></svg><span>Tech News Flash</span><b aria-hidden="true">›</b></a>
+        <a href="#latest-news"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg><span>Trending now</span><b aria-hidden="true">›</b></a>
+        <a href="#featured-news"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><span>Featured stories</span><b aria-hidden="true">›</b></a>
+      </div>
+      <div class="tp-menu-group">
+        <p class="tp-menu-label">Technology</p>
+        <a href="#expanded-ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4a4 4 0 0 0-4 4v1a4 4 0 0 0 0 8h2m8-13a4 4 0 0 1 4 4v1a4 4 0 0 1 0 8h-2M9 4a3 3 0 0 1 6 0m-6 16a3 3 0 0 0 6 0M8 9l2 2-2 2m8-4-2 2 2 2"/></svg><span>AI</span><b aria-hidden="true">›</b></a>
+        <a href="#expanded-fintech"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg><span>Fintech</span><b aria-hidden="true">›</b></a>
+        <a href="#expanded-cybersecurity"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 20 5v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5z"/><path d="m8 12 2.5 2.5L16 9"/></svg><span>Cybersecurity</span><b aria-hidden="true">›</b></a>
+        <a href="#expanded-cloud-devops"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18H6a4 4 0 1 1 1-7.9A6 6 0 0 1 18.5 9 4.5 4.5 0 0 1 18 18z"/></svg><span>Cloud &amp; DevOps</span><b aria-hidden="true">›</b></a>
+        <a href="#expanded-gadgets"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 5h4m-3 14h2"/></svg><span>Gadgets</span><b aria-hidden="true">›</b></a>
+        <a href="/built-in-africa.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4c3-2 6-2 7-2 0 1 0 4-2 7l-7 7-5-5z"/><path d="m7 11-4 1-1 5 5-1m6 1-1 4-5 1 1-5"/><circle cx="16" cy="6" r="1"/></svg><span>Startups</span><b aria-hidden="true">›</b></a>
+        <a href="#expanded-crypto"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 6v12m4-12v12M8 9h7a2 2 0 0 1 0 4H8m0 0h8a2 2 0 0 1 0 4H8"/></svg><span>Crypto</span><b aria-hidden="true">›</b></a>
+        <a href="#expanded-web3"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><circle cx="12" cy="12" r="2"/><path d="m11 6-5 10m7-10 5 10M7 18h10m-3-5-2-2-2 2"/></svg><span>Web3</span><b aria-hidden="true">›</b></a>
+      </div>
+      <div class="tp-menu-group">
+        <p class="tp-menu-label">Careers &amp; opportunities</p>
+        <a href="#careers"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12h18m-11 0v2h4v-2"/></svg><span>Jobs &amp; Careers</span><b aria-hidden="true">›</b></a>
+        <a href="#scholarshipGrid"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-6 10 6-10 6zM6 12v5c4 3 8 3 12 0v-5M22 9v7"/></svg><span>Scholarships</span><b aria-hidden="true">›</b></a>
+        <a href="#academy-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4a3 3 0 0 1 3-2h13v18H7a3 3 0 0 0-3 2zM4 4v18"/></svg><span>TechPulse Academy</span><b aria-hidden="true">›</b></a>
+        <a href="#business-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V9h5v11M10 20V4h5v16m2 0v-8h4v8M1 20h22"/></svg><span>Business</span><b aria-hidden="true">›</b></a>
+      </div>
+      <div class="tp-menu-group">
+        <p class="tp-menu-label">More</p>
+        <a href="/videos.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg><span>TechPulse Videos</span><b aria-hidden="true">›</b></a>
+        <a href="social-column.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2v6h-6v-2"/></svg><span>Social Column</span><b aria-hidden="true">›</b></a>
+        <a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9h.01"/></svg><span>About TechPulse</span><b aria-hidden="true">›</b></a>
+        <a href="/contributors.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 16l9-9 3 3-9 9-4 1zM14 8l3 3"/></svg><span>Write for TechPulse</span><b aria-hidden="true">›</b></a>
+        <a href="#footer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span>Contact</span><b aria-hidden="true">›</b></a>
+      </div>
+    </div>
+    <div class="mobile-social">
+      <h3>Follow TechPulse</h3>
+      <div class="tp-menu-social-row">
+        <a href="#" data-social="X" data-placeholder="true" tabindex="-1" aria-label="X profile placeholder"><span class="mobile-social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.3l7.3-8.4L1.8 2h6.5l4.5 6.8L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/></svg></span></a>
+        <a href="#" data-social="Instagram" data-placeholder="true" tabindex="-1" aria-label="Instagram profile placeholder"><span class="mobile-social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span></a>
+        <a href="https://www.youtube.com/channel/UCYDjMOzvaXfxh8xi9rKD2eA" target="_blank" rel="noopener noreferrer" data-social="YouTube" aria-label="TechPulseAfrikka on YouTube"><span class="mobile-social-icon" aria-hidden="true"><svg viewBox="0 0 42 30" role="img" aria-label="YouTube" focusable="false"><rect x="1" y="1" width="40" height="28" rx="7" fill="#FF0033"/><path d="M17 8.2L28 15L17 21.8V8.2Z" fill="#fff"/></svg></span></a>
+        <a href="#" data-social="LinkedIn" data-placeholder="true" tabindex="-1" aria-label="LinkedIn profile placeholder"><span class="mobile-social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.2 3a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM3.3 9h3.8v12H3.3V9Zm6.2 0h3.6v1.6h.1A4 4 0 0 1 16.8 8c3.9 0 4.6 2.5 4.6 5.7V21h-3.8v-6.5c0-1.6 0-3.6-2.2-3.6s-2.5 1.7-2.5 3.5V21H9.5V9Z"/></svg></span></a>
+        <a href="https://www.facebook.com/share/19Xy8PzQ1k/" target="_blank" rel="noopener noreferrer" data-social="Facebook" aria-label="TechPulse Africa on Facebook"><span class="mobile-social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.2 21v-7h2.4l.4-2.8h-2.8V9.4c0-.8.2-1.4 1.5-1.4h1.6V5.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2h-2.5V14h2.5v7h2.8Z"/></svg></span></a>
+      </div>
+    </div>
+  </nav></header>
+
+<main id="main-content">
+<section class="hero" id="top">
+  <div class="container">
+    <article class="hero-card">
+      <img src="assets/1000316328.jpg" alt="Large audience gathered at an African technology and digital skills event" fetchpriority="high" decoding="async">
+      <div class="hero-topline"><span class="hero-tag">TECHPULSE AFRICA</span><span class="hero-top-divider">COVER STORY</span></div>
+      <div class="hero-copy">
+        <div class="eyebrow hero-kicker">Digital skills · Africa</div>
+        <h1>Africa's next technology generation is already in the room.</h1>
+        <p>Inside the classrooms, communities and events where young Africans are building the skills to participate in the continent's digital economy.</p>
+        <button class="btn primary" data-article="cover">Read the cover story <span aria-hidden="true">→</span></button>
+        <div class="hero-meta"><span>By TechPulse Africa</span><span class="dot"></span><span>Sep 17, 2026</span><span class="dot"></span><span>7 min read</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="tp-breaking-ticker" aria-label="Latest TechPulse Africa headlines">
+  <div class="tp-breaking-inner">
+    <div class="tp-breaking-label"><span class="tp-breaking-live-dot" aria-hidden="true"></span><strong>NEWS DESK</strong><span class="tp-breaking-divider">/</span><span class="tp-breaking-subtitle">AFRICA · TECH · BUSINESS</span></div>
+    <div class="tp-breaking-viewport" id="tpBreakingViewport">
+      <div class="tp-breaking-track" id="tpBreakingTrack"><span class="tp-breaking-loading">Loading the latest headlines…</span></div>
+    </div>
+    <button class="tp-breaking-pause" id="tpBreakingPause" type="button" aria-label="Pause headline ticker" aria-pressed="false" title="Pause headlines">Ⅱ</button>
+  </div>
+</section>
+
+<section class="launch-action-rail" aria-label="Business actions">
+  <div class="container launch-action-inner">
+    <div class="launch-action-intro">
+      <span class="launch-action-kicker">FOR AFRICA'S TECH COMMUNITY</span>
+      <strong>Where will you go next?</strong>
+    </div>
+    <nav class="launch-action-buttons" aria-label="Account and business links">
+      <button type="button" class="launch-action login-action" id="loginOpen" aria-label="Log in to TechPulse Africa">Log in</button>
+      <button type="button" class="launch-action job-action" id="postJobOpen" aria-label="Post a job on TechPulse Africa">Post a job</button>
+      <button type="button" class="launch-action partner-action" id="partnerOpen" aria-label="Become a TechPulse Africa partner">Partner with TechPulse</button>
+    </nav>
+  </div>
+</section>
+
+
+
+<section class="section editorial-section trending-section" id="latest-news" aria-labelledby="trendingNowTitle">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow">Across Africa’s digital ecosystem</div><h2 id="trendingNowTitle">Trending now</h2></div>
+      <span class="view" id="newsDeskCount">The stories shaping the conversation</span>
+    </div>
+    <div class="rule"></div>
+    <p class="editorial-intro">From African startups and digital policy to artificial intelligence, money and the next wave of devices, these are the developments worth your attention. Open any story for TechPulse’s full editorial take, or move through the selection to follow the ideas reshaping the industry.</p>
+    <div class="editorial-grid trending-flip-grid" id="trendingGrid"></div>
+  </div>
+</section>
+
+<section class="section featured-news-section" id="featured-news" aria-labelledby="featuredNewsTitle">
+  <div class="container">
+    <div class="featured-news-heading">
+      <div class="featured-news-heading-copy">
+        <span class="featured-news-eyebrow">THE TECHPULSE EDITOR'S DESK</span>
+        <h2 id="featuredNewsTitle">FEATURED <span>NEWS</span></h2>
+        <p>Reporting and analysis chosen for their significance to Africa’s technology economy — from AI and fintech to cybersecurity, infrastructure and the people building what comes next.</p>
+      </div>
+      <span class="featured-news-badge">THE EDITOR’S SELECTION</span>
+    </div>
+    <div class="featured-news-rule" aria-hidden="true"><span></span></div>
+    <div class="editorial-grid featured-flip-grid" id="featuredGrid" aria-label="Featured news stories"></div>
+  </div>
+</section>
+
+<section class="section bia-home-section" id="built-in-africa" aria-labelledby="biaHomeTitle"><div class="container"><div class="bia-home-feature"><div><span class="bia-kicker">A TECHPULSE AFRICA ORIGINAL</span><h2 id="biaHomeTitle">BUILT IN AFRICA.</h2><p>The people building Africa’s next generation of technology companies. Founder journeys, hard-won breakthroughs, difficult pivots and promising ideas that deserve to be seen, whether or not big funding has arrived.</p><a class="bia-btn primary" href="/built-in-africa.html">Explore startup stories <span aria-hidden="true">↗</span></a></div><div class="bia-home-art" aria-label="Built in Africa editorial promise"><strong>Beyond<br>the round.</strong><span>PEOPLE · PROGRESS · THE REAL WORK</span></div></div></div></section>
+<section class="section feed-check-section" aria-labelledby="feed-check-title">
+  <div class="container">
+    <a class="feed-check-card" href="social-column.html" aria-labelledby="feed-check-title">
+      <div class="feed-check-copy">
+        <span class="feed-check-kicker">THE FEED CHECK&nbsp; / &nbsp;4 CONVERSATIONS&nbsp; / &nbsp;NIGERIA + AFRICA</span>
+        <h2 id="feed-check-title">THE FEED <em>CHECK.</em></h2>
+        <p>Inside the conversations shaping Nigerian timelines. We trace what went viral, explain why it matters, and separate the noise from the facts.</p>
+        <span class="feed-check-cta">Read the conversation briefing <span aria-hidden="true">↗</span></span>
+      </div>
+      <div class="feed-check-art" aria-hidden="true">
+        <div class="feed-check-art-top"><strong>TP / SOCIAL</strong><span>Signal over noise</span></div>
+        <div class="feed-check-art-main"><span class="feed-check-art-mark" aria-label="X" role="img"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.657l-5.214-6.817-5.967 6.817H1.68l7.73-8.835L1.254 2.25h6.826l4.713 6.231zm-1.161 17.52h1.833L7.01 4.126H5.043z"/></svg></span><b>THE STORY<br>BEHIND THE <i>TREND.</i></b></div>
+        <div class="feed-check-art-bottom"><span>Context. Receipts. Perspective.</span><strong>Read the feed&nbsp; ↗</strong></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="section" id="tech">
+  <div class="container">
+    <div class="section-head"><div><div class="eyebrow">Explore the platform</div><h2>Technology, work &amp; what’s next</h2></div><span class="view">12 areas</span></div>
+    <div class="rule"></div>
+    <div class="grid explore category-grid">
+      <a class="cat" href="#expanded-ai" id="ai"><div class="cat-visual"><img src="assets/category-3d-icons-final/ai.png?v=20261016-1" alt="3D glass and copper AI microchip" loading="lazy"></div><span>AI</span></a>
+      <a class="cat" href="#expanded-fintech" id="fintech"><div class="cat-visual"><img src="assets/category-3d-icons-final/fintech.png?v=20261016-1" alt="3D silver fintech credit card with digital accents" loading="lazy"></div><span>Fintech</span></a>
+      <a class="cat" href="#expanded-cybersecurity" id="cyber"><div class="cat-visual"><img src="assets/category-3d-icons-final/cybersecurity.png" alt="3D metallic blue cybersecurity shield with padlock" loading="lazy"></div><span>Cybersecurity</span></a>
+      <a class="cat" href="#expanded-cloud-devops" id="cloud"><div class="cat-visual"><img src="assets/category-3d-icons-final/cloud-devops.png" alt="3D glossy cloud with technology servers" loading="lazy"></div><span>Cloud &amp; DevOps</span></a>
+      <a class="cat" href="#expanded-gadgets" id="gadgets"><div class="cat-visual"><img src="assets/category-3d-icons-final/gadgets.png" alt="3D premium folding smartphone" loading="lazy"></div><span>Gadgets</span></a>
+      <a class="cat" href="/built-in-africa.html" id="startups"><div class="cat-visual"><img src="assets/category-3d-icons-final/startups.png" alt="3D green and gold startup growth chart with rocket" loading="lazy"></div><span>Startups</span></a>
+      <a class="cat" href="#expanded-crypto" id="crypto-category"><div class="cat-visual"><img src="assets/category-3d-icons-final/crypto.png" alt="3D Crypto icon from the TechPulse Africa supplied reference" loading="lazy"></div><span>Crypto</span></a>
+      <a class="cat" href="#expanded-web3" id="web3-category"><div class="cat-visual"><img src="assets/category-3d-icons-final/web3.png" alt="3D Web3 icon from the TechPulse Africa supplied reference" loading="lazy"></div><span>Web3</span></a>
+      <a class="cat" href="#featured-news" id="tech-news-flash-category"><div class="cat-visual"><img src="assets/category-3d-icons-final/tech-news-flash.png" alt="3D Featured News icon from the TechPulse Africa supplied reference" loading="lazy"></div><span>Featured News</span></a>
+      <a class="cat" href="#careers" id="jobs"><div class="cat-visual"><img src="assets/category-3d-icons-final/jobs.png" alt="3D brown leather professional briefcase" loading="lazy"></div><span>Jobs</span></a>
+      <a class="cat" href="#scholarshipGrid" id="scholarships"><div class="cat-visual"><img src="assets/category-3d-icons-final/scholarships.png" alt="3D deep blue graduation cap and diploma scroll" loading="lazy"></div><span>Scholarships</span></a>
+      <div class="cat coming cat-arm" id="academy-cat" role="note" aria-label="TechPulse Academy, launching soon" aria-disabled="true"><div class="cat-visual"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Students_using_a_computer.jpg/1280px-Students_using_a_computer.jpg" alt="Students using computers in a learning environment" loading="lazy"></div><span>TechPulse Academy</span><em>Coming soon</em></div>
+      <div class="cat coming cat-arm" id="business-cat" role="note" aria-label="TechPulse Business, launching soon" aria-disabled="true"><div class="cat-visual"><img src="assets/category-3d-icons-final/business.png" alt="3D glass and steel corporate skyscraper representing TechPulse Business" loading="lazy"></div><span>TechPulse Business</span><em>Coming soon</em></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section tp-editorial-canvas" id="editorial-canvas" aria-label="TechPulse Africa editorial newsroom">
+  <div class="container"><div id="homepageEditorialMount"></div></div>
+</section>
+
+</main>
+
+<section class="section tp-post-body-source-note" aria-label="Editorial sourcing note"><div class="container"><p><strong>Editorial sourcing:</strong> TechPulse Africa uses source-linked reporting and attributable imagery where available. Company announcements, original reporting and third-party analysis are identified separately.</p></div></section>
+
+<nav class="tp-quick-nav" id="tpQuickNav" aria-label="Quick navigation">
+  <div class="tp-quick-nav-inner">
+    <a class="tp-quick-item" href="#top" aria-label="Home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.8 12 3l9 7.8v9.2a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1v-9.2Z"/></svg><span>Home</span>
+    </a>
+    <a class="tp-quick-item" href="#latest-news" aria-label="News">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v13H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 0v13a2 2 0 0 0 2 2M8 8h8M8 12h8M8 16h5"/></svg><span>News</span>
+    </a>
+    <a class="tp-quick-item" href="#tech" aria-label="Explore technology">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 7.5 12 12l9-4.5L12 3Zm-9 9 9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/></svg><span>Explore</span>
+    </a>
+    <button class="tp-quick-item tp-quick-search" id="tpQuickSearch" type="button" aria-label="Search TechPulse Africa">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Search</span>
+    </button>
+    <a class="tp-quick-item" href="#footer" aria-label="Contact TechPulse Africa">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 6l8 6 8-6M8 16h4"/></svg><span>Contact</span>
+    </a>
+  </div>
+</nav>
+
+<footer class="footer" id="footer"><section class="newsletter" aria-label="TechPulse Africa newsletter">
+  <div class="container">
+    <div class="newsletter-card">
+      <div class="newsletter-copy">
+        <div class="newsletter-topline">
+          <div class="newsletter-brand"><img src="assets/techpulse-africa-logo.png" alt="TechPulse Africa"></div>
+          <span class="newsletter-hashtag">#TPBriefing</span>
+        </div>
+        <h3>Get the best African tech news in your inbox</h3>
+        <p>Stay informed on the stories, people and ideas shaping technology across Africa and the world.</p>
+        <form class="subscribe" id="newsletterForm">
+          <label class="sr-only" for="newsletterEmail">Email address</label>
+          <input id="newsletterEmail" type="email" placeholder="Enter your email address" autocomplete="email" required>
+          <button class="btn primary" type="submit">Subscribe Now</button>
+          <label class="newsletter-consent" for="newsletterConsent"><input id="newsletterConsent" type="checkbox" required> <span>I agree to receive TechPulse Africa email updates. I can unsubscribe at any time.</span></label>
+        </form>
+        <p class="newsletter-note">Free to join · TechPulse Africa · Technology. Innovation. What’s next.</p>
+        <p class="form-message" id="newsletterMessage" role="status" aria-live="polite"></p>
+      </div>
+      <div class="newsletter-art" aria-hidden="true">
+        <div class="newsletter-stage">
+          <div class="newsletter-arc arc-one"></div>
+          <div class="newsletter-arc arc-two"></div>
+          <div class="newsletter-tower">
+            <div class="newsletter-screen"></div>
+            <div class="newsletter-speaker"></div>
+          </div>
+          <div class="newsletter-cube cube-one"></div>
+          <div class="newsletter-cube cube-two"></div>
+          <div class="newsletter-mail"></div>
+          <div class="newsletter-note-card">Stay in the Pulse</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Compact support prompt: keep assistance discoverable without adding another large footer card. -->
+<div class="tp-support-prompt-wrap">
+  <div class="container">
+    <div class="tp-support-prompt">
+      <span class="tp-support-prompt-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 5.8A3.3 3.3 0 0 1 7.3 2.5h9.4A3.3 3.3 0 0 1 20 5.8v7.1a3.3 3.3 0 0 1-3.3 3.3h-5.1l-4.3 3.1v-3.1h0A3.3 3.3 0 0 1 4 12.9V5.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 8h8M8 11.2h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </span>
+      <span class="tp-support-prompt-copy"><strong>Need more help?</strong><span>Ask Pulse AI or contact our team on WhatsApp.</span></span>
+      <button type="button" class="tp-support-prompt-action" data-pulse-ai-open aria-haspopup="dialog" aria-controls="tpPulseAiDialog" aria-expanded="false">Chat with Pulse AI <span aria-hidden="true">↗</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="container"><div class="footer-grid">
+  <div class="footer-brand" id="about"><div class="footer-brand-lockup footer-full-logo"><img src="assets/techpulse-africa-logo.png" alt="TechPulse Africa"></div><p class="footer-tagline">Technology. Innovation. What’s next.</p><p class="footer-blurb">Independent technology stories, digital skills and opportunities shaping Africa’s next chapter.</p><button class="privacy-cta footer-link" data-legal="privacy">Privacy &amp; data <span aria-hidden="true">→</span></button></div>
+  <div class="footer-column"><h4><span class="footer-head-icon footer-3d-icon footer-general-icon"><img src="assets/category-3d-icons-final/general-system-hub.png" alt="" loading="lazy"></span>Quick links</h4><a href="#top">Home</a><a href="#latest-news">Trending</a><a href="/built-in-africa.html">Built in Africa</a><a href="#tech">Topics</a><a href="#about">About TechPulse</a><a href="#about">Mission &amp; Vision</a><a href="/contributors.html">Write for TechPulse</a><a href="/faq.html">FAQs</a><button class="footer-link" data-legal="privacy">Privacy Policy</button><button class="footer-link" data-legal="terms">Terms</button></div>
+  <div class="footer-column"><h4><span class="footer-head-icon footer-3d-icon footer-work-icon"><img src="assets/category-3d-icons-final/work-space-core.png" alt="" loading="lazy"></span>Work</h4><a href="#careers">Jobs</a><a href="#careers">Scholarships</a><a href="#careers">Remote Work</a><a href="#academy-cat"><strong>TechPulse Academy</strong></a><a href="#business-cat"><strong>TechPulse Business</strong></a></div>
+  <div class="footer-column footer-contact"><h4><span class="footer-head-icon footer-3d-icon footer-contact-icon"><img src="assets/category-3d-icons-final/contact.png" alt="" loading="lazy"></span>Contacts</h4><a class="contact-link techpulse-email-card" href="mailto:TechPulseAfrica.Net@gmail.com?subject=Message%20from%20TechPulse%20Africa" aria-label="email techpulseafrica.net@gmail.com"><span class="techpulse-email-copy"><strong>email us</strong><small>techpulseafrica.net@gmail.com</small></span><span class="techpulse-email-arrow" aria-hidden="true">↗</span></a><div class="contact-link"><span class="contact-icon whatsapp-icon" aria-hidden="true"><img src="https://fastpng.com/images/file/classic-whatsapp-icon-nd0mxtp5opem1v68.png" alt="WhatsApp" loading="lazy"></span><span><strong>WhatsApp</strong></span></div><a class="contact-link tp-youtube-footer-link" href="https://www.youtube.com/channel/UCYDjMOzvaXfxh8xi9rKD2eA" target="_blank" rel="noopener noreferrer" aria-label="Visit TechPulseAfrikka on YouTube"><span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 42 30" width="26" height="19" role="img" aria-label="YouTube"><rect x="1" y="1" width="40" height="28" rx="7" fill="#FF0033"/><path d="M17 8.2L28 15L17 21.8V8.2Z" fill="#fff"/></svg></span><span><strong>YouTube</strong><small>Watch TechPulseAfrikka</small></span><span aria-hidden="true">↗</span></a></div>
+</div><div class="footer-bottom"><div class="copyright">© 2026 TechPulse Africa. All rights reserved.</div><div class="footer-note"><strong>Built for Africa’s technology future.</strong></div></div></div></footer>
+
+<div class="backdrop" id="authModal" hidden><div class="modal auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle"><button class="modal-close" data-close="authModal" aria-label="Close login">×</button><h2 id="authTitle" class="auth-greeting">Welcome back</h2><p class="sub" id="authSub">Log in to continue to TechPulse Africa.</p><button class="google" id="googleLogin"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M21.35 12.23c0-.72-.06-1.25-.2-1.8H12v3.41h5.37a4.6 4.6 0 0 1-1.99 3.02v2.5h3.22c1.89-1.74 2.75-4.3 2.75-7.13Z"/><path fill="#34A853" d="M12 21.99c2.7 0 4.97-.9 6.63-2.43l-3.22-2.5c-.9.6-2.05.96-3.41.96-2.62 0-4.84-1.77-5.64-4.15H3.03v2.58A10 10 0 0 0 12 21.99Z"/><path fill="#FBBC05" d="M6.36 13.87A6.02 6.02 0 0 1 6.04 12c0-.65.11-1.28.32-1.87V7.55H3.03A10 10 0 0 0 2 12c0 1.61.39 3.13 1.03 4.45l3.33-2.58Z"/><path fill="#EA4335" d="M12 5.98c1.48 0 2.81.51 3.86 1.51l2.89-2.89C16.96 2.9 14.7 2 12 2a10 10 0 0 0-8.97 5.55l3.33 2.58C7.16 7.75 9.38 5.98 12 5.98Z"/></svg>Continue with Google</button><div class="or">or continue with email</div><form id="loginForm"><div class="field"><label for="authEmail">Email <span class="required-mark">*</span></label><input id="authEmail" type="email" placeholder="you@example.com" autocomplete="email" required></div><div class="field"><label for="authPassword">Password <span class="required-mark">*</span></label><div class="password-wrap"><input id="authPassword" type="password" placeholder="••••••••" autocomplete="current-password" required><button type="button" class="password-toggle" data-password-toggle="authPassword" aria-label="Show password">Show</button></div><label class="remember-user"><input id="rememberUser" type="checkbox"> <span>Keep me signed in on this device</span></label><button type="button" class="forgot-password" id="forgotPassword">Forgot password?</button></div><button class="modal-submit" type="submit">Log in</button><p class="auth-status" id="authStatus" role="status" aria-live="polite"></p></form><div class="auth-register-cta"><span>New to TechPulse Africa?</span><button type="button" id="registerOpen">Register for free</button></div></div></div>
+
+<div class="backdrop" id="registerModal" hidden><div class="modal register-modal" role="dialog" aria-modal="true" aria-labelledby="registerTitle"><button class="modal-close" data-close="registerModal" aria-label="Close registration">×</button><div id="registerFormView"><div class="eyebrow">Create your account</div><h2 id="registerTitle" class="auth-greeting">Register for free</h2><p class="sub">Create a TechPulse Africa account. We’ll use your email to verify the account before it becomes active.</p><form id="registerForm"><div class="field"><label for="registerName">Full name <span class="required-mark">*</span></label><input id="registerName" type="text" placeholder="Your full name" autocomplete="name" required></div><div class="field"><label for="registerEmail">Email <span class="required-mark">*</span></label><input id="registerEmail" type="email" placeholder="you@example.com" autocomplete="email" required></div><div class="field"><label for="registerPassword">Password <span class="required-mark">*</span></label><div class="password-wrap"><input id="registerPassword" type="password" placeholder="At least 8 characters" autocomplete="new-password" minlength="8" required><button type="button" class="password-toggle" data-password-toggle="registerPassword" aria-label="Show password">Show</button></div></div><div class="field"><label for="registerConfirm">Confirm password <span class="required-mark">*</span></label><div class="password-wrap"><input id="registerConfirm" type="password" placeholder="Repeat your password" autocomplete="new-password" minlength="8" required><button type="button" class="password-toggle" data-password-toggle="registerConfirm" aria-label="Show password">Show</button></div></div><label class="consent"><input id="registerConsent" type="checkbox" required><span>I agree to the <span class="required-mark">*</span> <button type="button" class="inline-link" data-legal="terms">Terms</button> and <button type="button" class="inline-link" data-legal="privacy">Privacy Policy</button>.</span></label><button class="modal-submit" type="submit">Create account</button><p class="auth-status" id="registerStatus" role="status" aria-live="polite"></p></form><div class="auth-register-cta"><span>Already have an account?</span><button type="button" id="backToLogin">Log in</button></div></div><div id="verifyView" hidden><div class="verify-mark" aria-hidden="true">✓</div><div class="eyebrow">Check your inbox</div><h2 class="auth-greeting">Verify your email</h2><p class="sub" id="verifyMessage">We’ve sent a verification link to your email address. Open it to complete registration.</p><button class="modal-submit" type="button" id="resendVerification">Resend verification email</button><p class="auth-status" id="verifyStatus" role="status" aria-live="polite"></p></div></div></div>
+
+<div class="backdrop" id="articleModal" hidden><div class="modal article-modal" role="dialog" aria-modal="true" aria-labelledby="articleTitle"><button class="modal-close" data-close="articleModal" aria-label="Close article">×</button><div id="sponsorBanner" class="sponsor-banner" hidden aria-label="Article sponsor"><span class="sponsor-label">Sponsored by</span><a id="sponsorLink" class="sponsor-link" href="#top" rel="noopener"><img id="sponsorLogo" class="sponsor-logo" src="assets/techpulse-africa-logo.png" alt="TechPulse Africa"><span id="sponsorName" class="sponsor-name">TechPulse Africa</span><span class="sponsor-brand-dot" aria-hidden="true"></span></a></div><img id="articleImage" src="assets/1000318062.jpg" alt=""><div class="article-content"><div class="eyebrow" id="articleKicker"></div><h2 id="articleTitle"></h2><div class="article-meta" id="articleMeta"></div><div class="article-body" id="articleBody"></div><figure class="article-middle-figure"><img id="articleMiddleImage" src="assets/1000318062.jpg" alt="" loading="lazy"><figcaption id="articleMiddleCaption">TechPulse Africa</figcaption></figure></div></div></div>
+
+<div class="backdrop" id="searchPanel" hidden><div class="search-modal" role="dialog" aria-modal="true" aria-labelledby="searchTitle"><button class="modal-close" data-close="searchPanel" aria-label="Close search">×</button><div class="eyebrow">TechPulse Search</div><h2 id="searchTitle">Find a story, topic or opportunity.</h2><label class="sr-only" for="siteSearch">Search TechPulse Africa</label><input id="siteSearch" class="site-search" type="search" placeholder="Search TechPulse Africa…" autocomplete="off"><div class="search-results" id="searchResults" aria-live="polite"></div></div></div>
+
+<div class="backdrop" id="partnerModal" hidden><div class="modal portal-modal" role="dialog" aria-modal="true" aria-labelledby="partnerTitle"><button class="modal-close" data-close="partnerModal" aria-label="Close partnership dialog">×</button><div class="eyebrow">TechPulse Africa Partnerships</div><h2 id="partnerTitle">Become a Partner</h2><p class="sub">Sponsor a category, support a founder story, reach a technology audience or discuss a custom campaign.</p><div class="portal-options"><a class="payment-btn paystack" id="paystackPartner" href="#" target="_blank" rel="noopener sponsored">Pay with Paystack</a><a class="payment-btn flutterwave" id="flutterwavePartner" href="#" target="_blank" rel="noopener sponsored">Pay with Flutterwave</a></div></div></div>
+
+<div class="backdrop" id="jobDetailModal" hidden><div class="modal portal-modal job-detail-modal" role="dialog" aria-modal="true" aria-labelledby="jobDetailTitle"><button class="modal-close" data-close="jobDetailModal" aria-label="Close job listing">×</button><div class="eyebrow">TechPulse Jobs &amp; Opportunities</div><h2 id="jobDetailTitle">Job listing</h2><p class="sub" id="jobDetailSub"></p><div class="job-detail-body" id="jobDetailBody"></div><a class="modal-submit portal-submit" id="jobDetailLink" href="#careers">Apply on employer site →</a><p class="portal-note" id="jobDetailNote">Read the listing first, then continue to the employer when you are ready to apply.</p></div></div><div class="backdrop" id="eventSubmitModal" hidden><div class="modal portal-modal" role="dialog" aria-modal="true" aria-labelledby="eventSubmitTitle"><button class="modal-close" data-close="eventSubmitModal" aria-label="Close event submission">×</button><div class="eyebrow">TechPulse Events</div><h2 id="eventSubmitTitle">Submit an event</h2><p class="sub">Event submissions will be reviewed for date, location and relevance before they appear in the public TechPulse calendar.</p><div class="portal-note"><strong>Submission fields:</strong> event name, category, date, city/country, venue or online link, organiser, short description and official event URL.</div><p class="portal-note">The submission form and moderation workflow will connect to the admin/database layer in the next phase.</p></div></div><div class="backdrop" id="jobModal" hidden><div class="modal portal-modal" role="dialog" aria-modal="true" aria-labelledby="jobTitle"><button class="modal-close" data-close="jobModal" aria-label="Close job posting dialog">×</button><div class="eyebrow">TechPulse Africa Jobs</div><h2 id="jobTitle">Post a Job</h2><p class="sub">Reach readers looking for technology, digital, AI, fintech, cybersecurity and remote opportunities.</p><a class="modal-submit portal-submit" href="#careers">View the job board <span aria-hidden="true">→</span></a><p class="portal-note">The full employer submission and payment flow can be connected to the production job-board backend.</p></div></div>
+
+<div class="backdrop" id="legalModal" hidden><div class="modal legal-modal" role="dialog" aria-modal="true" aria-labelledby="legalTitle"><button class="modal-close" data-close="legalModal" aria-label="Close">×</button><div class="eyebrow">TechPulse Africa</div><h2 id="legalTitle">Privacy Policy</h2><div class="legal-body" id="legalBody"></div></div></div>
+
+<script src="script-v3.js?v=20261104-scholarship-undefined-media-guard-1"></script>
+<script src="editorial-body.js?v=20261014-newsroom-fallback-2"></script>
+<script src="editorial-media.js?v=20261016-featured-photo-match-4"></script>
+<script src="news-scroll.js?v=20261014-audit-3"></script>
+<script src="quick-nav.js?v=20261001-quick-nav-1"></script>
+
+
+<style id="tp-hamburger-theme-mode-swap">
+/* Hamburger drawer theme only: reuse the accepted dark theme in light mode;
+   use a distinct graphite-ash theme in dark mode. Text and icons are untouched. */
+body.light-mode #mobileMenu.mobile-menu,
+html[data-theme="light"] #mobileMenu.mobile-menu,
+body[data-theme="light"] #mobileMenu.mobile-menu {
+  background:#191b1e!important;
+  border-right-color:#363a3e!important;
+  box-shadow:16px 0 46px rgba(0,0,0,.32)!important;
+}
+body.light-mode #mobileMenu .tp-menu-head,
+html[data-theme="light"] #mobileMenu .tp-menu-head,
+body[data-theme="light"] #mobileMenu .tp-menu-head {
+  background:#191b1e!important;
+  border-bottom-color:#383c40!important;
+}
+body.light-mode #mobileMenu .tp-menu-group,
+html[data-theme="light"] #mobileMenu .tp-menu-group,
+body[data-theme="light"] #mobileMenu .tp-menu-group {
+  border-bottom-color:#383c40!important;
+}
+body.light-mode #mobileMenu .tp-menu-label:after,
+html[data-theme="light"] #mobileMenu .tp-menu-label:after,
+body[data-theme="light"] #mobileMenu .tp-menu-label:after {
+  background:#383c40!important;
+}
+body.light-mode #mobileMenu .tp-menu-close,
+html[data-theme="light"] #mobileMenu .tp-menu-close,
+body[data-theme="light"] #mobileMenu .tp-menu-close {
+  background:#191b1e!important;border-color:#4b5055!important;
+}
+body.light-mode #mobileMenu .tp-menu-close:hover,
+html[data-theme="light"] #mobileMenu .tp-menu-close:hover,
+body[data-theme="light"] #mobileMenu .tp-menu-close:hover {
+  background:#2b2f33!important;
+}
+body.light-mode #mobileMenu .tp-menu-group>a:hover,
+body.light-mode #mobileMenu .tp-menu-group>a:focus-visible,
+html[data-theme="light"] #mobileMenu .tp-menu-group>a:hover,
+html[data-theme="light"] #mobileMenu .tp-menu-group>a:focus-visible,
+body[data-theme="light"] #mobileMenu .tp-menu-group>a:hover,
+body[data-theme="light"] #mobileMenu .tp-menu-group>a:focus-visible {
+  background:#282c30!important;border-color:#3b4045!important;
+}
+body.light-mode #mobileMenu .tp-menu-social-row>a,
+html[data-theme="light"] #mobileMenu .tp-menu-social-row>a,
+body[data-theme="light"] #mobileMenu .tp-menu-social-row>a {
+  background:#191b1e!important;border-color:#454a4f!important;
+}
+body.light-mode #mobileMenu .tp-menu-social-row>a:hover,
+html[data-theme="light"] #mobileMenu .tp-menu-social-row>a:hover,
+body[data-theme="light"] #mobileMenu .tp-menu-social-row>a:hover {
+  background:#2b2f33!important;border-color:#777e83!important;
+}
+/* Mobile menu footer refinement: make social controls clearly legible and tighten excess footer spacing. */
+#mobileMenu .mobile-social {
+  padding-top:12px!important;
+  padding-bottom:calc(12px + env(safe-area-inset-bottom))!important;
+}
+#mobileMenu .mobile-social h3 { margin-bottom:9px!important; }
+#mobileMenu .tp-menu-social-row { gap:8px!important; max-width:320px!important; }
+#mobileMenu .tp-menu-social-row>a {
+  background:#292d31!important;
+  color:#fff!important;
+  border-color:#737a80!important;
+  min-width:44px!important;
+  min-height:44px!important;
+}
+#mobileMenu .tp-menu-social-row>a .mobile-social-icon {
+  display:grid!important;
+  place-items:center!important;
+  width:100%!important;
+  height:100%!important;
+  color:#fff!important;
+}
+#mobileMenu .tp-menu-social-row>a svg {
+  width:23px!important;
+  height:23px!important;
+  color:#fff!important;
+  fill:currentColor;
+}
+#mobileMenu .tp-menu-social-row>a svg[stroke="currentColor"] { fill:none!important; stroke:currentColor!important; }
+#mobileMenu .tp-menu-social-row>a:hover,
+#mobileMenu .tp-menu-social-row>a:focus-visible {
+  background:#3a4045!important;
+  border-color:#aeb5bb!important;
+  color:#fff!important;
+}
+/* Dark mode gets a separate neutral ash-graphite theme; preserve text and icons. */
+body.dark-mode #mobileMenu.mobile-menu,
+html[data-theme="dark"] #mobileMenu.mobile-menu,
+body[data-theme="dark"] #mobileMenu.mobile-menu {
+  background:#35393d!important;border-right-color:#51565b!important;
+  box-shadow:16px 0 46px rgba(0,0,0,.42)!important;
+}
+body.dark-mode #mobileMenu .tp-menu-head,
+html[data-theme="dark"] #mobileMenu .tp-menu-head,
+body[data-theme="dark"] #mobileMenu .tp-menu-head {
+  background:#35393d!important;border-bottom-color:#51565b!important;
+}
+body.dark-mode #mobileMenu .tp-menu-group,
+html[data-theme="dark"] #mobileMenu .tp-menu-group,
+body[data-theme="dark"] #mobileMenu .tp-menu-group {
+  border-bottom-color:#51565b!important;
+}
+body.dark-mode #mobileMenu .tp-menu-label:after,
+html[data-theme="dark"] #mobileMenu .tp-menu-label:after,
+body[data-theme="dark"] #mobileMenu .tp-menu-label:after {
+  background:#51565b!important;
+}
+body.dark-mode #mobileMenu .tp-menu-close,
+html[data-theme="dark"] #mobileMenu .tp-menu-close,
+body[data-theme="dark"] #mobileMenu .tp-menu-close {
+  background:#35393d!important;border-color:#666c72!important;
+}
+body.dark-mode #mobileMenu .tp-menu-close:hover,
+html[data-theme="dark"] #mobileMenu .tp-menu-close:hover,
+body[data-theme="dark"] #mobileMenu .tp-menu-close:hover {
+  background:#41464b!important;
+}
+body.dark-mode #mobileMenu .tp-menu-group>a:hover,
+body.dark-mode #mobileMenu .tp-menu-group>a:focus-visible,
+html[data-theme="dark"] #mobileMenu .tp-menu-group>a:hover,
+html[data-theme="dark"] #mobileMenu .tp-menu-group>a:focus-visible,
+body[data-theme="dark"] #mobileMenu .tp-menu-group>a:hover,
+body[data-theme="dark"] #mobileMenu .tp-menu-group>a:focus-visible {
+  background:#41464b!important;border-color:#62686e!important;
+}
+body.dark-mode #mobileMenu .tp-menu-social-row>a,
+html[data-theme="dark"] #mobileMenu .tp-menu-social-row>a,
+body[data-theme="dark"] #mobileMenu .tp-menu-social-row>a {
+  background:#35393d!important;border-color:#666c72!important;
+}
+body.dark-mode #mobileMenu .tp-menu-social-row>a:hover,
+html[data-theme="dark"] #mobileMenu .tp-menu-social-row>a:hover,
+body[data-theme="dark"] #mobileMenu .tp-menu-social-row>a:hover {
+  background:#41464b!important;border-color:#858b90!important;
+}
+</style>
+
+<!-- image-reliability.js superseded by editorial-media.js -->\n<link rel="stylesheet" href="news-visual-scale.css?v=20260929-type-scale-2">
+<link rel="stylesheet" href="editorial-body-restructure.css?v=20261001-two-component-ux-3">
+<script src="/back-to-top.js?v=20261014-2" defer></script>
+<script>
+/* TechPulse newsroom ticker: uses the site's own editorial desk data and article routes. */
+(function(){
+  const track=document.getElementById('tpBreakingTrack');
+  const pause=document.getElementById('tpBreakingPause');
+  const viewport=document.getElementById('tpBreakingViewport');
+  if(!track||!pause||!viewport)return;
+  const fallback=[
+    {id:'unga-ai',title:'UNGA 81 puts AI governance and human development under the spotlight'},
+    {id:'ai-security-council',title:'AI risks reach the UN Security Council as leaders call for cooperation'},
+    {id:'remita',title:'Remita launches an app designed to bring multiple bank relationships together'},
+    {id:'bujeti-brain',title:'Bujeti launches BRAIN to bring AI teammates into finance operations'},
+    {id:'nomba',title:'Nomba secures funding to scale cross-border payments'},
+    {id:'chipmango',title:'ChipMango raises funding to expand chip-design training'},
+    {id:'synapse',title:'Egyptian AI startup Synapse Analytics raises Series A funding'},
+    {id:'madica',title:'Madica adds five startups to its African pre-seed portfolio'},
+    {id:'digital-trust',title:'Digital trust is becoming a competitive advantage for African businesses'},
+    {id:'africa-ai-infrastructure',title:'Africa’s AI future will depend on power, fibre and local talent'},
+    {id:'future-of-fintech',title:'African fintech is entering a more infrastructure-heavy phase'},
+    {id:'africa-connectivity',title:'The next connectivity race is about usage, not coverage'}
+  ];
+  let items=fallback;
+  try{
+    if(Array.isArray(NEWS_DESK_DATA_RAW)&&NEWS_DESK_DATA_RAW.length){
+      const ranked=NEWS_DESK_DATA_RAW.map(n=>({id:n[0],title:n[1],date:Date.parse(n[3]||'')||0}))
+        .filter(n=>n.id&&n.title).sort((a,b)=>b.date-a.date);
+      if(ranked.length>=10)items=ranked.slice(0,18);
+    }
+  }catch(_){}
+  const makeItem=(n)=>'<a class="tp-breaking-item" href="?article='+encodeURIComponent('news:'+n.id)+'"><span class="tp-breaking-bullet" aria-hidden="true"><span></span></span><span class="tp-breaking-headline">'+String(n.title).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))+'</span><span class="tp-breaking-arrow" aria-hidden="true"><svg viewBox="0 0 20 20" focusable="false"><path d="M4.5 15.5 15 5M6 5h9v9"/></svg></span></a>';
+  const content=items.map(makeItem).join('');
+  track.innerHTML=content+'<span class="tp-breaking-loop-copy" aria-hidden="true">'+content+'</span>';
+  pause.addEventListener('click',()=>{
+    const paused=viewport.classList.toggle('is-paused');
+    pause.setAttribute('aria-pressed',String(paused));
+    pause.setAttribute('aria-label',paused?'Resume headline ticker':'Pause headline ticker');
+    pause.title=paused?'Resume headlines':'Pause headlines';
+    pause.textContent=paused?'▶':'Ⅱ';
+  });
+  viewport.addEventListener('mouseenter',()=>viewport.classList.add('is-hover-paused'));
+  viewport.addEventListener('mouseleave',()=>viewport.classList.remove('is-hover-paused'));
+})();
+</script>
+
+
+  <script src="/traffic-analytics.js" defer></script>
+<script id="tp-hamburger-drawer-a11y">
+(()=>{const menu=document.getElementById('mobileMenu');const close=document.getElementById('mobileMenuClose');const toggle=document.getElementById('menuToggle');if(!menu||!close||!toggle)return;const closeMenu=()=>{menu.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Open menu');};close.addEventListener('click',closeMenu);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){closeMenu();toggle.focus();}});})();
+</script>
+
+<link rel="stylesheet" href="/typography-contrast-refinement.css?v=20261016-editorial-contrast-1">
+
+
+
+<style id="tp-compact-support-prompt-style">
+.tp-support-prompt-wrap{padding:0 0 18px;background:var(--footer-bg,#101214)}
+.tp-support-prompt{display:flex;align-items:center;gap:11px;max-width:100%;min-height:62px;padding:10px 14px;border:1px solid rgba(155,164,172,.2);border-radius:10px;background:rgba(255,255,255,.035);color:#f4f5f6}
+.tp-support-prompt-icon{display:grid;place-items:center;flex:0 0 36px;width:36px;height:36px;border-radius:9px;background:rgba(184,59,59,.13);color:#e26a6a}
+.tp-support-prompt-icon svg{display:block;width:21px;height:21px}
+.tp-support-prompt-copy{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}
+.tp-support-prompt-copy strong{font:650 13px/1.25 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#fff}
+.tp-support-prompt-copy span{font:400 12px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#b9bec3}
+.tp-support-prompt-action{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:none;min-height:38px;padding:0 12px;border:1px solid rgba(184,59,59,.65);border-radius:7px;background:#b83b3b;color:#fff;font:650 12px/1 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;cursor:pointer;transition:background .16s ease,border-color .16s ease}
+.tp-support-prompt-action:hover{background:#982e2e;border-color:#982e2e}
+.tp-support-prompt-action:focus-visible{outline:2px solid #f1a0a0;outline-offset:3px}
+@media(max-width:480px){.tp-support-prompt-wrap{padding-bottom:14px}.tp-support-prompt{gap:9px;padding:9px 10px;min-height:58px}.tp-support-prompt-icon{width:32px;height:32px;flex-basis:32px}.tp-support-prompt-copy strong{font-size:12px}.tp-support-prompt-copy span{font-size:11px}.tp-support-prompt-action{min-height:38px;padding:0 9px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.tp-support-prompt-action{transition:none}}
+</style>
+
+<!-- Pulse AI: branded launcher with an in-page chat panel and a reliable new-tab fallback. -->
+<style id="20261017-pulse-ai-launcher">
+  .tp-ai-chat-launcher{
+    position:fixed;right:22px;bottom:calc(88px + env(safe-area-inset-bottom, 0px));z-index:9990;
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    min-height:48px;max-width:calc(100vw - 28px);padding:0 17px;
+    border:1px solid #34383c;border-radius:999px;background:#25282b;color:#fff;
+    text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.17);
+    font:600 14px/1.2 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    letter-spacing:.005em;cursor:pointer;
+    transition:background .18s ease,transform .18s ease,box-shadow .18s ease;
+  }
+  .tp-ai-chat-launcher:hover{background:#17191b;transform:translateY(-2px);box-shadow:0 7px 20px rgba(0,0,0,.22)}
+  .tp-ai-chat-launcher:focus-visible{outline:2px solid #b83b3b;outline-offset:4px}
+  .tp-ai-chat-launcher svg{width:21px;height:21px;flex:none;display:block}
+  .tp-ai-chat-launcher .tp-ai-chat-label{white-space:nowrap}
+  .tp-ai-chat-launcher .tp-ai-chat-mark{width:6px;height:6px;border-radius:50%;background:#b83b3b;flex:none}
+  .tp-ai-chat-overlay[hidden]{display:none!important}
+  .tp-ai-chat-overlay{
+    position:fixed;inset:0;z-index:10020;display:flex;align-items:flex-end;justify-content:flex-end;
+    padding:24px;background:rgba(15,17,19,.34);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);
+  }
+  .tp-ai-chat-panel{
+    display:flex;flex-direction:column;overflow:hidden;width:min(410px,100%);height:min(680px,calc(100dvh - 48px));
+    background:#fbfbfb;border:1px solid #d9d9d9;border-radius:18px;
+    box-shadow:0 18px 60px rgba(0,0,0,.28);animation:tp-ai-panel-in .18s ease-out;
+  }
+  .tp-ai-chat-header{
+    display:flex;align-items:center;gap:12px;min-height:66px;padding:12px 14px 12px 17px;
+    color:#fff;background:#25282b;border-bottom:1px solid #3a3d40;
+  }
+  .tp-ai-chat-avatar{display:grid;place-items:center;width:36px;height:36px;flex:none;border-radius:50%;background:#3a3e42;color:#fff;border:1px solid #5b6065}
+  .tp-ai-chat-avatar svg{width:20px;height:20px}
+  .tp-ai-chat-heading{min-width:0;flex:1}
+  .tp-ai-chat-heading strong{display:block;font-size:15px;line-height:1.25;font-weight:700}
+  .tp-ai-chat-heading span{display:block;margin-top:3px;color:#d2d5d7;font-size:12px;line-height:1.3}
+  .tp-ai-chat-close{display:grid;place-items:center;width:38px;height:38px;flex:none;border:1px solid #555b60;border-radius:50%;background:transparent;color:#fff;font-size:25px;line-height:1;cursor:pointer}
+  .tp-ai-chat-close:hover,.tp-ai-chat-close:focus-visible{background:#3a3e42;outline:2px solid #d1d4d6;outline-offset:2px}
+  .tp-ai-chat-frame{display:block;width:100%;flex:1;min-height:0;border:0;background:#fbfbfb}
+  .tp-ai-chat-fallback{display:flex;justify-content:center;gap:5px;flex-wrap:wrap;padding:9px 12px;border-top:1px solid #e4e4e4;background:#fff;color:#666;font:12px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-align:center}
+  .tp-ai-whatsapp-handoff{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 13px calc(10px + env(safe-area-inset-bottom,0px));border-top:1px solid #e5e7e9;background:#fff;color:#5f656a;font:12px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+  .tp-ai-whatsapp-handoff a{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:none;min-height:36px;padding:0 11px;border-radius:7px;background:#168c50;color:#fff;text-decoration:none;font-weight:700}
+  .tp-ai-whatsapp-handoff a:hover{background:#117641}
+  .tp-ai-whatsapp-handoff a:focus-visible{outline:2px solid #168c50;outline-offset:3px}
+  @media(max-width:360px){.tp-ai-whatsapp-handoff{align-items:flex-start;flex-direction:column}.tp-ai-whatsapp-handoff a{width:100%}}
+  .tp-ai-chat-fallback a{color:#303438;font-weight:650;text-underline-offset:2px}
+  body.tp-ai-chat-open{overflow:hidden}
+  @keyframes tp-ai-panel-in{from{opacity:.65;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  @media(max-width:600px){
+    .tp-ai-chat-launcher{right:14px;bottom:calc(142px + env(safe-area-inset-bottom, 0px));min-height:46px;padding:0 14px;font-size:13px}
+    .tp-ai-chat-overlay{padding:0;align-items:stretch;justify-content:stretch;background:rgba(15,17,19,.48)}
+    .tp-ai-chat-panel{width:100%;height:100%;height:100dvh;max-height:100dvh;border:0;border-radius:0}
+    .tp-ai-chat-header{padding-top:calc(12px + env(safe-area-inset-top, 0px))}
+    .tp-ai-chat-fallback{padding-bottom:calc(9px + env(safe-area-inset-bottom, 0px))}
+  }
+  @media(prefers-reduced-motion:reduce){.tp-ai-chat-launcher,.tp-ai-chat-panel{transition:none;animation:none}}
+</style>
+<button class="tp-ai-chat-launcher" id="tpPulseAiOpen" type="button" aria-haspopup="dialog" aria-controls="tpPulseAiDialog" aria-expanded="false" aria-label="Ask Pulse AI">
+  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path d="M4.2 5.8A3.3 3.3 0 0 1 7.5 2.5h9A3.3 3.3 0 0 1 19.8 5.8v7.1a3.3 3.3 0 0 1-3.3 3.3h-5.1l-4.7 3.4v-3.4h-.2a3.3 3.3 0 0 1-3.3-3.3V5.8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="M8 7.8h8M8 11.2h5.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+  </svg>
+  <span class="tp-ai-chat-label">Ask Pulse AI</span><span class="tp-ai-chat-mark" aria-hidden="true"></span>
+</button>
+<div class="tp-ai-chat-overlay" id="tpPulseAiDialog" hidden>
+  <section class="tp-ai-chat-panel" role="dialog" aria-modal="true" aria-labelledby="tpPulseAiTitle">
+    <header class="tp-ai-chat-header">
+      <span class="tp-ai-chat-avatar" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 6.2A3.2 3.2 0 0 1 7.2 3h9.6A3.2 3.2 0 0 1 20 6.2v7.1a3.2 3.2 0 0 1-3.2 3.2h-5l-4.6 3.2v-3.2h0A3.2 3.2 0 0 1 4 13.3V6.2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 8h8M8 11.4h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </span>
+      <div class="tp-ai-chat-heading"><strong id="tpPulseAiTitle">Pulse AI</strong><span>Your TechPulse Africa assistant</span></div>
+      <button class="tp-ai-chat-close" id="tpPulseAiClose" type="button" aria-label="Close Pulse AI chat">×</button>
+    </header>
+    <iframe class="tp-ai-chat-frame" title="Chat with Pulse AI" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/10/16/19/20261016192147-U0FZDN6I.json"></iframe>
+    <div class="tp-ai-chat-fallback">If the chat does not load here, <a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/10/16/19/20261016192147-U0FZDN6I.json" target="_blank" rel="noopener noreferrer">open Pulse AI in a new tab</a>.</div>
+    <div class="tp-ai-whatsapp-handoff"><span>Prefer to speak with our team?</span><a href="https://wa.me/2348166696433?text=Hello%20TechPulse%20Africa%2C%20I%20need%20assistance%20with%20an%20enquiry%20from%20your%20website." target="_blank" rel="noopener noreferrer" aria-label="Continue to TechPulse Africa support on WhatsApp">Continue on WhatsApp <span aria-hidden="true">↗</span></a></div>
+  </section>
+</div>
+<script id="tp-pulse-ai-dialog-behaviour">
+(()=> {
+  const openButtons=[...document.querySelectorAll('#tpPulseAiOpen,[data-pulse-ai-open]')];
+  const overlay=document.getElementById('tpPulseAiDialog');
+  const closeBtn=document.getElementById('tpPulseAiClose');
+  if(!openButtons.length||!overlay||!closeBtn)return;
+  let previousFocus=null;
+  const close=()=>{
+    overlay.hidden=true;
+    document.body.classList.remove('tp-ai-chat-open');
+    openButtons.forEach(button=>button.setAttribute('aria-expanded','false'));
+    if(previousFocus&&typeof previousFocus.focus==='function')previousFocus.focus();
+  };
+  const open=()=>{
+    previousFocus=document.activeElement;
+    overlay.hidden=false;
+    document.body.classList.add('tp-ai-chat-open');
+    openButtons.forEach(button=>button.setAttribute('aria-expanded','true'));
+    closeBtn.focus();
+  };
+  openButtons.forEach(button=>button.addEventListener('click',open));
+  if(new URLSearchParams(window.location.search).get('openPulseAI')==='1'){
+    window.setTimeout(open,250);
+  }
+  closeBtn.addEventListener('click',close);
+  overlay.addEventListener('click',e=>{if(e.target===overlay)close();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!overlay.hidden)close();});
+})();
+</script>
+
+
+<style id="tp-pulse-ai-adaptive-contrast">
+/* Floating Ask Pulse AI only: switch to vivid green when dark mode or a dark reading surface needs stronger contrast. */
+.tp-ai-chat-launcher[data-contrast-mode="dark"]{
+  background:#00ff00!important;
+  border-color:#00ff00!important;
+  color:#07120a!important;
+  box-shadow:0 4px 18px rgba(0,0,0,.24),0 0 0 1px rgba(0,0,0,.08)!important;
+}
+.tp-ai-chat-launcher[data-contrast-mode="dark"]:hover{
+  background:#00ff00!important;border-color:#00ff00!important;color:#07120a!important;
+  box-shadow:0 7px 22px rgba(0,0,0,.28)!important;
+}
+.tp-ai-chat-launcher[data-contrast-mode="dark"] .tp-ai-chat-mark{background:#07120a!important}
+.tp-ai-chat-launcher[data-contrast-mode="dark"]:focus-visible{outline:3px solid #00ff00!important;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){.tp-ai-chat-launcher{transition:none!important}}
+</style>
+<script id="tp-pulse-ai-adaptive-contrast-script">
+(()=> {
+  const launcher=document.getElementById('tpPulseAiOpen');
+  if(!launcher)return;
+  const darkQuery=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)');
+  const isExplicitDark=()=>{
+    const html=document.documentElement,body=document.body;
+    const theme=(html.getAttribute('data-theme')||body.getAttribute('data-theme')||'').toLowerCase();
+    return theme==='dark'||html.classList.contains('dark-mode')||html.classList.contains('soft-dark')||
+      body.classList.contains('dark-mode')||body.classList.contains('soft-dark')||
+      html.classList.contains('theme-dark')||body.classList.contains('theme-dark')||
+      (!!darkQuery&&darkQuery.matches);
+  };
+  const parseColor=value=>{
+    const m=value&&value.match(/rgba?\(\s*([\d.]+)[, ]+([\d.]+)[, ]+([\d.]+)/i);
+    if(!m)return null;
+    const alphaMatch=value.match(/rgba\([^)]*[,/]\s*([\d.]+)\s*\)/i);
+    return {r:+m[1],g:+m[2],b:+m[3],a:alphaMatch?+alphaMatch[1]:1};
+  };
+  const luminance=c=>(0.2126*c.r+0.7152*c.g+0.0722*c.b)/255;
+  const isDarkSurface=()=>{
+    // Sample the page at the launcher's centre without letting the launcher colour affect the reading.
+    const oldVisibility=launcher.style.visibility;
+    launcher.style.visibility='hidden';
+    const rect=launcher.getBoundingClientRect();
+    const x=Math.max(0,Math.min(window.innerWidth-1,rect.left+rect.width/2));
+    const y=Math.max(0,Math.min(window.innerHeight-1,rect.top+rect.height/2));
+    let node=document.elementFromPoint(x,y),surface=null;
+    for(let i=0;node&&i<10;i++,node=node.parentElement){
+      const c=parseColor(getComputedStyle(node).backgroundColor);
+      if(c&&c.a>0.08){surface=c;break;}
+    }
+    launcher.style.visibility=oldVisibility;
+    if(surface)return luminance(surface)<0.38;
+    const bodyColor=parseColor(getComputedStyle(document.body).backgroundColor);
+    const htmlColor=parseColor(getComputedStyle(document.documentElement).backgroundColor);
+    const fallback=bodyColor&&bodyColor.a>0.08?bodyColor:(htmlColor&&htmlColor.a>0.08?htmlColor:null);
+    return fallback?luminance(fallback)<0.38:null;
+  };
+  let queued=false;
+  const update=()=>{
+    queued=false;
+    const surfaceIsDark=isDarkSurface();
+    // Match the site normally (charcoal with the restrained red accent). Use green only for a genuinely dark surface;
+    // theme preference is a fallback only when the rendered surface cannot be measured.
+    const needsGreen=surfaceIsDark===null?isExplicitDark():surfaceIsDark;
+    if(needsGreen)launcher.setAttribute('data-contrast-mode','dark');
+    else launcher.removeAttribute('data-contrast-mode');
+  };
+  const schedule=()=>{
+    if(queued)return;
+    queued=true;
+    if('requestAnimationFrame' in window)requestAnimationFrame(update);else setTimeout(update,50);
+  };
+  window.addEventListener('scroll',schedule,{passive:true});
+  window.addEventListener('resize',schedule,{passive:true});
+  window.addEventListener('pageshow',schedule);
+  window.addEventListener('load',schedule);
+  document.addEventListener('visibilitychange',schedule);
+  if(darkQuery){if(darkQuery.addEventListener)darkQuery.addEventListener('change',schedule);else if(darkQuery.addListener)darkQuery.addListener(schedule);}
+  new MutationObserver(schedule).observe(document.documentElement,{attributes:true,attributeFilter:['class','data-theme','style']});
+  new MutationObserver(schedule).observe(document.body,{attributes:true,attributeFilter:['class','data-theme','style']});
+  schedule();
+})();
+</script>
+
+  <script src="site-image-uniqueness-guard.js?v=20261104-lazy-media-2"></script>
+
+<style id="tp-sitewide-alignment-consistency">
+/* One shared editorial grid for every homepage section and utility rail. */
+:root{--tp-content-width:1160px;--tp-page-gutter:40px}
+#main-content .container,
+#main-content > .container,
+.launch-action-inner,
+.tp-breaking-inner,
+.tp-quick-nav-inner,
+.footer > .container,
+.tp-post-body-source-note .container{
+  width:min(var(--tp-content-width),calc(100% - (var(--tp-page-gutter) * 2)))!important;
+  max-width:var(--tp-content-width)!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+#main-content > section,
+#main-content > .section,
+#main-content > .editorial-section{
+  box-sizing:border-box!important;
+}
+#main-content .section-head{
+  width:100%!important;
+  margin-left:0!important;
+  margin-right:0!important;
+}
+#main-content .section-head,
+#main-content .rule,
+#main-content .editorial-intro,
+#main-content .trending,
+#main-content .editorial-grid,
+#main-content .explore,
+#main-content .category-grid,
+#main-content .feed-check-card,
+#main-content .simple-grid,
+#main-content .career-grid,
+#main-content .production-grid{
+  box-sizing:border-box!important;
+}
+.tp-breaking-inner{box-sizing:border-box!important}
+.tp-quick-nav-inner{box-sizing:border-box!important}
+@media(max-width:760px){
+  :root{--tp-page-gutter:15px}
+  #main-content .container,
+  #main-content > .container,
+  .launch-action-inner,
+  .tp-breaking-inner,
+  .tp-quick-nav-inner,
+  .footer > .container,
+  .tp-post-body-source-note .container{
+    width:calc(100% - 30px)!important;
+  }
+}
+</style>
+
+</body>
+</html>

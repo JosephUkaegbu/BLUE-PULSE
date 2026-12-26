@@ -1,0 +1,127 @@
+/* TechPulse Africa editorial type and contrast refinement.
+   Typography-only pass: strengthens hierarchy, ink contrast and rendering without changing layouts or card artwork. */
+:root {
+  --tp-type-ink: #171b20;
+  --tp-type-body: #343c45;
+  --tp-type-muted: #535e69;
+  --tp-type-rule: #d6dce1;
+}
+html { text-rendering: optimizeLegibility; }
+body {
+  color: var(--tp-type-ink);
+  font-weight: 500;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+p, li, .sub, .trend-copy p, .trend-item p, .story p, .simple p,
+.job p, .production-body p, .newsletter p, .article-body p,
+.legal-body p, .footer-blurb {
+  color: var(--tp-type-body);
+  font-weight: 500;
+}
+.section-head h2, .simple h2, .newsletter h3,
+.hero-copy h1, .trend-copy h3, .trend-item h3, .story h3,
+.production-body h3, .career-overlay h3, .article-content h2,
+.search-modal h2, .legal-modal h2, .job h3 {
+  color: var(--tp-type-ink);
+  font-weight: 800;
+  text-rendering: optimizeLegibility;
+}
+.section-head h2 { letter-spacing: -.045em; }
+.hero-copy h1 { font-weight: 800; }
+.trend-copy h3, .trend-item h3, .story h3, .production-body h3,
+.article-content h2 { letter-spacing: -.035em; }
+.eyebrow, .meta, .hero-tag, .hero-meta, .pill, .status,
+.project-note, .article-meta {
+  font-weight: 750;
+}
+.navlinks a, .mobile-menu a, .cat > span, .btn, button,
+.footer a, .footer-link {
+  font-weight: 700;
+}
+.navlinks a { color: #3f4b57; }
+.view { color: #435463; font-weight: 750; }
+.rule { background: var(--tp-type-rule); }
+.trend-copy p, .trend-item p, .story p, .simple p,
+.job p, .production-body p, .newsletter p { color: #46515c; }
+.article-body p { color: #39434d; }
+.article-meta { color: #56616c; }
+.article-link { color: #145b9e; font-weight: 800; }
+.cat > span { color: #171b20; letter-spacing: -.018em; }
+.footer .footer-blurb { color: #c0c9d1 !important; }
+.footer a, .footer p, .footer-link { color: #d0d7dd; }
+.footer .follow-copy, .footer-bottom .copyright,
+.footer-bottom .footer-note { color: #aab6c0 !important; }
+
+/* Dark themes: deliberate light ink and readable supporting copy, without a blue cast. */
+body.soft-dark, body.dark-mode, body[data-theme="dark"], html[data-theme="dark"] body {
+  color: #f0f2f1;
+}
+body.soft-dark p, body.dark-mode p,
+body[data-theme="dark"] p, html[data-theme="dark"] body p,
+body.soft-dark li, body.dark-mode li,
+body[data-theme="dark"] li, html[data-theme="dark"] body li {
+  color: #d4dad7;
+}
+body.soft-dark :is(.section-head h2,.simple h2,.newsletter h3,.trend-copy h3,
+.trend-item h3,.story h3,.production-body h3,.job h3,.article-content h2,
+.search-modal h2,.legal-modal h2),
+body.dark-mode :is(.section-head h2,.simple h2,.newsletter h3,.trend-copy h3,
+.trend-item h3,.story h3,.production-body h3,.job h3,.article-content h2,
+.search-modal h2,.legal-modal h2),
+body[data-theme="dark"] :is(.section-head h2,.simple h2,.newsletter h3,
+.trend-copy h3,.trend-item h3,.story h3,.production-body h3,.job h3,
+.article-content h2,.search-modal h2,.legal-modal h2),
+html[data-theme="dark"] body :is(.section-head h2,.simple h2,.newsletter h3,
+.trend-copy h3,.trend-item h3,.story h3,.production-body h3,.job h3,
+.article-content h2,.search-modal h2,.legal-modal h2) {
+  color: #f5f6f4 !important;
+  -webkit-text-fill-color: #f5f6f4 !important;
+  opacity: 1;
+}
+body.soft-dark :is(.trend-copy p,.trend-item p,.story p,.simple p,.job p,
+.production-body p,.newsletter p,.article-body p,.legal-body p,.sub),
+body.dark-mode :is(.trend-copy p,.trend-item p,.story p,.simple p,.job p,
+.production-body p,.newsletter p,.article-body p,.legal-body p,.sub),
+body[data-theme="dark"] :is(.trend-copy p,.trend-item p,.story p,.simple p,
+.job p,.production-body p,.newsletter p,.article-body p,.legal-body p,.sub),
+html[data-theme="dark"] body :is(.trend-copy p,.trend-item p,.story p,
+.simple p,.job p,.production-body p,.newsletter p,.article-body p,
+.legal-body p,.sub) {
+  color: #d0d6d2 !important;
+  -webkit-text-fill-color: #d0d6d2 !important;
+  opacity: 1;
+}
+body.soft-dark .cat > span, body.dark-mode .cat > span,
+body[data-theme="dark"] .cat > span, html[data-theme="dark"] body .cat > span {
+  color: #f2f3f1 !important;
+  -webkit-text-fill-color: #f2f3f1 !important;
+}
+body.soft-dark .navlinks a, body.dark-mode .navlinks a,
+body[data-theme="dark"] .navlinks a, html[data-theme="dark"] body .navlinks a {
+  color: #d6dcda;
+}
+body.soft-dark .view, body.dark-mode .view,
+body[data-theme="dark"] .view, html[data-theme="dark"] body .view {
+  color: #d1d8d4;
+}
+body.soft-dark .rule, body.dark-mode .rule,
+body[data-theme="dark"] .rule, html[data-theme="dark"] body .rule {
+  background: #3b4140;
+}
+@media (max-width: 560px) {
+  body { line-height: 1.52; }
+  .trend-copy p, .trend-item p, .story p, .simple p,
+  .job p, .production-body p, .article-body p { line-height: 1.65; }
+}
+
+
+/* Pulse AI launcher: keep the Ask Pulse AI control vertically centred on the right edge. */
+.tp-ai-chat-launcher {
+  top: 50% !important;
+  bottom: auto !important;
+  transform: translateY(-50%) !important;
+}
+.tp-ai-chat-launcher:hover {
+  transform: translateY(calc(-50% - 2px)) !important;
+}

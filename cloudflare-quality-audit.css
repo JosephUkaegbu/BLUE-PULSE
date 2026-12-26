@@ -1,0 +1,114 @@
+/* TechPulse Africa quality pass: navigation, editorial hierarchy, contrast, responsive layout and performance.
+   Additive overrides only; preserves the existing content, brand palette and interactive controls. */
+
+:root{
+  --tp-audit-ink:#071a2d;
+  --tp-audit-muted:#526174;
+  --tp-audit-focus:#005fcc;
+}
+
+/* Keep navigation calm when the full desktop link set no longer fits comfortably. */
+@media (min-width:1101px) and (max-width:1320px){
+  .site-header .navlinks{display:none!important}
+  .site-header .hamb{display:grid!important}
+  .site-header .container.nav{gap:clamp(12px,2vw,24px)!important}
+  .site-header .brand{flex:0 1 auto;min-width:0}
+  .site-header .actions{flex:0 0 auto}
+}
+
+/* Consistent keyboard focus that remains visible against both light and dark surfaces. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible{
+  outline:2px solid #fff!important;
+  outline-offset:2px!important;
+  box-shadow:0 0 0 5px var(--tp-audit-focus)!important;
+}
+.site-header .navlinks a{
+  font-size:13px;
+  line-height:1.4;
+}
+.site-header .hamb,
+.site-header .iconbtn,
+.site-header .tp-menu-close{
+  min-width:44px;
+  min-height:44px;
+}
+
+/* Clearer editorial hierarchy: the lead story carries the visual weight; supporting cards stay quiet. */
+#latest .story.featured{
+  border-color:rgba(7,26,46,.14);
+  box-shadow:0 12px 30px rgba(7,26,46,.09);
+}
+#latest .story.featured h3{
+  line-height:1.12;
+  letter-spacing:-.035em;
+  text-wrap:pretty;
+}
+#latest .story:not(.featured){
+  box-shadow:0 3px 12px rgba(7,26,46,.045);
+}
+.section-head h2,
+.section-title,
+.section-heading{
+  text-wrap:balance;
+}
+.story h3,
+.trend-item h3,
+.topic-card h3,
+.event-card-inline h3{
+  overflow-wrap:anywhere;
+}
+
+/* Readability: avoid overly faint secondary copy while preserving the existing palette. */
+body:not(.soft-dark):not(.dark-mode) .story p,
+body:not(.soft-dark):not(.dark-mode) .section-head p,
+body:not(.soft-dark):not(.dark-mode) .trend-item p,
+body:not(.soft-dark):not(.dark-mode) .topic-card p{
+  color:#526174;
+}
+.hero-copy p{max-width:660px;line-height:1.6}
+.hero-meta{line-height:1.5}
+
+/* Reliable image framing and responsive media sizing. */
+.story img,
+.story.featured img,
+.trend-item img,
+.topic-card img,
+.event-card-inline img{
+  max-width:100%;
+  object-fit:cover;
+}
+img,video,iframe,svg{max-width:100%}
+.container,
+.nav,
+.story-body,
+.hero-copy{min-width:0}
+
+/* Tablet and phone layouts: prevent accidental horizontal overflow and preserve readable tap targets. */
+@media(max-width:800px){
+  .site-header .container.nav{gap:12px}
+  .site-header .brand{min-width:0;max-width:calc(100% - 112px)}
+  .site-header .tp-header-full-logo{max-width:100%;height:auto}
+  .hero-copy h1{overflow-wrap:anywhere;text-wrap:balance}
+  .section-head{gap:12px;align-items:flex-start}
+  .story-body{padding:clamp(16px,4vw,22px)}
+}
+@media(max-width:560px){
+  .site-header .container.nav{gap:8px}
+  .site-header .actions{gap:4px}
+  .site-header .brand{max-width:calc(100% - 104px)}
+  .hero-copy h1{font-size:clamp(2rem,9vw,2.5rem);line-height:1.04}
+  .hero-copy p{font-size:16px;line-height:1.55}
+  .section-head h2{line-height:1.1}
+  .story h3{line-height:1.22}
+  .mobile-menu a{min-height:44px}
+  input,select,textarea{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto!important}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}

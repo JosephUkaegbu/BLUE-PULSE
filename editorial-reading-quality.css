@@ -1,0 +1,67 @@
+/* TechPulse Africa — premium newsroom typography and image treatment inspired by strong editorial publishing.
+   Original brand/layout remains intact; this stylesheet only upgrades article reading surfaces. */
+:root{--tp-editorial-ink:#111317;--tp-editorial-muted:#454b54;--tp-editorial-blue:#1769e8;--tp-editorial-red:#b51f32;--tp-editorial-yellow:#f2c94c}
+.detail-page{background:#f5f6f7;color:var(--tp-editorial-ink);font-family:"Inter Display",Inter,Arial,sans-serif}
+.detail-shell{max-width:1060px;padding-top:28px}
+.detail-card{border:1px solid #e1e3e6;border-radius:3px;box-shadow:0 12px 40px rgba(0,0,0,.055);background:#fff}
+.detail-hero{width:100%;height:auto;max-height:680px;aspect-ratio:16/9;object-fit:cover;object-position:center;background:#eceff1}
+.detail-content{padding:clamp(24px,5vw,64px)}
+.detail-eyebrow{color:var(--tp-editorial-red);font-size:12px;letter-spacing:.13em;font-weight:850}
+.detail-content h1{font-family:"Inter Display",Inter,Arial,sans-serif;color:#08090b;font-weight:800;letter-spacing:-.045em;line-height:1.03;font-size:clamp(34px,5vw,62px);max-width:900px}
+.detail-summary{font-size:clamp(18px,2vw,21px);line-height:1.65;color:#41464d;font-weight:500;max-width:820px}
+.detail-body{font-size:19px;line-height:1.88;color:#25282d;max-width:790px;margin-top:34px;font-weight:400;overflow-wrap:anywhere}
+.detail-body p{margin:0 0 1.45em}
+.detail-body h2{font-size:clamp(24px,3vw,32px);font-weight:850;line-height:1.18;letter-spacing:-.025em;color:#08090b;margin:2.1em 0 .65em;padding-left:14px;border-left:5px solid var(--tp-editorial-blue)}
+.detail-body h3{font-size:22px;line-height:1.3;font-weight:850;color:#08090b;margin:1.7em 0 .55em}
+.detail-body strong,.detail-body b{font-weight:850;color:#090a0c}
+.detail-body a{color:var(--tp-editorial-blue);font-weight:700;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.detail-body a:hover{color:var(--tp-editorial-red)}
+.detail-body blockquote{margin:1.8em 0;padding:18px 22px;border-left:5px solid var(--tp-editorial-yellow);background:#fff9e5;color:#242424;font-size:1.05em;font-weight:600}
+.detail-body ul,.detail-body ol{padding-left:1.5em;margin:0 0 1.5em}
+.detail-body li{margin:.45em 0;padding-left:.2em}
+.detail-body hr{border:0;border-top:1px solid #e2e4e7;margin:2em 0}
+.detail-cta{background:#111317;border-radius:3px}
+.detail-back{color:var(--tp-editorial-blue)}
+/* Homepage article modal and category article reading panels */
+#articleModal .article-content{background:#fff!important;padding:clamp(22px,4vw,48px)!important}
+#articleModal #articleTitle{color:#08090b!important;font-family:"Inter Display",Inter,Arial,sans-serif!important;font-weight:850!important;letter-spacing:-.04em!important;line-height:1.06!important}
+#articleModal #articleKicker{color:var(--tp-editorial-red)!important;font-weight:850!important;letter-spacing:.12em!important;text-transform:uppercase}
+#articleModal #articleMeta{color:#666d75!important;font-weight:600!important}
+#articleModal .article-body{font-family:"Inter Display",Inter,Arial,sans-serif!important;font-size:19px!important;line-height:1.88!important;color:#25282d!important;max-width:790px;margin-left:auto;margin-right:auto}
+#articleModal .article-body p{font-size:19px!important;line-height:1.88!important;color:#25282d!important;margin:0 0 1.45em!important}
+#articleModal .article-body h2{font-size:clamp(24px,3vw,32px)!important;line-height:1.18!important;font-weight:850!important;letter-spacing:-.025em!important;color:#08090b!important;margin:2.1em 0 .65em!important;padding-left:14px;border-left:5px solid var(--tp-editorial-blue)}
+#articleModal .article-body h3{font-size:22px!important;line-height:1.3!important;font-weight:850!important;color:#08090b!important;margin:1.7em 0 .55em!important}
+#articleModal .article-body strong,#articleModal .article-body b{font-weight:850!important;color:#090a0c!important}
+#articleModal .article-body a{color:var(--tp-editorial-blue)!important;font-weight:750!important;text-decoration-thickness:1.5px!important;text-underline-offset:3px!important}
+#articleModal .article-body a:hover{color:var(--tp-editorial-red)!important}
+#articleModal .article-body blockquote{margin:1.8em 0!important;padding:18px 22px!important;border-left:5px solid var(--tp-editorial-yellow)!important;background:#fff9e5!important;color:#242424!important}
+#articleModal .article-middle-figure img{width:100%;height:auto;max-height:680px;aspect-ratio:16/9;object-fit:cover;object-position:center;background:#eceff1}
+.tp-newsroom-shell img,.tp-editorial-canvas img,.tp-news-visual-scale img{image-rendering:auto}
+.tp-latest-image img,.tp-news-card-media img,.tp-story-card img,.tp-curation-lead-main img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;background:#eceff1}
+@media(max-width:700px){
+ .detail-content{padding:24px 20px}
+ .detail-content h1{font-size:clamp(32px,9vw,42px)}
+ .detail-summary{font-size:17px}
+ .detail-body,.detail-body p{font-size:17px;line-height:1.82}
+ #articleModal .article-body,#articleModal .article-body p{font-size:17px!important;line-height:1.82!important}
+ #articleModal .article-content{padding:20px!important}
+}
+
+
+/* Homepage article-modal share row: visible, touch-friendly editorial social controls. */
+#articleModal .tp-modal-share-row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:26px 0 30px;padding:15px 0;border-top:1px solid #e3e0da;border-bottom:1px solid #e3e0da;color:#171717}
+#articleModal .tp-modal-share-row .tp-share-label{display:inline-block;font:800 11px/1.2 "Plus Jakarta Sans",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#68625b}
+#articleModal .tp-modal-share-row .tp-share-links{display:flex;align-items:center;gap:13px;flex-wrap:wrap}
+#articleModal .tp-modal-share-row .tp-share-link{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;min-height:36px;padding:0;border:1px solid #e1ded8;border-radius:50%;background:#fff;color:#171717;cursor:pointer;text-decoration:none;transition:background .16s ease,border-color .16s ease}
+#articleModal .tp-modal-share-row .tp-share-link svg{width:19px;height:19px;flex:0 0 19px;fill:currentColor}
+#articleModal .tp-modal-share-row .tp-share-link:hover,#articleModal .tp-modal-share-row .tp-share-link:focus-visible{background:#f1eee8;border-color:#bdb5a8;color:#111}
+#articleModal .tp-modal-share-row .tp-share-copy{width:auto;border-radius:3px;padding:0 10px;gap:7px;font:700 11px/1.2 "Roboto",Arial,sans-serif}
+#articleModal .tp-modal-share-row .tp-share-copy svg{width:16px;height:16px;flex-basis:16px}
+#articleModal .tp-modal-share-row .tp-share-copy span{font-size:11px}
+#articleModal .tp-modal-share-row .tp-share-copy.is-copied{background:#f0f2e8;border-color:#aab28c}
+@media(max-width:600px){#articleModal .tp-modal-share-row{align-items:flex-start;gap:10px;margin:22px 0 25px}#articleModal .tp-modal-share-row .tp-share-links{gap:9px}#articleModal .tp-modal-share-row .tp-share-link{width:34px;height:34px;min-height:34px}#articleModal .tp-modal-share-row .tp-share-copy{width:auto;padding:0 8px}}
+
+/* TechPulse article headline treatment: clear editorial hierarchy with the brand's restrained oxblood accent. */
+.detail-content h1,#articleModal #articleTitle{color:#8f1024!important;text-wrap:pretty}
+.detail-body h2,#articleModal .article-body h2{color:#75101f!important;border-left-color:#8f1024!important}
+.detail-body h3,#articleModal .article-body h3{color:#252126!important}

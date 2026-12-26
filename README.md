@@ -17,3 +17,10 @@ Open `redesign-preview.html` to inspect the VoteEye-inspired blue preview. The o
 
 ## Working agreement
 Keep redesign work in this repository. Do not copy changes back to PULSE PRIME unless the owner explicitly approves a migration after comparison and testing.
+
+
+## Snapshot provenance
+
+The starting frontend snapshot was taken from the private source branch `redesign/voteeye-blue-preview` at source commit `42e8f936e56b93e10ae390e73478ae07cedf47f7` on 26 December 2026. Only the public-facing HTML, CSS, JavaScript, and selected static design assets required for the redesign preview were copied.
+
+This is a sanitized frontend snapshot, not a full repository/history migration. The original private repository and branch remain unchanged. Admin pages, API/worker source, migrations, tests, deployment workflows, Cloudflare account/service configuration, and internal operational/security documents were deliberately excluded.
